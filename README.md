@@ -15,7 +15,29 @@ docker compose up -d
 Patikrinti: `docker compose ps`. Turi veikti 4 konteineriai.
 
 ### 2. Backend
+### 2. Backend
 
+**Pirmą kartą** (sukuria Python aplinką ir įdiegia bibliotekas):
+```bash
+cd backend
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+> Jei `activate` rodo klaidą *running scripts is disabled*, pirmiausia paleiskite
+> `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` ir pakartokite `activate`.
+>
+> VS Code: apačioje dešinėje paspauskite Python versiją → **Enter interpreter path...** →
+> `backend\.venv\Scripts\python.exe`.
+
+**Kiekvieną kartą:**
+```bash
+cd backend
+.venv\Scripts\activate
+uvicorn main:app --reload
+```
+Patikrinti: http://localhost:8000/api/health turi rodyti `"ok"` prie visų keturių DB.
+Sustabdyti: **Ctrl + C**.
 
 ### 3. Frontend
 ```bash
