@@ -1,0 +1,56 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f6f7f9;
+  color: #222;
+}
+
+main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+nav {
+  display: flex;
+  gap: 4px;
+  background: #1f3a5f;
+  padding: 0 16px;
+}
+
+nav a {
+  color: #dce6f2;
+  text-decoration: none;
+  padding: 14px 12px;
+}
+
+nav a:hover {
+  background: #2c4f7c;
+}
+
+nav a.active {
+  color: #fff;
+  border-bottom: 3px solid #ffb000;
+}
+
+#health {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.db {
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.db.ok {
+  background: #d9f2e0;
+  color: #17633a;
+}
+
+.db.error {
+  background: #fbe0e0;
+  color: #8a1f1f;
+}
