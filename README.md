@@ -14,6 +14,21 @@ docker compose up -d
 ```
 Patikrinti: `docker compose ps`. Turi veikti 4 konteineriai.
 
+### 1a. ClickHouse lentelės (vieną kartą)
+cmd:
+```bash
+docker compose exec -T clickhouse clickhouse-client --user admin --password admin123 --multiquery < clickhouse/init.sql
+```
+PowerShell:
+```powershell
+Get-Content clickhouse/init.sql | docker compose exec -T clickhouse clickhouse-client --user admin --password admin123 --multiquery
+```
+Patikrinti:
+```bash
+docker compose exec clickhouse clickhouse-client --user admin --password admin123 --query "SHOW TABLES FROM price_comparison"
+```
+Turi matytis `price_events` ir `user_events`.
+
 ### 2. Backend
 ### 2. Backend
 
