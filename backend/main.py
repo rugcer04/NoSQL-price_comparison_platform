@@ -1,12 +1,23 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from init_mongo import init_mongo
+from contextlib import asynccontextmanager
 
 from db import mongo_client, redis_client, es, get_clickhouse
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    try:
+        init_mongo()
+    except Exception as e:
+        print(f"MongoDB inicializacija nepavyko: {e}")
+    yield
 
 app = FastAPI(
     title="Price Comparison API",
     version="0.1.0",
     docs_url="/api/docs",  # Swagger page
+    lifespan=lifespan,
 )
 
 app.add_middleware(
