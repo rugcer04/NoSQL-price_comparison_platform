@@ -1,0 +1,53 @@
+{
+  "settings": {
+    "analysis": {
+      "filter": {
+        "lt_synonyms": {
+          "type": "synonym_graph",
+          "synonyms": [
+            "varškė, varškės sūris",
+            "gira, kvasas",
+            "spraginti kukurūzai, spragėsiai, popkornas",
+            "energinis gėrimas, energetinis gėrimas, energetinis",
+            "makaronai, pasta",
+            "guminukai, guminiai saldainiai"
+          ]
+        }
+      },
+      "analyzer": {
+        "lt_index": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": ["lowercase", "asciifolding"]
+        },
+        "lt_search": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": ["lowercase", "asciifolding", "lt_synonyms"]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "product_id": { "type": "keyword" },
+      "name": {
+        "type": "text",
+        "analyzer": "lt_index",
+        "search_analyzer": "lt_search",
+        "fields": { "keyword": { "type": "keyword" } }
+      },
+      "brand": {
+        "type": "text",
+        "analyzer": "lt_index",
+        "search_analyzer": "lt_search",
+        "fields": { "keyword": { "type": "keyword" } }
+      },
+      "category": { "type": "keyword" },
+      "ean": { "type": "keyword" },
+      "quantity": { "type": "float" },
+      "unit": { "type": "keyword" },
+      "attributes": { "type": "flattened" }
+    }
+  }
+}
