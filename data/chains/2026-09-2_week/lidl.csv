@@ -1,0 +1,173 @@
+chain,chain_product_code,name,brand,ean,category,quantity,unit,price,promo_price,promo_from,promo_until,card_price,in_stock
+lidl,LIDL-39473,"Dvaro Pienas, 2.5%, 1 l",Dvaro,4770000000001,milk,1,l,1.14,,,,,true
+lidl,LIDL-49008,"Dvaro Pienas, 3.2%, 1 l",Dvaro,4770000000002,milk,1,l,1.17,,,,,true
+lidl,LIDL-47880,"Dvaro Pienas, 2.5%, 2 l",Dvaro,,milk,2,l,2.15,,,,,true
+lidl,LIDL-74094,"Rokiškio Naminis Pienas, 2.5%, 1 l",Rokiškio,,milk,1,l,1.13,,,,,true
+lidl,LIDL-51555,"Rokiškio Naminis Pienas, 3.5%, 1 l",Rokiškio,4770000000006,milk,1,l,1.11,,,,,true
+lidl,LIDL-72888,"Rokiškio Naminis Pienas, 2.5%, 2 l",Rokiškio,4770000000007,milk,2,l,2.14,,,,,true
+lidl,LIDL-83464,"Pieno Žvaigždės Pienas, 1.5%, 1 l",Pieno žvaigždės,4770000000009,milk,1,l,1.06,,,,,true
+lidl,LIDL-45842,"Pieno Žvaigždės Pienas, 2.5%, 1 l",Pieno žvaigždės,,milk,1,l,1.04,,,,,true
+lidl,LIDL-47721,"Pieno Žvaigždės Pienas, 3.5%, 1 l",Pieno žvaigždės,4770000000011,milk,1,l,1.06,,,,0.95,true
+lidl,LIDL-25974,"Pieno Žvaigždės Pienas, 1.5%, 2 l",Pieno žvaigždės,4770000000012,milk,2,l,1.96,1.23,2026-09-08,2026-09-14,,true
+lidl,LIDL-85166,"Pieno Žvaigždės Pienas, 2.5%, 2 l",Pieno žvaigždės,4770000000013,milk,2,l,2.02,,,,,true
+lidl,LIDL-98686,"Pieno Žvaigždės Pienas, 3.5%, 2 l",Pieno žvaigždės,4770000000014,milk,2,l,2.04,1.51,2026-09-08,2026-09-14,1.84,true
+lidl,LIDL-81197,"Žemaitijos Pienas, 2.5%, 1 l",Žemaitijos,4770000000015,milk,1,l,1.18,,,,,true
+lidl,LIDL-59767,"Žemaitijos Pienas, 3.5%, 1 l",Žemaitijos,,milk,1,l,1.17,,,,1.05,true
+lidl,LIDL-61712,"Žemaitijos Pienas, 2.5%, 2 l",Žemaitijos,,milk,2,l,2.3,,,,,true
+lidl,LIDL-55237,"Žemaitijos Pienas, 3.5%, 2 l",Žemaitijos,4770000000018,milk,2,l,2.23,,,,,true
+lidl,LIDL-29198,"Activia Jogurtas, Natūralus, 140 g",Activia,4770000000019,yogurt,140,g,0.86,,,,,true
+lidl,LIDL-48070,"Activia Jogurtas, Braškių, 140 g",Activia,4770000000020,yogurt,140,g,0.85,,,,,true
+lidl,LIDL-15513,"Activia Jogurtas, Mėlynių, 140 g",Activia,,yogurt,140,g,0.84,,,,,true
+lidl,LIDL-47700,"Activia Jogurtas, Persikų, 140 g",Activia,,yogurt,140,g,0.85,,,,,true
+lidl,LIDL-67983,"Svalya Graikiškas Jogurtas, Natūralus, 400 g",Svalya,4770000000025,yogurt,400,g,1.97,,,,,true
+lidl,LIDL-43612,"Svalya Graikiškas Jogurtas, Vanilės, 400 g",Svalya,4770000000027,yogurt,400,g,2.02,,,,,true
+lidl,LIDL-72793,"Dvaro Kefyras, 2.5%, 0.5 l",Dvaro,4770000000028,yogurt,0.5,l,0.76,,,,,true
+lidl,LIDL-38047,"Dvaro Kefyras, 3.2%, 0.5 l",Dvaro,4770000000029,yogurt,0.5,l,0.75,,,,,true
+lidl,LIDL-80592,"Dvaro Kefyras, 3.2%, 1 l",Dvaro,4770000000031,yogurt,1,l,1.48,,,,1.33,true
+lidl,LIDL-45537,"Rokiškio Kefyras, 1.0%, 1 l",Rokiškio,4770000000032,yogurt,1,l,1.4,,,,,true
+lidl,LIDL-83664,"Rokiškio Kefyras, 2.5%, 1 l",Rokiškio,4770000000033,yogurt,1,l,1.4,,,,,true
+lidl,LIDL-45601,"Saulės Pievos Sviestas, 82%, 200 g",Saulės pievos,4770000000034,butter,200,g,1.14,,,,,true
+lidl,LIDL-27992,"Rokiškio Sviestas, 82%, 200 g",Rokiškio,4770000000035,butter,200,g,1.54,,,,,true
+lidl,LIDL-24316,"Dvaro Sviestas, 72.5%, 200 g",Dvaro,4770000000036,butter,200,g,1.27,,,,,true
+lidl,LIDL-90698,"Dvaro Sviestas, 82%, 200 g",Dvaro,4770000000037,butter,200,g,1.27,,,,1.14,true
+lidl,LIDL-41363,"Valio Sviestas, 82%, 500 g",Valio,4770000000039,butter,500,g,3.79,,,,,true
+lidl,LIDL-16653,"Džiugas Kietasis Sūris, 24 Mėn., 180 g",Džiugas,4770000000041,cheese,180,g,4.35,3.54,2026-09-08,2026-09-14,,false
+lidl,LIDL-97796,"Džiugas Kietasis Sūris, 36 Mėn., 180 g",Džiugas,4770000000042,cheese,180,g,4.23,,,,,true
+lidl,LIDL-79604,"Džiugas Kietasis Sūris, 12 Mėn., 300 g",Džiugas,4770000000043,cheese,300,g,6.97,,,,,true
+lidl,LIDL-93616,"Džiugas Kietasis Sūris, 36 Mėn., 300 g",Džiugas,4770000000045,cheese,300,g,6.72,,,,,true
+lidl,LIDL-40518,"Rokiškio Fermentinis Sūris, Gouda, 250 g",Rokiškio,4770000000046,cheese,250,g,2.23,,,,,true
+lidl,LIDL-16880,"Rokiškio Fermentinis Sūris, Edam, 250 g",Rokiškio,4770000000047,cheese,250,g,2.22,,,,,true
+lidl,LIDL-23133,"Rokiškio Fermentinis Sūris, Gouda, 500 g",Rokiškio,4770000000048,cheese,500,g,4.29,,,,,true
+lidl,LIDL-64172,"Rokiškio Fermentinis Sūris, Edam, 500 g",Rokiškio,4770000000049,cheese,500,g,4.38,,,,,true
+lidl,LIDL-53292,"Galbani Mozzarella Sūris, 125 g",Galbani,4770000000050,cheese,125,g,1.64,,,,,false
+lidl,LIDL-71918,"Dvaro Varškė, 0.5%, 200 g",Dvaro,4770000000051,cheese,200,g,0.95,,,,,true
+lidl,LIDL-23178,"Dvaro Varškė, 9%, 200 g",Dvaro,,cheese,200,g,0.93,,,,,true
+lidl,LIDL-28018,"Dvaro Varškė, 9%, 400 g",Dvaro,4770000000054,cheese,400,g,1.84,,,,,true
+lidl,LIDL-10679,"Rokiškio Varškė, 5%, 200 g",Rokiškio,,cheese,200,g,1.04,,,,,true
+lidl,LIDL-82135,"Vilniaus Paukštynas Kiaušiniai, M, 10 vnt",Vilniaus paukštynas,4770000000056,eggs,10,vnt,2.4,,,,,true
+lidl,LIDL-30701,"Vilniaus Paukštynas Kiaušiniai, L, 10 vnt",Vilniaus paukštynas,,eggs,10,vnt,2.37,,,,,true
+lidl,LIDL-63334,"Vilniaus Paukštynas Kiaušiniai, M, 30 vnt",Vilniaus paukštynas,4770000000058,eggs,30,vnt,6.8,,,,,true
+lidl,LIDL-95575,"Vilniaus Paukštynas Kiaušiniai, L, 30 vnt",Vilniaus paukštynas,4770000000059,eggs,30,vnt,6.9,4.91,2026-09-08,2026-09-14,,true
+lidl,LIDL-72580,"Vilniaus Bočių Duona, Pjaustyta, 400 g",Vilniaus,,bread,400,g,0.67,,,,,false
+lidl,LIDL-95267,"Vilniaus Bočių Duona, Nepjaustyta, 400 g",Vilniaus,4770000000062,bread,400,g,0.7,,,,,true
+lidl,LIDL-36143,"Vilniaus Bočių Duona, Pjaustyta, 800 g",Vilniaus,4770000000063,bread,800,g,1.3,,,,,true
+lidl,LIDL-47649,"Vilniaus Bočių Duona, Nepjaustyta, 800 g",Vilniaus,4770000000064,bread,800,g,1.32,1.0,2026-09-08,2026-09-14,,true
+lidl,LIDL-47409,"Gardėsis Baltas Batonas, Pjaustytas, 400 g",Gardėsis,4770000000066,bread,400,g,1.11,0.76,2026-09-08,2026-09-14,,true
+lidl,LIDL-94659,"Gardėsis Baltas Batonas, Nepjaustytas, 400 g",Gardėsis,,bread,400,g,1.11,,,,,true
+lidl,LIDL-17754,"Biržų Duona Su Saulėgrąžomis, Pjaustyta, 400 g",Biržų,4770000000068,bread,400,g,1.24,,,,,true
+lidl,LIDL-21725,"Biržų Duona Su Saulėgrąžomis, Pjaustyta, 800 g",Biržų,,bread,800,g,2.32,,,,,true
+lidl,LIDL-40437,"Illy Espresso Classico Kava, Malta, 250 g",Illy,,coffee,250,g,8.1,,,,,true
+lidl,LIDL-14888,"Illy Espresso Classico Kava, Malta, 500 g",Illy,4770000000074,coffee,500,g,15.36,,,,,true
+lidl,LIDL-64773,"Lavazza Qualita Oro Kava, Malta, 250 g",Lavazza,4770000000076,coffee,250,g,5.41,,,,,true
+lidl,LIDL-33040,"Lavazza Qualita Oro Kava, Pupelės, 250 g",Lavazza,4770000000077,coffee,250,g,5.21,,,,,true
+lidl,LIDL-14763,"Lavazza Qualita Oro Kava, Malta, 500 g",Lavazza,4770000000078,coffee,500,g,10.37,,,,,true
+lidl,LIDL-62034,"Lavazza Qualita Oro Kava, Pupelės, 500 g",Lavazza,4770000000079,coffee,500,g,10.42,,,,,true
+lidl,LIDL-34420,"Jacobs Krönung Kava, Pupelės, 250 g",Jacobs,4770000000081,coffee,250,g,4.73,,,,,true
+lidl,LIDL-47941,"Jacobs Krönung Kava, Malta, 500 g",Jacobs,4770000000082,coffee,500,g,9.29,,,,,true
+lidl,LIDL-14910,"Jacobs Krönung Kava, Pupelės, 500 g",Jacobs,4770000000083,coffee,500,g,8.92,,,,,true
+lidl,LIDL-11214,"Paulig Presidentti Kava, Malta, 500 g",Paulig,4770000000084,coffee,500,g,8.78,,,,,true
+lidl,LIDL-49110,"Paulig Presidentti Kava, Pupelės, 500 g",Paulig,4770000000085,coffee,500,g,8.35,,,,,true
+lidl,LIDL-84443,"Nescafé Gold Tirpioji Kava, 100 g",Nescafé,,coffee,100,g,5.12,,,,,true
+lidl,LIDL-89007,"Nescafé Gold Tirpioji Kava, 200 g",Nescafé,4770000000087,coffee,200,g,10.07,,,,9.06,true
+lidl,LIDL-24064,"Lipton Arbata, Juodoji, 20 vnt",Lipton,4770000000088,tea,20,vnt,1.7,,,,,true
+lidl,LIDL-53914,"Lipton Arbata, Žalioji, 20 vnt",Lipton,4770000000089,tea,20,vnt,1.68,,,,,true
+lidl,LIDL-47298,"Lipton Arbata, Citrininė, 20 vnt",Lipton,4770000000090,tea,20,vnt,1.67,,,,1.5,true
+lidl,LIDL-69552,"Lipton Arbata, Juodoji, 50 vnt",Lipton,4770000000091,tea,50,vnt,4.02,,,,,true
+lidl,LIDL-94058,"Lipton Arbata, Žalioji, 50 vnt",Lipton,4770000000092,tea,50,vnt,3.97,3.22,2026-09-08,2026-09-14,,true
+lidl,LIDL-78723,"Ahmad Tea Arbata, Earl Grey, 25 vnt",Ahmad Tea,4770000000094,tea,25,vnt,2.81,,,,2.53,true
+lidl,LIDL-74738,"Ahmad Tea Arbata, English Breakfast, 25 vnt",Ahmad Tea,,tea,25,vnt,2.86,,,,,true
+lidl,LIDL-27589,"Greenfield Žalioji Arbata, 25 vnt",Greenfield,,tea,25,vnt,2.61,,,,,true
+lidl,LIDL-76088,"Milka Pieninis Šokoladas, Su Lazdynų Riešutais, 95 g",Milka,4770000000097,sweets,95,g,2.1,,,,,true
+lidl,LIDL-71344,"Milka Pieninis Šokoladas, Alpių Pieno, 95 g",Milka,4770000000098,sweets,95,g,2.06,,,,,true
+lidl,LIDL-45761,"Milka Pieninis Šokoladas, Su Braškėmis, 95 g",Milka,4770000000099,sweets,95,g,2.12,,,,,true
+lidl,LIDL-35272,"Milka Pieninis Šokoladas, Su Ryžių Traškučiais, 95 g",Milka,4770000000100,sweets,95,g,2.13,,,,1.92,true
+lidl,LIDL-24764,"Lindt Excellence Juodasis Šokoladas, 70%, 100 g",Lindt,4770000000101,sweets,100,g,4.49,,,,,true
+lidl,LIDL-70150,"Rūta Pieninis Šokoladas, Su Riešutais, 100 g",Rūta,4770000000104,sweets,100,g,1.63,,,,,true
+lidl,LIDL-94972,"Rūta Pieninis Šokoladas, Su Razinomis, 100 g",Rūta,4770000000105,sweets,100,g,1.6,,,,,true
+lidl,LIDL-43720,"Rūta Pieninis Šokoladas, Klasikinis, 200 g",Rūta,4770000000106,sweets,200,g,3.07,,,,,true
+lidl,LIDL-34405,"Rūta Pieninis Šokoladas, Su Riešutais, 200 g",Rūta,4770000000107,sweets,200,g,3.06,,,,,true
+lidl,LIDL-11846,"Rūta Pieninis Šokoladas, Su Razinomis, 200 g",Rūta,4770000000108,sweets,200,g,3.05,,,,,true
+lidl,LIDL-54185,"Ritter Sport Šokoladas, Su Lazdynų Riešutais, 100 g",Ritter Sport,4770000000109,sweets,100,g,2.12,,,,,true
+lidl,LIDL-48669,"Ritter Sport Šokoladas, Jogurtinis, 100 g",Ritter Sport,4770000000110,sweets,100,g,2.05,,,,,true
+lidl,LIDL-84420,"Karūna Juodasis Šokoladas, 50%, 100 g",Karūna,4770000000111,sweets,100,g,1.48,,,,,true
+lidl,LIDL-98395,"Karūna Juodasis Šokoladas, 70%, 100 g",Karūna,4770000000112,sweets,100,g,1.51,,,,,true
+lidl,LIDL-35318,"Sour Patch Kids Guminukai, 99 g",Sour Patch,4770000000113,sweets,99,g,2.69,,,,,true
+lidl,LIDL-33002,"Haribo Guminukai, Goldbären, 100 g",Haribo,,sweets,100,g,1.53,,,,,true
+lidl,LIDL-90079,"Haribo Guminukai, Happy Cola, 100 g",Haribo,4770000000115,sweets,100,g,1.5,,,,1.35,false
+lidl,LIDL-63148,"Haribo Guminukai, Happy Cola, 200 g",Haribo,4770000000117,sweets,200,g,2.86,,,,,true
+lidl,LIDL-66059,"Rūta Karvutė Saldainiai, 150 g",Rūta,4770000000118,sweets,150,g,1.94,,,,,true
+lidl,LIDL-77538,"Rūta Karvutė Saldainiai, 300 g",Rūta,4770000000119,sweets,300,g,3.82,,,,,true
+lidl,LIDL-52982,"Coca-Cola Gazuotas Gėrimas, Original, 0.5 l",Coca-Cola,4770000000120,soft_drinks,0.5,l,0.92,0.68,2026-09-08,2026-09-14,,true
+lidl,LIDL-21368,"Coca-Cola Gazuotas Gėrimas, Zero, 0.5 l",Coca-Cola,,soft_drinks,0.5,l,0.88,,,,,true
+lidl,LIDL-97720,"Coca-Cola Gazuotas Gėrimas, Zero, 1.5 l",Coca-Cola,,soft_drinks,1.5,l,2.64,2.13,2026-09-08,2026-09-14,,true
+lidl,LIDL-22502,"Sprite Gaivusis Gėrimas, 330 ml",Sprite,4770000000124,soft_drinks,330,ml,0.62,0.48,2026-09-08,2026-09-14,,true
+lidl,LIDL-34219,"Sprite Gaivusis Gėrimas, 500 ml",Sprite,4770000000125,soft_drinks,500,ml,0.91,,,,,true
+lidl,LIDL-28430,"Sprite Gaivusis Gėrimas, 850 ml",Sprite,4770000000126,soft_drinks,850,ml,1.49,1.12,2026-09-08,2026-09-14,,true
+lidl,LIDL-52415,"Fanta Gazuotas Gėrimas, Apelsinų, 0.5 l",Fanta,4770000000127,soft_drinks,0.5,l,0.84,,,,,true
+lidl,LIDL-42512,"Fanta Gazuotas Gėrimas, Exotic, 0.5 l",Fanta,4770000000128,soft_drinks,0.5,l,0.84,,,,,true
+lidl,LIDL-10895,"Fanta Gazuotas Gėrimas, Apelsinų, 1.5 l",Fanta,,soft_drinks,1.5,l,2.43,,,,,true
+lidl,LIDL-44181,"Fanta Gazuotas Gėrimas, Exotic, 1.5 l",Fanta,4770000000130,soft_drinks,1.5,l,2.37,,,,,true
+lidl,LIDL-60275,"Pepsi Gazuotas Gėrimas, Original, 0.5 l",Pepsi,4770000000131,soft_drinks,0.5,l,0.8,,,,,true
+lidl,LIDL-40870,"Pepsi Gazuotas Gėrimas, Max, 0.5 l",Pepsi,,soft_drinks,0.5,l,0.82,,,,0.74,true
+lidl,LIDL-44995,"Pepsi Gazuotas Gėrimas, Max, 1.5 l",Pepsi,4770000000134,soft_drinks,1.5,l,2.28,,,,,true
+lidl,LIDL-49576,"Volfas Engelman Gira, Šviesi, 0.5 l",Volfas Engelman,4770000000136,soft_drinks,0.5,l,0.77,,,,,true
+lidl,LIDL-86344,"Volfas Engelman Gira, Klasikinė, 1.5 l",Volfas Engelman,4770000000137,soft_drinks,1.5,l,2.15,,,,,true
+lidl,LIDL-85088,"Volfas Engelman Gira, Šviesi, 1.5 l",Volfas Engelman,4770000000138,soft_drinks,1.5,l,2.19,,,,,true
+lidl,LIDL-11498,"Red Bull Energinis Gėrimas, Original, 250 ml",Red Bull,,soft_drinks,250,ml,1.58,,,,,true
+lidl,LIDL-44282,"Red Bull Energinis Gėrimas, Sugarfree, 250 ml",Red Bull,4770000000140,soft_drinks,250,ml,1.63,,,,,true
+lidl,LIDL-95679,"Red Bull Energinis Gėrimas, Tropical, 250 ml",Red Bull,,soft_drinks,250,ml,1.6,,,,,false
+lidl,LIDL-57127,"Red Bull Energinis Gėrimas, Original, 355 ml",Red Bull,4770000000142,soft_drinks,355,ml,2.19,,,,,true
+lidl,LIDL-40972,"Red Bull Energinis Gėrimas, Sugarfree, 355 ml",Red Bull,4770000000143,soft_drinks,355,ml,2.13,1.31,2026-09-08,2026-09-14,,true
+lidl,LIDL-18142,"Red Bull Energinis Gėrimas, Tropical, 355 ml",Red Bull,,soft_drinks,355,ml,2.15,,,,1.94,true
+lidl,LIDL-97528,"Brite Natūralus Energinis Gėrimas, Citrina Ir Laimas, 330 ml",Brite,4770000000145,soft_drinks,330,ml,1.95,,,,,true
+lidl,LIDL-25495,"Brite Natūralus Energinis Gėrimas, Uogos, 330 ml",Brite,4770000000146,soft_drinks,330,ml,1.88,1.25,2026-09-08,2026-09-14,,true
+lidl,LIDL-71000,"Monster Energy Energinis Gėrimas, Original, 500 ml",Monster,4770000000147,soft_drinks,500,ml,1.94,,,,,true
+lidl,LIDL-50213,"Monster Energy Energinis Gėrimas, Ultra, 500 ml",Monster,,soft_drinks,500,ml,2.0,,,,,true
+lidl,LIDL-30934,"Neptūnas Mineralinis Vanduo, Gazuotas, 0.5 l",Neptūnas,4770000000149,water,0.5,l,0.29,,,,0.26,true
+lidl,LIDL-63138,"Neptūnas Mineralinis Vanduo, Negazuotas, 0.5 l",Neptūnas,4770000000150,water,0.5,l,0.29,,,,,true
+lidl,LIDL-99925,"Neptūnas Mineralinis Vanduo, Gazuotas, 1 l",Neptūnas,4770000000151,water,1,l,0.53,,,,,true
+lidl,LIDL-50760,"Neptūnas Mineralinis Vanduo, Gazuotas, 1.5 l",Neptūnas,4770000000153,water,1.5,l,0.82,,,,,true
+lidl,LIDL-93717,"Akvilė Natūralus Mineralinis Vanduo, Gazuotas, 0.5 l",Akvilė,4770000000155,water,0.5,l,0.26,,,,,false
+lidl,LIDL-58174,"Akvilė Natūralus Mineralinis Vanduo, Gazuotas, 1 l",Akvilė,4770000000157,water,1,l,0.49,,,,,false
+lidl,LIDL-90560,"Akvilė Natūralus Mineralinis Vanduo, Negazuotas, 1 l",Akvilė,4770000000158,water,1,l,0.5,,,,,true
+lidl,LIDL-38947,"Akvilė Natūralus Mineralinis Vanduo, Gazuotas, 1.5 l",Akvilė,4770000000159,water,1.5,l,0.73,,,,0.66,true
+lidl,LIDL-38721,"Akvilė Natūralus Mineralinis Vanduo, Negazuotas, 1.5 l",Akvilė,4770000000160,water,1.5,l,0.73,,,,,true
+lidl,LIDL-27507,"Vytautas Mineralinis Vanduo, 0.5 l",Vytautas,4770000000161,water,0.5,l,0.38,0.32,2026-09-08,2026-09-14,,true
+lidl,LIDL-30078,"Vytautas Mineralinis Vanduo, 1.5 l",Vytautas,4770000000163,water,1.5,l,1.06,,,,,true
+lidl,LIDL-64505,"Elmenhorster Sultys, Apelsinų, 1 l",Elmenhorster,4770000000167,juice,1,l,1.66,,,,,true
+lidl,LIDL-81989,"Elmenhorster Sultys, Obuolių, 1 l",Elmenhorster,4770000000168,juice,1,l,1.64,,,,,true
+lidl,LIDL-71712,"Rauch Happy Day Sultys, Apelsinų, 1 l",Rauch,4770000000169,juice,1,l,2.71,,,,,true
+lidl,LIDL-80453,"Rauch Happy Day Sultys, Ananasų, 1 l",Rauch,,juice,1,l,2.82,,,,,false
+lidl,LIDL-97044,"Barilla Makaronai, Spagečiai, 500 g",Barilla,4770000000171,pasta_grains,500,g,1.56,,,,,true
+lidl,LIDL-38627,"Barilla Makaronai, Penne, 500 g",Barilla,4770000000172,pasta_grains,500,g,1.47,,,,,true
+lidl,LIDL-42435,"Barilla Makaronai, Fusilli, 500 g",Barilla,4770000000173,pasta_grains,500,g,1.52,,,,,true
+lidl,LIDL-99173,"Barilla Makaronai, Farfalle, 500 g",Barilla,4770000000174,pasta_grains,500,g,1.52,,,,,true
+lidl,LIDL-88094,"Barilla Makaronai, Spagečiai, 1000 g",Barilla,4770000000175,pasta_grains,1000,g,2.86,,,,,true
+lidl,LIDL-20730,"Barilla Makaronai, Penne, 1000 g",Barilla,4770000000176,pasta_grains,1000,g,2.91,,,,,true
+lidl,LIDL-78879,"Barilla Makaronai, Fusilli, 1000 g",Barilla,,pasta_grains,1000,g,2.82,,,,,true
+lidl,LIDL-68556,"Barilla Makaronai, Farfalle, 1000 g",Barilla,4770000000178,pasta_grains,1000,g,2.83,,,,,true
+lidl,LIDL-79228,"Panzani Makaronai, Spagečiai, 500 g",Panzani,4770000000179,pasta_grains,500,g,1.27,1.04,2026-09-08,2026-09-14,,true
+lidl,LIDL-57419,"Panzani Makaronai, Penne, 500 g",Panzani,,pasta_grains,500,g,1.25,,,,,true
+lidl,LIDL-20237,"Panzani Makaronai, Spagečiai, 1000 g",Panzani,4770000000181,pasta_grains,1000,g,2.37,,,,,true
+lidl,LIDL-24707,"Malsena Makaronai, Spagečiai, 500 g",Malsena,4770000000183,pasta_grains,500,g,0.85,,,,,true
+lidl,LIDL-18094,"Malsena Makaronai, Kriauklytės, 500 g",Malsena,4770000000184,pasta_grains,500,g,0.86,,,,0.77,true
+lidl,LIDL-81781,"Malsena Grikiai, 400 g",Malsena,4770000000185,pasta_grains,400,g,0.93,,,,,true
+lidl,LIDL-76255,"Malsena Grikiai, 800 g",Malsena,4770000000186,pasta_grains,800,g,1.83,1.13,2026-09-08,2026-09-14,,true
+lidl,LIDL-36497,"Ūkio Ryžiai, Ilgagrūdžiai, 500 g",Ūkio,,pasta_grains,500,g,1.31,,,,,true
+lidl,LIDL-85065,"Ūkio Ryžiai, Basmati, 500 g",Ūkio,4770000000188,pasta_grains,500,g,1.3,,,,,true
+lidl,LIDL-80341,"Ūkio Ryžiai, Ilgagrūdžiai, 1000 g",Ūkio,4770000000189,pasta_grains,1000,g,2.58,,,,2.32,true
+lidl,LIDL-31566,"Malsena Avižiniai Dribsniai, 500 g",Malsena,,pasta_grains,500,g,0.76,,,,,false
+lidl,LIDL-53007,"Malsena Avižiniai Dribsniai, 1000 g",Malsena,4770000000192,pasta_grains,1000,g,1.46,1.03,2026-09-08,2026-09-14,,false
+lidl,LIDL-78202,"Chiquita Bananai, 1 kg",Chiquita,4770000000193,fruit,1,kg,1.44,,,,1.3,true
+lidl,LIDL-67912,"Jaffa Apelsinai, 1 kg",Jaffa,4770000000194,fruit,1,kg,1.73,,,,,true
+lidl,LIDL-99167,"Ligol Obuoliai, Gala, 1 kg",Ligol,4770000000196,fruit,1,kg,1.49,,,,1.34,true
+lidl,LIDL-36922,"Ligol Obuoliai, Golden, 1 kg",Ligol,4770000000197,fruit,1,kg,1.53,,,,,true
+lidl,LIDL-86434,"Zespri Kiviai, Žalieji, 0.5 kg",Zespri,4770000000198,fruit,0.5,kg,2.92,,,,,true
+lidl,LIDL-74071,"Zespri Kiviai, Auksiniai, 0.5 kg",Zespri,4770000000199,fruit,0.5,kg,2.85,,,,,true
+lidl,LIDL-21919,"Ūkio Bulvės, 2 kg",Ūkio,4770000000200,vegetables,2,kg,1.75,,,,,true
+lidl,LIDL-76895,"Ūkio Bulvės, 5 kg",Ūkio,4770000000201,vegetables,5,kg,4.08,,,,,true
+lidl,LIDL-27294,"Bonduelle Konservuoti Žirneliai, 400 g",Bonduelle,4770000000205,vegetables,400,g,1.75,,,,,true
+lidl,LIDL-77272,"Mr.Check Spraginti Kukurūzai, Su Druska, 150 g",Mr.Check,4770000000206,snacks,150,g,1.44,1.21,2026-09-08,2026-09-14,,true
+lidl,LIDL-64450,"Mr.Check Spraginti Kukurūzai, Karamelizuoti, 200 g",Mr.Check,4770000000207,snacks,200,g,1.53,1.25,2026-09-08,2026-09-14,1.38,true
+lidl,LIDL-69873,"Samlip Jūrų Dumblių Užkandis, Vasabio Skonio, 12 g",Samlip,4770000000208,snacks,12,g,2.02,,,,,true
+lidl,LIDL-83912,"Samlip Jūrų Dumblių Užkandis, Su Druska, 12 g",Samlip,4770000000209,snacks,12,g,1.97,,,,1.77,true
