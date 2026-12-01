@@ -8,7 +8,7 @@ from datetime import date, timedelta
 from itertools import product
 from pathlib import Path
 
-from products import PRODUCTS
+from products import PRODUCTS, CATEGORY_NAMES
 
 # Fiksuotas atsitiktinumas: kiekvieną kartą susidaro tie patys failai
 random.seed(42)
@@ -19,7 +19,7 @@ DATA_DIR = Path(__file__).parent.parent / "data"
 CANONICAL_COLUMNS = ["product_id", "name", "brand", "category", "quantity",
                      "unit", "ean", "price", "attributes"]
 
-CHAIN_COLUMNS = ["chain", "chain_product_code", "name", "brand", "ean",
+CHAIN_COLUMNS = ["chain", "price_date", "chain_product_code", "name", "brand", "ean",
                  "category", "quantity", "unit", "price", "promo_price",
                  "promo_from", "promo_until", "card_price", "in_stock"]
 
@@ -115,7 +115,7 @@ def maxima_name(p):
     """Produktas pirmas, prekės ženklas po jo: 'Pienas Dvaro 2.5% 1 l'"""
     base = p["base_name"]
     if base.startswith(p["brand"]):
-        rest = base[len(p["brand"]):].strip()                 # 'pienas'
+        rest = base[len(p["brand"]):].strip()           # 'pienas'
         base = rest[0].upper() + rest[1:] + " " + p["brand"]  # 'Pienas Dvaro'
     return " ".join([base] + p["attribute_words"] + [size_text(p["quantity"], p["unit"])])
 
@@ -142,10 +142,10 @@ def iki_name(p):
 # ---------------------------------------------------------------
 
 CHAINS = {
-    "rimi":   {"prefix": "RIMI", "price_factor": 1.05, "name_style": rimi_name},
-    "maxima": {"prefix": "MX",   "price_factor": 1.00, "name_style": maxima_name},
-    "lidl":   {"prefix": "LIDL", "price_factor": 0.95, "name_style": lidl_name},
-    "iki":    {"prefix": "IKI",  "price_factor": 1.02, "name_style": iki_name},
+    "rimi":   {"name": "Rimi",   "prefix": "RIMI", "price_factor": 1.05, "name_style": rimi_name},
+    "maxima": {"name": "Maxima", "prefix": "MX",   "price_factor": 1.00, "name_style": maxima_name},
+    "lidl":   {"name": "Lidl",   "prefix": "LIDL", "price_factor": 0.95, "name_style": lidl_name},
+    "iki":    {"name": "Iki",    "prefix": "IKI",  "price_factor": 1.02, "name_style": iki_name},
 }
 
 ASSORTMENT_SHARE = 0.85   # tinklas turi ~85 % prekių
@@ -172,7 +172,7 @@ def build_chain_catalog(chain, settings, canonical):
             "name": settings["name_style"](p),
             # Pradinė kaina: bazinė × tinklo koeficientas × ±3 % atsitiktinumo
             "start_price": p["price"] * settings["price_factor"] * random.uniform(0.97, 1.03),
-            # Kai kurios prekės be EAN
+            # Kai kurios prekės be EAN (CSV faile tuščias laukas)
             "ean": "" if random.random() < NO_EAN_SHARE else p["ean"],
             # Kai kurios prekės turi kainą su kortele
             "has_card_price": random.random() < CARD_SHARE,
@@ -219,6 +219,7 @@ def build_week(chain, catalog, week_number, week_start):
         p = item["product"]
         rows.append({
             "chain": chain,
+            "price_date": week_start.isoformat(),   # nuo kada galioja šios eilutės kaina
             "chain_product_code": item["chain_product_code"],
             "name": item["name"],
             "brand": p["brand"],
@@ -235,6 +236,38 @@ def build_week(chain, catalog, week_number, week_start):
         })
 
     return rows
+
+
+# ---------------------------------------------------------------
+# 5 DALIS: TINKLŲ IR KATEGORIJŲ SĄRAŠAI (MongoDB kolekcijoms)
+# ---------------------------------------------------------------
+
+def build_chains_list():
+    """Tinklų sąrašas: kodas ir pavadinimas."""
+    return [{"code": code, "name": settings["name"]} for code, settings in CHAINS.items()]
+
+
+def build_categories_list():
+    """Kategorijų sąrašas: kodas, lietuviškas pavadinimas ir atributų raktai."""
+    attributes_by_category = {}
+
+    for item in PRODUCTS:
+        category = item["category"]
+        if category not in attributes_by_category:
+            attributes_by_category[category] = []
+        # Surenkame visus šios kategorijos atributų raktus be pasikartojimų
+        for key in item["attributes"]:
+            if key not in attributes_by_category[category]:
+                attributes_by_category[category].append(key)
+
+    return [
+        {
+            "code": category,
+            "name": CATEGORY_NAMES.get(category, category),   # jei pavadinimo nėra – kodas
+            "attributes": ";".join(keys),
+        }
+        for category, keys in attributes_by_category.items()
+    ]
 
 
 # ---------------------------------------------------------------
@@ -256,6 +289,10 @@ def save_csv(rows, columns, path):
 if __name__ == "__main__":
     canonical = build_products()
     save_csv(canonical, CANONICAL_COLUMNS, DATA_DIR / "canonical_products.csv")
+
+    # Tinklų ir kategorijų sąrašai
+    save_csv(build_chains_list(), ["code", "name"], DATA_DIR / "chains.csv")
+    save_csv(build_categories_list(), ["code", "name", "attributes"], DATA_DIR / "categories.csv")
 
     # Kiekvieno tinklo asortimentas sudaromas vieną kartą
     catalogs = {}

@@ -1,0 +1,17 @@
+code,name,attributes
+milk,Pienas,fat_pct
+yogurt,Jogurtai ir kefyrai,flavor;fat_pct
+butter,Sviestas,fat_pct
+cheese,Sūriai ir varškė,aging;type;fat_pct
+eggs,Kiaušiniai,egg_size
+bread,Duona,sliced;type
+coffee,Kava,type
+tea,Arbata,type
+sweets,Saldumynai,flavor;cocoa;type
+soft_drinks,Gaivieji gėrimai,type;flavor
+water,Vanduo,type
+juice,Sultys,flavor
+pasta_grains,Makaronai ir kruopos,type
+fruit,Vaisiai,type
+vegetables,Daržovės,
+snacks,Užkandžiai,flavor

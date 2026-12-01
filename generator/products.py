@@ -1,3 +1,23 @@
+# Kategorijų pavadinimai lietuviškai (rodomi vartotojui)
+CATEGORY_NAMES = {
+    "milk": "Pienas",
+    "yogurt": "Jogurtai ir kefyrai",
+    "butter": "Sviestas",
+    "cheese": "Sūriai ir varškė",
+    "eggs": "Kiaušiniai",
+    "bread": "Duona",
+    "coffee": "Kava",
+    "tea": "Arbata",
+    "sweets": "Saldumynai",
+    "soft_drinks": "Gaivieji gėrimai",
+    "water": "Vanduo",
+    "juice": "Sultys",
+    "pasta_grains": "Makaronai ir kruopos",
+    "fruit": "Vaisiai",
+    "vegetables": "Daržovės",
+    "snacks": "Užkandžiai",
+}
+
 PRODUCTS = [
     # ==========================================================
     # --- Pienas ---

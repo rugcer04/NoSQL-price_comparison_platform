@@ -1,175 +1,175 @@
-chain,chain_product_code,name,brand,ean,category,quantity,unit,price,promo_price,promo_from,promo_until,card_price,in_stock
-maxima,MX-86435,Pienas Dvaro 2.5% 1 l,Dvaro,4770000000001,milk,1,l,1.18,,,,,true
-maxima,MX-28758,Pienas Dvaro 3.2% 1 l,Dvaro,4770000000002,milk,1,l,1.22,,,,,true
-maxima,MX-40433,Pienas Dvaro 2.5% 2 l,Dvaro,4770000000003,milk,2,l,2.32,,,,2.09,true
-maxima,MX-70443,Pienas Dvaro 3.2% 2 l,Dvaro,,milk,2,l,2.35,,,,,true
-maxima,MX-43289,Naminis pienas Rokiškio 3.5% 1 l,Rokiškio,4770000000006,milk,1,l,1.15,0.73,2026-09-08,2026-09-14,1.03,true
-maxima,MX-70236,Naminis pienas Rokiškio 2.5% 2 l,Rokiškio,4770000000007,milk,2,l,2.17,1.41,2026-09-08,2026-09-14,,true
-maxima,MX-97404,Pienas Pieno žvaigždės 1.5% 1 l,Pieno žvaigždės,4770000000009,milk,1,l,1.07,,,,0.96,true
-maxima,MX-11231,Pienas Pieno žvaigždės 2.5% 1 l,Pieno žvaigždės,4770000000010,milk,1,l,1.11,,,,,true
-maxima,MX-47700,Pienas Pieno žvaigždės 1.5% 2 l,Pieno žvaigždės,4770000000012,milk,2,l,2.09,,,,1.88,true
-maxima,MX-98815,Pienas Pieno žvaigždės 2.5% 2 l,Pieno žvaigždės,4770000000013,milk,2,l,2.14,,,,,true
-maxima,MX-81643,Pienas Pieno žvaigždės 3.5% 2 l,Pieno žvaigždės,4770000000014,milk,2,l,2.05,1.38,2026-09-08,2026-09-14,,true
-maxima,MX-30706,Pienas Žemaitijos 2.5% 1 l,Žemaitijos,4770000000015,milk,1,l,1.25,,,,1.12,true
-maxima,MX-19681,Pienas Žemaitijos 3.5% 1 l,Žemaitijos,4770000000016,milk,1,l,1.27,,,,,true
-maxima,MX-55293,Pienas Žemaitijos 3.5% 2 l,Žemaitijos,,milk,2,l,2.43,,,,2.19,true
-maxima,MX-87014,Jogurtas Activia natūralus 140 g,Activia,4770000000019,yogurt,140,g,0.92,,,,,true
-maxima,MX-49210,Jogurtas Activia braškių 140 g,Activia,,yogurt,140,g,0.89,,,,,true
-maxima,MX-93746,Jogurtas Activia mėlynių 140 g,Activia,4770000000021,yogurt,140,g,0.91,,,,,true
-maxima,MX-42780,Jogurtas Rokiškio natūralus 400 g,Rokiškio,4770000000023,yogurt,400,g,1.79,,,,,true
-maxima,MX-69878,Jogurtas Rokiškio vyšnių 400 g,Rokiškio,,yogurt,400,g,1.77,,,,,true
-maxima,MX-49599,Graikiškas jogurtas Svalya natūralus 400 g,Svalya,4770000000025,yogurt,400,g,2.12,,,,,true
-maxima,MX-36111,Graikiškas jogurtas Svalya braškių 400 g,Svalya,4770000000026,yogurt,400,g,2.14,,,,,true
-maxima,MX-60422,Graikiškas jogurtas Svalya vanilės 400 g,Svalya,4770000000027,yogurt,400,g,2.02,,,,,true
-maxima,MX-73335,Kefyras Dvaro 2.5% 0.5 l,Dvaro,4770000000028,yogurt,0.5,l,0.79,,,,,true
-maxima,MX-23979,Kefyras Dvaro 3.2% 0.5 l,Dvaro,4770000000029,yogurt,0.5,l,0.78,0.63,2026-09-08,2026-09-14,,true
-maxima,MX-41091,Kefyras Dvaro 2.5% 1 l,Dvaro,4770000000030,yogurt,1,l,1.49,,,,1.34,true
-maxima,MX-59986,Kefyras Dvaro 3.2% 1 l,Dvaro,4770000000031,yogurt,1,l,1.49,,,,,true
-maxima,MX-84963,Kefyras Rokiškio 1.0% 1 l,Rokiškio,4770000000032,yogurt,1,l,1.52,0.97,2026-09-08,2026-09-14,,true
-maxima,MX-57049,Kefyras Rokiškio 2.5% 1 l,Rokiškio,,yogurt,1,l,1.46,,,,,true
-maxima,MX-85341,Sviestas Saulės pievos 82% 200 g,Saulės pievos,4770000000034,butter,200,g,1.18,,,,,true
-maxima,MX-48780,Sviestas Rokiškio 82% 200 g,Rokiškio,4770000000035,butter,200,g,1.57,,,,1.41,true
-maxima,MX-48696,Sviestas Dvaro 72.5% 200 g,Dvaro,4770000000036,butter,200,g,1.28,,,,,true
-maxima,MX-12875,Sviestas Dvaro 82% 200 g,Dvaro,4770000000037,butter,200,g,1.27,,,,,true
-maxima,MX-96275,Sviestas Valio 82% 200 g,Valio,4770000000038,butter,200,g,1.69,,,,1.52,true
-maxima,MX-61879,Sviestas Valio 82% 500 g,Valio,,butter,500,g,4.02,,,,,true
-maxima,MX-45976,Kietasis sūris Džiugas 12 mėn. 180 g,Džiugas,4770000000040,cheese,180,g,4.48,,,,,true
-maxima,MX-11061,Kietasis sūris Džiugas 24 mėn. 180 g,Džiugas,,cheese,180,g,4.59,,,,,true
-maxima,MX-84177,Kietasis sūris Džiugas 36 mėn. 180 g,Džiugas,4770000000042,cheese,180,g,4.38,,,,,true
-maxima,MX-99889,Kietasis sūris Džiugas 12 mėn. 300 g,Džiugas,4770000000043,cheese,300,g,7.19,,,,,true
-maxima,MX-16428,Kietasis sūris Džiugas 24 mėn. 300 g,Džiugas,4770000000044,cheese,300,g,6.93,,,,,true
-maxima,MX-89482,Kietasis sūris Džiugas 36 mėn. 300 g,Džiugas,4770000000045,cheese,300,g,7.3,,,,6.57,true
-maxima,MX-75107,Fermentinis sūris Rokiškio gouda 250 g,Rokiškio,4770000000046,cheese,250,g,2.35,,,,,true
-maxima,MX-47512,Fermentinis sūris Rokiškio edam 250 g,Rokiškio,4770000000047,cheese,250,g,2.36,,,,,true
-maxima,MX-40162,Fermentinis sūris Rokiškio gouda 500 g,Rokiškio,,cheese,500,g,4.53,2.76,2026-09-08,2026-09-14,,true
-maxima,MX-56179,Mozzarella sūris Galbani 125 g,Galbani,4770000000050,cheese,125,g,1.78,,,,,true
-maxima,MX-38705,Varškė Dvaro 0.5% 200 g,Dvaro,,cheese,200,g,0.98,,,,,true
-maxima,MX-93442,Varškė Dvaro 9% 200 g,Dvaro,,cheese,200,g,1.01,,,,,true
-maxima,MX-34920,Varškė Dvaro 0.5% 400 g,Dvaro,4770000000053,cheese,400,g,1.93,,,,,true
-maxima,MX-42850,Varškė Rokiškio 5% 200 g,Rokiškio,4770000000055,cheese,200,g,1.09,,,,,true
-maxima,MX-98835,Kiaušiniai Vilniaus paukštynas M 10 vnt,Vilniaus paukštynas,,eggs,10,vnt,2.46,,,,,true
-maxima,MX-96400,Kiaušiniai Vilniaus paukštynas L 10 vnt,Vilniaus paukštynas,,eggs,10,vnt,2.47,1.59,2026-09-08,2026-09-14,,true
-maxima,MX-99241,Kiaušiniai Vilniaus paukštynas M 30 vnt,Vilniaus paukštynas,,eggs,30,vnt,7.1,,,,,true
-maxima,MX-27927,Kiaušiniai Vilniaus paukštynas L 30 vnt,Vilniaus paukštynas,4770000000059,eggs,30,vnt,7.3,,,,,true
-maxima,MX-92345,Laisvai laikomų vištų kiaušiniai Ūkio L 10 vnt,Ūkio,4770000000060,eggs,10,vnt,3.5,2.22,2026-09-08,2026-09-14,,true
-maxima,MX-92242,Bočių duona Vilniaus nepjaustyta 400 g,Vilniaus,4770000000062,bread,400,g,0.74,,,,,true
-maxima,MX-94717,Bočių duona Vilniaus pjaustyta 800 g,Vilniaus,,bread,800,g,1.35,,,,1.22,true
-maxima,MX-50492,Duona su medumi Morta nepjaustyta 500 g,Morta,4770000000065,bread,500,g,0.76,,,,,true
-maxima,MX-67779,Baltas batonas Gardėsis pjaustytas 400 g,Gardėsis,4770000000066,bread,400,g,1.2,,,,,true
-maxima,MX-14373,Baltas batonas Gardėsis nepjaustytas 400 g,Gardėsis,4770000000067,bread,400,g,1.2,,,,,true
-maxima,MX-85965,Duona su saulėgrąžomis Biržų pjaustyta 400 g,Biržų,4770000000068,bread,400,g,1.29,0.89,2026-09-08,2026-09-14,,true
-maxima,MX-57823,Duona su saulėgrąžomis Biržų pjaustyta 800 g,Biržų,4770000000069,bread,800,g,2.38,,,,,true
-maxima,MX-27224,Skrudinimo duona Fazer balta 500 g,Fazer,4770000000070,bread,500,g,2.02,,,,,true
-maxima,MX-21813,Skrudinimo duona Fazer pilno grūdo 500 g,Fazer,,bread,500,g,2.01,,,,,true
-maxima,MX-52823,Espresso Classico kava Illy pupelės 250 g,Illy,4770000000073,coffee,250,g,8.73,,,,,true
-maxima,MX-64460,Espresso Classico kava Illy malta 500 g,Illy,4770000000074,coffee,500,g,16.55,,,,,true
-maxima,MX-33021,Espresso Classico kava Illy pupelės 500 g,Illy,4770000000075,coffee,500,g,16.98,,,,,true
-maxima,MX-36318,Qualita Oro kava Lavazza malta 250 g,Lavazza,4770000000076,coffee,250,g,5.66,,,,,true
-maxima,MX-27322,Qualita Oro kava Lavazza pupelės 250 g,Lavazza,4770000000077,coffee,250,g,5.48,,,,,true
-maxima,MX-80701,Qualita Oro kava Lavazza malta 500 g,Lavazza,,coffee,500,g,10.49,,,,9.44,true
-maxima,MX-57953,Qualita Oro kava Lavazza pupelės 500 g,Lavazza,4770000000079,coffee,500,g,10.37,,,,,true
-maxima,MX-75771,Krönung kava Jacobs pupelės 250 g,Jacobs,4770000000081,coffee,250,g,4.97,,,,4.47,true
-maxima,MX-45720,Krönung kava Jacobs malta 500 g,Jacobs,4770000000082,coffee,500,g,9.35,,,,,true
-maxima,MX-31567,Krönung kava Jacobs pupelės 500 g,Jacobs,4770000000083,coffee,500,g,9.31,,,,,true
-maxima,MX-43681,Presidentti kava Paulig malta 500 g,Paulig,4770000000084,coffee,500,g,8.86,6.72,2026-09-08,2026-09-14,,true
-maxima,MX-73156,Presidentti kava Paulig pupelės 500 g,Paulig,4770000000085,coffee,500,g,8.97,,,,,true
-maxima,MX-48684,Gold tirpioji kava Nescafé 100 g,Nescafé,4770000000086,coffee,100,g,5.51,,,,,true
-maxima,MX-71385,Arbata Lipton žalioji 20 vnt,Lipton,4770000000089,tea,20,vnt,1.78,,,,,true
-maxima,MX-28449,Arbata Lipton juodoji 50 vnt,Lipton,,tea,50,vnt,4.37,,,,,true
-maxima,MX-39571,Arbata Lipton žalioji 50 vnt,Lipton,4770000000092,tea,50,vnt,4.37,,,,3.93,true
-maxima,MX-98647,Arbata Lipton citrininė 50 vnt,Lipton,4770000000093,tea,50,vnt,4.37,,,,,true
-maxima,MX-98395,Arbata Ahmad Tea Earl Grey 25 vnt,Ahmad Tea,,tea,25,vnt,3.08,,,,,true
-maxima,MX-83048,Žalioji arbata Greenfield 25 vnt,Greenfield,4770000000096,tea,25,vnt,2.74,,,,2.47,true
-maxima,MX-57942,Pieninis šokoladas Milka su lazdynų riešutais 95 g,Milka,4770000000097,sweets,95,g,2.2,,,,,true
-maxima,MX-21836,Pieninis šokoladas Milka alpių pieno 95 g,Milka,4770000000098,sweets,95,g,2.13,,,,,false
-maxima,MX-61717,Pieninis šokoladas Milka su braškėmis 95 g,Milka,,sweets,95,g,2.23,,,,,true
-maxima,MX-11824,Pieninis šokoladas Milka su ryžių traškučiais 95 g,Milka,,sweets,95,g,2.22,,,,,true
-maxima,MX-44663,Excellence juodasis šokoladas Lindt 70% 100 g,Lindt,,sweets,100,g,4.47,,,,,true
-maxima,MX-80329,Excellence juodasis šokoladas Lindt 85% 100 g,Lindt,4770000000102,sweets,100,g,4.6,,,,,true
-maxima,MX-26199,Pieninis šokoladas Rūta klasikinis 100 g,Rūta,4770000000103,sweets,100,g,1.68,,,,1.51,true
-maxima,MX-69609,Pieninis šokoladas Rūta su riešutais 100 g,Rūta,4770000000104,sweets,100,g,1.73,,,,1.56,true
-maxima,MX-98188,Pieninis šokoladas Rūta klasikinis 200 g,Rūta,4770000000106,sweets,200,g,3.11,,,,,true
-maxima,MX-98125,Pieninis šokoladas Rūta su riešutais 200 g,Rūta,4770000000107,sweets,200,g,3.2,,,,,true
-maxima,MX-44362,Pieninis šokoladas Rūta su razinomis 200 g,Rūta,,sweets,200,g,3.26,,,,,true
-maxima,MX-86619,Šokoladas Ritter Sport su lazdynų riešutais 100 g,Ritter Sport,4770000000109,sweets,100,g,2.19,,,,,true
-maxima,MX-59941,Šokoladas Ritter Sport jogurtinis 100 g,Ritter Sport,4770000000110,sweets,100,g,2.18,,,,,true
-maxima,MX-58689,Juodasis šokoladas Karūna 70% 100 g,Karūna,4770000000112,sweets,100,g,1.55,,,,,true
-maxima,MX-24201,Kids guminukai Sour Patch 99 g,Sour Patch,4770000000113,sweets,99,g,2.81,,,,,true
-maxima,MX-98452,Guminukai Haribo Goldbären 100 g,Haribo,4770000000114,sweets,100,g,1.55,,,,,true
-maxima,MX-40647,Guminukai Haribo Happy Cola 100 g,Haribo,4770000000115,sweets,100,g,1.62,,,,,true
-maxima,MX-71797,Guminukai Haribo Goldbären 200 g,Haribo,,sweets,200,g,3.09,,,,,true
-maxima,MX-13280,Guminukai Haribo Happy Cola 200 g,Haribo,,sweets,200,g,3.0,,,,,true
-maxima,MX-91205,Karvutė saldainiai Rūta 150 g,Rūta,4770000000118,sweets,150,g,2.16,,,,,true
-maxima,MX-83584,Karvutė saldainiai Rūta 300 g,Rūta,4770000000119,sweets,300,g,3.94,,,,,true
-maxima,MX-52992,Gazuotas gėrimas Coca-Cola original 0.5 l,Coca-Cola,4770000000120,soft_drinks,0.5,l,0.97,,,,,true
-maxima,MX-89964,Gazuotas gėrimas Coca-Cola zero 0.5 l,Coca-Cola,4770000000121,soft_drinks,0.5,l,0.94,,,,,true
-maxima,MX-94889,Gazuotas gėrimas Coca-Cola zero 1.5 l,Coca-Cola,4770000000123,soft_drinks,1.5,l,2.8,,,,,true
-maxima,MX-93283,Gaivusis gėrimas Sprite 500 ml,Sprite,4770000000125,soft_drinks,500,ml,0.97,,,,0.87,true
-maxima,MX-70852,Gaivusis gėrimas Sprite 850 ml,Sprite,4770000000126,soft_drinks,850,ml,1.64,,,,,true
-maxima,MX-49608,Gazuotas gėrimas Fanta apelsinų 0.5 l,Fanta,4770000000127,soft_drinks,0.5,l,0.91,0.58,2026-09-08,2026-09-14,,true
-maxima,MX-95097,Gazuotas gėrimas Fanta exotic 0.5 l,Fanta,4770000000128,soft_drinks,0.5,l,0.91,,,,0.82,true
-maxima,MX-25292,Gazuotas gėrimas Fanta exotic 1.5 l,Fanta,4770000000130,soft_drinks,1.5,l,2.65,,,,,true
-maxima,MX-15943,Gazuotas gėrimas Pepsi max 0.5 l,Pepsi,4770000000132,soft_drinks,0.5,l,0.86,,,,,true
-maxima,MX-14877,Gazuotas gėrimas Pepsi original 1.5 l,Pepsi,,soft_drinks,1.5,l,2.49,1.64,2026-09-08,2026-09-14,,true
-maxima,MX-49893,Gazuotas gėrimas Pepsi max 1.5 l,Pepsi,,soft_drinks,1.5,l,2.36,1.6,2026-09-08,2026-09-14,,true
-maxima,MX-74569,Gira Volfas Engelman klasikinė 0.5 l,Volfas Engelman,4770000000135,soft_drinks,0.5,l,0.8,,,,,true
-maxima,MX-25220,Gira Volfas Engelman šviesi 0.5 l,Volfas Engelman,4770000000136,soft_drinks,0.5,l,0.82,,,,,true
-maxima,MX-22739,Gira Volfas Engelman klasikinė 1.5 l,Volfas Engelman,4770000000137,soft_drinks,1.5,l,2.29,,,,,true
-maxima,MX-40775,Gira Volfas Engelman šviesi 1.5 l,Volfas Engelman,4770000000138,soft_drinks,1.5,l,2.24,,,,,false
-maxima,MX-80457,Energinis gėrimas Red Bull original 250 ml,Red Bull,4770000000139,soft_drinks,250,ml,1.7,,,,,true
-maxima,MX-27781,Energinis gėrimas Red Bull sugarfree 250 ml,Red Bull,4770000000140,soft_drinks,250,ml,1.74,,,,,true
-maxima,MX-60940,Energinis gėrimas Red Bull tropical 250 ml,Red Bull,4770000000141,soft_drinks,250,ml,1.66,,,,,true
-maxima,MX-58629,Energinis gėrimas Red Bull sugarfree 355 ml,Red Bull,4770000000143,soft_drinks,355,ml,2.22,,,,,true
-maxima,MX-97881,Energinis gėrimas Red Bull tropical 355 ml,Red Bull,,soft_drinks,355,ml,2.26,1.38,2026-09-08,2026-09-14,,true
-maxima,MX-86983,Energy energinis gėrimas Monster original 500 ml,Monster,4770000000147,soft_drinks,500,ml,2.16,,,,,true
-maxima,MX-30253,Energy energinis gėrimas Monster ultra 500 ml,Monster,4770000000148,soft_drinks,500,ml,2.06,1.31,2026-09-08,2026-09-14,1.85,true
-maxima,MX-64379,Mineralinis vanduo Neptūnas gazuotas 0.5 l,Neptūnas,4770000000149,water,0.5,l,0.29,,,,,true
-maxima,MX-95841,Mineralinis vanduo Neptūnas negazuotas 0.5 l,Neptūnas,4770000000150,water,0.5,l,0.3,,,,0.27,true
-maxima,MX-22978,Mineralinis vanduo Neptūnas gazuotas 1 l,Neptūnas,4770000000151,water,1,l,0.59,,,,,true
-maxima,MX-74139,Mineralinis vanduo Neptūnas negazuotas 1 l,Neptūnas,,water,1,l,0.58,,,,,true
-maxima,MX-90694,Mineralinis vanduo Neptūnas gazuotas 1.5 l,Neptūnas,4770000000153,water,1.5,l,0.85,,,,,true
-maxima,MX-46666,Natūralus mineralinis vanduo Akvilė gazuotas 0.5 l,Akvilė,,water,0.5,l,0.28,,,,,true
-maxima,MX-14288,Natūralus mineralinis vanduo Akvilė negazuotas 0.5 l,Akvilė,,water,0.5,l,0.29,,,,0.26,true
-maxima,MX-58566,Natūralus mineralinis vanduo Akvilė gazuotas 1 l,Akvilė,4770000000157,water,1,l,0.51,,,,,true
-maxima,MX-38477,Natūralus mineralinis vanduo Akvilė negazuotas 1 l,Akvilė,4770000000158,water,1,l,0.53,,,,,true
-maxima,MX-68115,Natūralus mineralinis vanduo Akvilė gazuotas 1.5 l,Akvilė,4770000000159,water,1.5,l,0.79,,,,0.71,true
-maxima,MX-68287,Natūralus mineralinis vanduo Akvilė negazuotas 1.5 l,Akvilė,4770000000160,water,1.5,l,0.78,,,,,true
-maxima,MX-57537,Mineralinis vanduo Vytautas 1 l,Vytautas,4770000000162,water,1,l,0.77,,,,,true
-maxima,MX-23022,Mineralinis vanduo Vytautas 1.5 l,Vytautas,4770000000163,water,1.5,l,1.15,,,,1.03,true
-maxima,MX-99873,Sultys Cido apelsinų 1 l,Cido,4770000000164,juice,1,l,1.92,,,,,true
-maxima,MX-58147,Sultys Cido obuolių 1 l,Cido,4770000000165,juice,1,l,1.89,1.57,2026-09-08,2026-09-14,,true
-maxima,MX-81364,Sultys Cido multivitaminų 1 l,Cido,4770000000166,juice,1,l,1.88,,,,,true
-maxima,MX-94518,Sultys Elmenhorster apelsinų 1 l,Elmenhorster,4770000000167,juice,1,l,1.72,,,,1.55,true
-maxima,MX-57012,Sultys Elmenhorster obuolių 1 l,Elmenhorster,4770000000168,juice,1,l,1.69,1.22,2026-09-08,2026-09-14,,true
-maxima,MX-17936,Happy Day sultys Rauch apelsinų 1 l,Rauch,4770000000169,juice,1,l,2.88,,,,,true
-maxima,MX-34878,Makaronai Barilla penne 500 g,Barilla,4770000000172,pasta_grains,500,g,1.59,1.0,2026-09-08,2026-09-14,,true
-maxima,MX-26011,Makaronai Barilla fusilli 500 g,Barilla,4770000000173,pasta_grains,500,g,1.58,,,,1.42,true
-maxima,MX-69600,Makaronai Barilla farfalle 500 g,Barilla,4770000000174,pasta_grains,500,g,1.59,,,,,true
-maxima,MX-96870,Makaronai Barilla penne 1000 g,Barilla,4770000000176,pasta_grains,1000,g,3.02,,,,,true
-maxima,MX-37801,Makaronai Barilla fusilli 1000 g,Barilla,4770000000177,pasta_grains,1000,g,3.05,,,,,true
-maxima,MX-94109,Makaronai Barilla farfalle 1000 g,Barilla,4770000000178,pasta_grains,1000,g,2.95,,,,,false
-maxima,MX-88269,Makaronai Panzani penne 500 g,Panzani,,pasta_grains,500,g,1.29,,,,,true
-maxima,MX-16629,Makaronai Panzani penne 1000 g,Panzani,4770000000182,pasta_grains,1000,g,2.47,,,,,true
-maxima,MX-53713,Makaronai Malsena spagečiai 500 g,Malsena,4770000000183,pasta_grains,500,g,0.92,,,,,true
-maxima,MX-41925,Makaronai Malsena kriauklytės 500 g,Malsena,4770000000184,pasta_grains,500,g,0.9,,,,,true
-maxima,MX-26505,Grikiai Malsena 400 g,Malsena,4770000000185,pasta_grains,400,g,0.98,,,,,true
-maxima,MX-84000,Grikiai Malsena 800 g,Malsena,4770000000186,pasta_grains,800,g,1.96,1.61,2026-09-08,2026-09-14,1.76,false
-maxima,MX-18992,Ryžiai Ūkio basmati 500 g,Ūkio,4770000000188,pasta_grains,500,g,1.43,,,,,true
-maxima,MX-82641,Ryžiai Ūkio ilgagrūdžiai 1000 g,Ūkio,4770000000189,pasta_grains,1000,g,2.62,,,,,true
-maxima,MX-37152,Ryžiai Ūkio basmati 1000 g,Ūkio,4770000000190,pasta_grains,1000,g,2.61,,,,,true
-maxima,MX-86858,Avižiniai dribsniai Malsena 500 g,Malsena,4770000000191,pasta_grains,500,g,0.81,,,,,true
-maxima,MX-38305,Avižiniai dribsniai Malsena 1000 g,Malsena,4770000000192,pasta_grains,1000,g,1.49,,,,,true
-maxima,MX-40539,Bananai Chiquita 1 kg,Chiquita,4770000000193,fruit,1,kg,1.48,,,,,true
-maxima,MX-53064,Apelsinai Jaffa 1 kg,Jaffa,4770000000194,fruit,1,kg,1.78,,,,,true
-maxima,MX-29340,Apelsinai Jaffa 2 kg,Jaffa,4770000000195,fruit,2,kg,3.51,,,,,true
-maxima,MX-88116,Obuoliai Ligol Gala 1 kg,Ligol,,fruit,1,kg,1.62,,,,,true
-maxima,MX-46342,Kiviai Zespri žalieji 0.5 kg,Zespri,4770000000198,fruit,0.5,kg,3.06,,,,,true
-maxima,MX-28964,Kiviai Zespri auksiniai 0.5 kg,Zespri,4770000000199,fruit,0.5,kg,2.95,,,,,true
-maxima,MX-27038,Bulvės Ūkio 2 kg,Ūkio,4770000000200,vegetables,2,kg,1.77,,,,1.59,true
-maxima,MX-42853,Morkos Ūkio 1 kg,Ūkio,4770000000202,vegetables,1,kg,1.07,,,,,true
-maxima,MX-32871,Svogūnai Ūkio 1 kg,Ūkio,4770000000203,vegetables,1,kg,1.0,,,,,true
-maxima,MX-96646,Konservuoti žirneliai Bonduelle 400 g,Bonduelle,,vegetables,400,g,1.76,,,,,true
-maxima,MX-13379,Spraginti kukurūzai Mr.Check su druska 150 g,Mr.Check,4770000000206,snacks,150,g,1.51,,,,,true
-maxima,MX-27275,Spraginti kukurūzai Mr.Check karamelizuoti 200 g,Mr.Check,4770000000207,snacks,200,g,1.69,,,,,true
-maxima,MX-11947,Jūrų dumblių užkandis Samlip vasabio skonio 12 g,Samlip,4770000000208,snacks,12,g,2.12,1.65,2026-09-08,2026-09-14,,true
-maxima,MX-56955,Jūrų dumblių užkandis Samlip su druska 12 g,Samlip,4770000000209,snacks,12,g,2.05,,,,,true
+chain,price_date,chain_product_code,name,brand,ean,category,quantity,unit,price,promo_price,promo_from,promo_until,card_price,in_stock
+maxima,2026-09-08,MX-86435,Pienas Dvaro 2.5% 1 l,Dvaro,4770000000001,milk,1,l,1.18,,,,,true
+maxima,2026-09-08,MX-28758,Pienas Dvaro 3.2% 1 l,Dvaro,4770000000002,milk,1,l,1.22,,,,,true
+maxima,2026-09-08,MX-40433,Pienas Dvaro 2.5% 2 l,Dvaro,4770000000003,milk,2,l,2.32,,,,2.09,true
+maxima,2026-09-08,MX-70443,Pienas Dvaro 3.2% 2 l,Dvaro,,milk,2,l,2.35,,,,,true
+maxima,2026-09-08,MX-43289,Naminis pienas Rokiškio 3.5% 1 l,Rokiškio,4770000000006,milk,1,l,1.15,0.73,2026-09-08,2026-09-14,1.03,true
+maxima,2026-09-08,MX-70236,Naminis pienas Rokiškio 2.5% 2 l,Rokiškio,4770000000007,milk,2,l,2.17,1.41,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-97404,Pienas Pieno žvaigždės 1.5% 1 l,Pieno žvaigždės,4770000000009,milk,1,l,1.07,,,,0.96,true
+maxima,2026-09-08,MX-11231,Pienas Pieno žvaigždės 2.5% 1 l,Pieno žvaigždės,4770000000010,milk,1,l,1.11,,,,,true
+maxima,2026-09-08,MX-47700,Pienas Pieno žvaigždės 1.5% 2 l,Pieno žvaigždės,4770000000012,milk,2,l,2.09,,,,1.88,true
+maxima,2026-09-08,MX-98815,Pienas Pieno žvaigždės 2.5% 2 l,Pieno žvaigždės,4770000000013,milk,2,l,2.14,,,,,true
+maxima,2026-09-08,MX-81643,Pienas Pieno žvaigždės 3.5% 2 l,Pieno žvaigždės,4770000000014,milk,2,l,2.05,1.38,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-30706,Pienas Žemaitijos 2.5% 1 l,Žemaitijos,4770000000015,milk,1,l,1.25,,,,1.12,true
+maxima,2026-09-08,MX-19681,Pienas Žemaitijos 3.5% 1 l,Žemaitijos,4770000000016,milk,1,l,1.27,,,,,true
+maxima,2026-09-08,MX-55293,Pienas Žemaitijos 3.5% 2 l,Žemaitijos,,milk,2,l,2.43,,,,2.19,true
+maxima,2026-09-08,MX-87014,Jogurtas Activia natūralus 140 g,Activia,4770000000019,yogurt,140,g,0.92,,,,,true
+maxima,2026-09-08,MX-49210,Jogurtas Activia braškių 140 g,Activia,,yogurt,140,g,0.89,,,,,true
+maxima,2026-09-08,MX-93746,Jogurtas Activia mėlynių 140 g,Activia,4770000000021,yogurt,140,g,0.91,,,,,true
+maxima,2026-09-08,MX-42780,Jogurtas Rokiškio natūralus 400 g,Rokiškio,4770000000023,yogurt,400,g,1.79,,,,,true
+maxima,2026-09-08,MX-69878,Jogurtas Rokiškio vyšnių 400 g,Rokiškio,,yogurt,400,g,1.77,,,,,true
+maxima,2026-09-08,MX-49599,Graikiškas jogurtas Svalya natūralus 400 g,Svalya,4770000000025,yogurt,400,g,2.12,,,,,true
+maxima,2026-09-08,MX-36111,Graikiškas jogurtas Svalya braškių 400 g,Svalya,4770000000026,yogurt,400,g,2.14,,,,,true
+maxima,2026-09-08,MX-60422,Graikiškas jogurtas Svalya vanilės 400 g,Svalya,4770000000027,yogurt,400,g,2.02,,,,,true
+maxima,2026-09-08,MX-73335,Kefyras Dvaro 2.5% 0.5 l,Dvaro,4770000000028,yogurt,0.5,l,0.79,,,,,true
+maxima,2026-09-08,MX-23979,Kefyras Dvaro 3.2% 0.5 l,Dvaro,4770000000029,yogurt,0.5,l,0.78,0.63,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-41091,Kefyras Dvaro 2.5% 1 l,Dvaro,4770000000030,yogurt,1,l,1.49,,,,1.34,true
+maxima,2026-09-08,MX-59986,Kefyras Dvaro 3.2% 1 l,Dvaro,4770000000031,yogurt,1,l,1.49,,,,,true
+maxima,2026-09-08,MX-84963,Kefyras Rokiškio 1.0% 1 l,Rokiškio,4770000000032,yogurt,1,l,1.52,0.97,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-57049,Kefyras Rokiškio 2.5% 1 l,Rokiškio,,yogurt,1,l,1.46,,,,,true
+maxima,2026-09-08,MX-85341,Sviestas Saulės pievos 82% 200 g,Saulės pievos,4770000000034,butter,200,g,1.18,,,,,true
+maxima,2026-09-08,MX-48780,Sviestas Rokiškio 82% 200 g,Rokiškio,4770000000035,butter,200,g,1.57,,,,1.41,true
+maxima,2026-09-08,MX-48696,Sviestas Dvaro 72.5% 200 g,Dvaro,4770000000036,butter,200,g,1.28,,,,,true
+maxima,2026-09-08,MX-12875,Sviestas Dvaro 82% 200 g,Dvaro,4770000000037,butter,200,g,1.27,,,,,true
+maxima,2026-09-08,MX-96275,Sviestas Valio 82% 200 g,Valio,4770000000038,butter,200,g,1.69,,,,1.52,true
+maxima,2026-09-08,MX-61879,Sviestas Valio 82% 500 g,Valio,,butter,500,g,4.02,,,,,true
+maxima,2026-09-08,MX-45976,Kietasis sūris Džiugas 12 mėn. 180 g,Džiugas,4770000000040,cheese,180,g,4.48,,,,,true
+maxima,2026-09-08,MX-11061,Kietasis sūris Džiugas 24 mėn. 180 g,Džiugas,,cheese,180,g,4.59,,,,,true
+maxima,2026-09-08,MX-84177,Kietasis sūris Džiugas 36 mėn. 180 g,Džiugas,4770000000042,cheese,180,g,4.38,,,,,true
+maxima,2026-09-08,MX-99889,Kietasis sūris Džiugas 12 mėn. 300 g,Džiugas,4770000000043,cheese,300,g,7.19,,,,,true
+maxima,2026-09-08,MX-16428,Kietasis sūris Džiugas 24 mėn. 300 g,Džiugas,4770000000044,cheese,300,g,6.93,,,,,true
+maxima,2026-09-08,MX-89482,Kietasis sūris Džiugas 36 mėn. 300 g,Džiugas,4770000000045,cheese,300,g,7.3,,,,6.57,true
+maxima,2026-09-08,MX-75107,Fermentinis sūris Rokiškio gouda 250 g,Rokiškio,4770000000046,cheese,250,g,2.35,,,,,true
+maxima,2026-09-08,MX-47512,Fermentinis sūris Rokiškio edam 250 g,Rokiškio,4770000000047,cheese,250,g,2.36,,,,,true
+maxima,2026-09-08,MX-40162,Fermentinis sūris Rokiškio gouda 500 g,Rokiškio,,cheese,500,g,4.53,2.76,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-56179,Mozzarella sūris Galbani 125 g,Galbani,4770000000050,cheese,125,g,1.78,,,,,true
+maxima,2026-09-08,MX-38705,Varškė Dvaro 0.5% 200 g,Dvaro,,cheese,200,g,0.98,,,,,true
+maxima,2026-09-08,MX-93442,Varškė Dvaro 9% 200 g,Dvaro,,cheese,200,g,1.01,,,,,true
+maxima,2026-09-08,MX-34920,Varškė Dvaro 0.5% 400 g,Dvaro,4770000000053,cheese,400,g,1.93,,,,,true
+maxima,2026-09-08,MX-42850,Varškė Rokiškio 5% 200 g,Rokiškio,4770000000055,cheese,200,g,1.09,,,,,true
+maxima,2026-09-08,MX-98835,Kiaušiniai Vilniaus paukštynas M 10 vnt,Vilniaus paukštynas,,eggs,10,vnt,2.46,,,,,true
+maxima,2026-09-08,MX-96400,Kiaušiniai Vilniaus paukštynas L 10 vnt,Vilniaus paukštynas,,eggs,10,vnt,2.47,1.59,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-99241,Kiaušiniai Vilniaus paukštynas M 30 vnt,Vilniaus paukštynas,,eggs,30,vnt,7.1,,,,,true
+maxima,2026-09-08,MX-27927,Kiaušiniai Vilniaus paukštynas L 30 vnt,Vilniaus paukštynas,4770000000059,eggs,30,vnt,7.3,,,,,true
+maxima,2026-09-08,MX-92345,Laisvai laikomų vištų kiaušiniai Ūkio L 10 vnt,Ūkio,4770000000060,eggs,10,vnt,3.5,2.22,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-92242,Bočių duona Vilniaus nepjaustyta 400 g,Vilniaus,4770000000062,bread,400,g,0.74,,,,,true
+maxima,2026-09-08,MX-94717,Bočių duona Vilniaus pjaustyta 800 g,Vilniaus,,bread,800,g,1.35,,,,1.22,true
+maxima,2026-09-08,MX-50492,Duona su medumi Morta nepjaustyta 500 g,Morta,4770000000065,bread,500,g,0.76,,,,,true
+maxima,2026-09-08,MX-67779,Baltas batonas Gardėsis pjaustytas 400 g,Gardėsis,4770000000066,bread,400,g,1.2,,,,,true
+maxima,2026-09-08,MX-14373,Baltas batonas Gardėsis nepjaustytas 400 g,Gardėsis,4770000000067,bread,400,g,1.2,,,,,true
+maxima,2026-09-08,MX-85965,Duona su saulėgrąžomis Biržų pjaustyta 400 g,Biržų,4770000000068,bread,400,g,1.29,0.89,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-57823,Duona su saulėgrąžomis Biržų pjaustyta 800 g,Biržų,4770000000069,bread,800,g,2.38,,,,,true
+maxima,2026-09-08,MX-27224,Skrudinimo duona Fazer balta 500 g,Fazer,4770000000070,bread,500,g,2.02,,,,,true
+maxima,2026-09-08,MX-21813,Skrudinimo duona Fazer pilno grūdo 500 g,Fazer,,bread,500,g,2.01,,,,,true
+maxima,2026-09-08,MX-52823,Espresso Classico kava Illy pupelės 250 g,Illy,4770000000073,coffee,250,g,8.73,,,,,true
+maxima,2026-09-08,MX-64460,Espresso Classico kava Illy malta 500 g,Illy,4770000000074,coffee,500,g,16.55,,,,,true
+maxima,2026-09-08,MX-33021,Espresso Classico kava Illy pupelės 500 g,Illy,4770000000075,coffee,500,g,16.98,,,,,true
+maxima,2026-09-08,MX-36318,Qualita Oro kava Lavazza malta 250 g,Lavazza,4770000000076,coffee,250,g,5.66,,,,,true
+maxima,2026-09-08,MX-27322,Qualita Oro kava Lavazza pupelės 250 g,Lavazza,4770000000077,coffee,250,g,5.48,,,,,true
+maxima,2026-09-08,MX-80701,Qualita Oro kava Lavazza malta 500 g,Lavazza,,coffee,500,g,10.49,,,,9.44,true
+maxima,2026-09-08,MX-57953,Qualita Oro kava Lavazza pupelės 500 g,Lavazza,4770000000079,coffee,500,g,10.37,,,,,true
+maxima,2026-09-08,MX-75771,Krönung kava Jacobs pupelės 250 g,Jacobs,4770000000081,coffee,250,g,4.97,,,,4.47,true
+maxima,2026-09-08,MX-45720,Krönung kava Jacobs malta 500 g,Jacobs,4770000000082,coffee,500,g,9.35,,,,,true
+maxima,2026-09-08,MX-31567,Krönung kava Jacobs pupelės 500 g,Jacobs,4770000000083,coffee,500,g,9.31,,,,,true
+maxima,2026-09-08,MX-43681,Presidentti kava Paulig malta 500 g,Paulig,4770000000084,coffee,500,g,8.86,6.72,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-73156,Presidentti kava Paulig pupelės 500 g,Paulig,4770000000085,coffee,500,g,8.97,,,,,true
+maxima,2026-09-08,MX-48684,Gold tirpioji kava Nescafé 100 g,Nescafé,4770000000086,coffee,100,g,5.51,,,,,true
+maxima,2026-09-08,MX-71385,Arbata Lipton žalioji 20 vnt,Lipton,4770000000089,tea,20,vnt,1.78,,,,,true
+maxima,2026-09-08,MX-28449,Arbata Lipton juodoji 50 vnt,Lipton,,tea,50,vnt,4.37,,,,,true
+maxima,2026-09-08,MX-39571,Arbata Lipton žalioji 50 vnt,Lipton,4770000000092,tea,50,vnt,4.37,,,,3.93,true
+maxima,2026-09-08,MX-98647,Arbata Lipton citrininė 50 vnt,Lipton,4770000000093,tea,50,vnt,4.37,,,,,true
+maxima,2026-09-08,MX-98395,Arbata Ahmad Tea Earl Grey 25 vnt,Ahmad Tea,,tea,25,vnt,3.08,,,,,true
+maxima,2026-09-08,MX-83048,Žalioji arbata Greenfield 25 vnt,Greenfield,4770000000096,tea,25,vnt,2.74,,,,2.47,true
+maxima,2026-09-08,MX-57942,Pieninis šokoladas Milka su lazdynų riešutais 95 g,Milka,4770000000097,sweets,95,g,2.2,,,,,true
+maxima,2026-09-08,MX-21836,Pieninis šokoladas Milka alpių pieno 95 g,Milka,4770000000098,sweets,95,g,2.13,,,,,false
+maxima,2026-09-08,MX-61717,Pieninis šokoladas Milka su braškėmis 95 g,Milka,,sweets,95,g,2.23,,,,,true
+maxima,2026-09-08,MX-11824,Pieninis šokoladas Milka su ryžių traškučiais 95 g,Milka,,sweets,95,g,2.22,,,,,true
+maxima,2026-09-08,MX-44663,Excellence juodasis šokoladas Lindt 70% 100 g,Lindt,,sweets,100,g,4.47,,,,,true
+maxima,2026-09-08,MX-80329,Excellence juodasis šokoladas Lindt 85% 100 g,Lindt,4770000000102,sweets,100,g,4.6,,,,,true
+maxima,2026-09-08,MX-26199,Pieninis šokoladas Rūta klasikinis 100 g,Rūta,4770000000103,sweets,100,g,1.68,,,,1.51,true
+maxima,2026-09-08,MX-69609,Pieninis šokoladas Rūta su riešutais 100 g,Rūta,4770000000104,sweets,100,g,1.73,,,,1.56,true
+maxima,2026-09-08,MX-98188,Pieninis šokoladas Rūta klasikinis 200 g,Rūta,4770000000106,sweets,200,g,3.11,,,,,true
+maxima,2026-09-08,MX-98125,Pieninis šokoladas Rūta su riešutais 200 g,Rūta,4770000000107,sweets,200,g,3.2,,,,,true
+maxima,2026-09-08,MX-44362,Pieninis šokoladas Rūta su razinomis 200 g,Rūta,,sweets,200,g,3.26,,,,,true
+maxima,2026-09-08,MX-86619,Šokoladas Ritter Sport su lazdynų riešutais 100 g,Ritter Sport,4770000000109,sweets,100,g,2.19,,,,,true
+maxima,2026-09-08,MX-59941,Šokoladas Ritter Sport jogurtinis 100 g,Ritter Sport,4770000000110,sweets,100,g,2.18,,,,,true
+maxima,2026-09-08,MX-58689,Juodasis šokoladas Karūna 70% 100 g,Karūna,4770000000112,sweets,100,g,1.55,,,,,true
+maxima,2026-09-08,MX-24201,Kids guminukai Sour Patch 99 g,Sour Patch,4770000000113,sweets,99,g,2.81,,,,,true
+maxima,2026-09-08,MX-98452,Guminukai Haribo Goldbären 100 g,Haribo,4770000000114,sweets,100,g,1.55,,,,,true
+maxima,2026-09-08,MX-40647,Guminukai Haribo Happy Cola 100 g,Haribo,4770000000115,sweets,100,g,1.62,,,,,true
+maxima,2026-09-08,MX-71797,Guminukai Haribo Goldbären 200 g,Haribo,,sweets,200,g,3.09,,,,,true
+maxima,2026-09-08,MX-13280,Guminukai Haribo Happy Cola 200 g,Haribo,,sweets,200,g,3.0,,,,,true
+maxima,2026-09-08,MX-91205,Karvutė saldainiai Rūta 150 g,Rūta,4770000000118,sweets,150,g,2.16,,,,,true
+maxima,2026-09-08,MX-83584,Karvutė saldainiai Rūta 300 g,Rūta,4770000000119,sweets,300,g,3.94,,,,,true
+maxima,2026-09-08,MX-52992,Gazuotas gėrimas Coca-Cola original 0.5 l,Coca-Cola,4770000000120,soft_drinks,0.5,l,0.97,,,,,true
+maxima,2026-09-08,MX-89964,Gazuotas gėrimas Coca-Cola zero 0.5 l,Coca-Cola,4770000000121,soft_drinks,0.5,l,0.94,,,,,true
+maxima,2026-09-08,MX-94889,Gazuotas gėrimas Coca-Cola zero 1.5 l,Coca-Cola,4770000000123,soft_drinks,1.5,l,2.8,,,,,true
+maxima,2026-09-08,MX-93283,Gaivusis gėrimas Sprite 500 ml,Sprite,4770000000125,soft_drinks,500,ml,0.97,,,,0.87,true
+maxima,2026-09-08,MX-70852,Gaivusis gėrimas Sprite 850 ml,Sprite,4770000000126,soft_drinks,850,ml,1.64,,,,,true
+maxima,2026-09-08,MX-49608,Gazuotas gėrimas Fanta apelsinų 0.5 l,Fanta,4770000000127,soft_drinks,0.5,l,0.91,0.58,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-95097,Gazuotas gėrimas Fanta exotic 0.5 l,Fanta,4770000000128,soft_drinks,0.5,l,0.91,,,,0.82,true
+maxima,2026-09-08,MX-25292,Gazuotas gėrimas Fanta exotic 1.5 l,Fanta,4770000000130,soft_drinks,1.5,l,2.65,,,,,true
+maxima,2026-09-08,MX-15943,Gazuotas gėrimas Pepsi max 0.5 l,Pepsi,4770000000132,soft_drinks,0.5,l,0.86,,,,,true
+maxima,2026-09-08,MX-14877,Gazuotas gėrimas Pepsi original 1.5 l,Pepsi,,soft_drinks,1.5,l,2.49,1.64,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-49893,Gazuotas gėrimas Pepsi max 1.5 l,Pepsi,,soft_drinks,1.5,l,2.36,1.6,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-74569,Gira Volfas Engelman klasikinė 0.5 l,Volfas Engelman,4770000000135,soft_drinks,0.5,l,0.8,,,,,true
+maxima,2026-09-08,MX-25220,Gira Volfas Engelman šviesi 0.5 l,Volfas Engelman,4770000000136,soft_drinks,0.5,l,0.82,,,,,true
+maxima,2026-09-08,MX-22739,Gira Volfas Engelman klasikinė 1.5 l,Volfas Engelman,4770000000137,soft_drinks,1.5,l,2.29,,,,,true
+maxima,2026-09-08,MX-40775,Gira Volfas Engelman šviesi 1.5 l,Volfas Engelman,4770000000138,soft_drinks,1.5,l,2.24,,,,,false
+maxima,2026-09-08,MX-80457,Energinis gėrimas Red Bull original 250 ml,Red Bull,4770000000139,soft_drinks,250,ml,1.7,,,,,true
+maxima,2026-09-08,MX-27781,Energinis gėrimas Red Bull sugarfree 250 ml,Red Bull,4770000000140,soft_drinks,250,ml,1.74,,,,,true
+maxima,2026-09-08,MX-60940,Energinis gėrimas Red Bull tropical 250 ml,Red Bull,4770000000141,soft_drinks,250,ml,1.66,,,,,true
+maxima,2026-09-08,MX-58629,Energinis gėrimas Red Bull sugarfree 355 ml,Red Bull,4770000000143,soft_drinks,355,ml,2.22,,,,,true
+maxima,2026-09-08,MX-97881,Energinis gėrimas Red Bull tropical 355 ml,Red Bull,,soft_drinks,355,ml,2.26,1.38,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-86983,Energy energinis gėrimas Monster original 500 ml,Monster,4770000000147,soft_drinks,500,ml,2.16,,,,,true
+maxima,2026-09-08,MX-30253,Energy energinis gėrimas Monster ultra 500 ml,Monster,4770000000148,soft_drinks,500,ml,2.06,1.31,2026-09-08,2026-09-14,1.85,true
+maxima,2026-09-08,MX-64379,Mineralinis vanduo Neptūnas gazuotas 0.5 l,Neptūnas,4770000000149,water,0.5,l,0.29,,,,,true
+maxima,2026-09-08,MX-95841,Mineralinis vanduo Neptūnas negazuotas 0.5 l,Neptūnas,4770000000150,water,0.5,l,0.3,,,,0.27,true
+maxima,2026-09-08,MX-22978,Mineralinis vanduo Neptūnas gazuotas 1 l,Neptūnas,4770000000151,water,1,l,0.59,,,,,true
+maxima,2026-09-08,MX-74139,Mineralinis vanduo Neptūnas negazuotas 1 l,Neptūnas,,water,1,l,0.58,,,,,true
+maxima,2026-09-08,MX-90694,Mineralinis vanduo Neptūnas gazuotas 1.5 l,Neptūnas,4770000000153,water,1.5,l,0.85,,,,,true
+maxima,2026-09-08,MX-46666,Natūralus mineralinis vanduo Akvilė gazuotas 0.5 l,Akvilė,,water,0.5,l,0.28,,,,,true
+maxima,2026-09-08,MX-14288,Natūralus mineralinis vanduo Akvilė negazuotas 0.5 l,Akvilė,,water,0.5,l,0.29,,,,0.26,true
+maxima,2026-09-08,MX-58566,Natūralus mineralinis vanduo Akvilė gazuotas 1 l,Akvilė,4770000000157,water,1,l,0.51,,,,,true
+maxima,2026-09-08,MX-38477,Natūralus mineralinis vanduo Akvilė negazuotas 1 l,Akvilė,4770000000158,water,1,l,0.53,,,,,true
+maxima,2026-09-08,MX-68115,Natūralus mineralinis vanduo Akvilė gazuotas 1.5 l,Akvilė,4770000000159,water,1.5,l,0.79,,,,0.71,true
+maxima,2026-09-08,MX-68287,Natūralus mineralinis vanduo Akvilė negazuotas 1.5 l,Akvilė,4770000000160,water,1.5,l,0.78,,,,,true
+maxima,2026-09-08,MX-57537,Mineralinis vanduo Vytautas 1 l,Vytautas,4770000000162,water,1,l,0.77,,,,,true
+maxima,2026-09-08,MX-23022,Mineralinis vanduo Vytautas 1.5 l,Vytautas,4770000000163,water,1.5,l,1.15,,,,1.03,true
+maxima,2026-09-08,MX-99873,Sultys Cido apelsinų 1 l,Cido,4770000000164,juice,1,l,1.92,,,,,true
+maxima,2026-09-08,MX-58147,Sultys Cido obuolių 1 l,Cido,4770000000165,juice,1,l,1.89,1.57,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-81364,Sultys Cido multivitaminų 1 l,Cido,4770000000166,juice,1,l,1.88,,,,,true
+maxima,2026-09-08,MX-94518,Sultys Elmenhorster apelsinų 1 l,Elmenhorster,4770000000167,juice,1,l,1.72,,,,1.55,true
+maxima,2026-09-08,MX-57012,Sultys Elmenhorster obuolių 1 l,Elmenhorster,4770000000168,juice,1,l,1.69,1.22,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-17936,Happy Day sultys Rauch apelsinų 1 l,Rauch,4770000000169,juice,1,l,2.88,,,,,true
+maxima,2026-09-08,MX-34878,Makaronai Barilla penne 500 g,Barilla,4770000000172,pasta_grains,500,g,1.59,1.0,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-26011,Makaronai Barilla fusilli 500 g,Barilla,4770000000173,pasta_grains,500,g,1.58,,,,1.42,true
+maxima,2026-09-08,MX-69600,Makaronai Barilla farfalle 500 g,Barilla,4770000000174,pasta_grains,500,g,1.59,,,,,true
+maxima,2026-09-08,MX-96870,Makaronai Barilla penne 1000 g,Barilla,4770000000176,pasta_grains,1000,g,3.02,,,,,true
+maxima,2026-09-08,MX-37801,Makaronai Barilla fusilli 1000 g,Barilla,4770000000177,pasta_grains,1000,g,3.05,,,,,true
+maxima,2026-09-08,MX-94109,Makaronai Barilla farfalle 1000 g,Barilla,4770000000178,pasta_grains,1000,g,2.95,,,,,false
+maxima,2026-09-08,MX-88269,Makaronai Panzani penne 500 g,Panzani,,pasta_grains,500,g,1.29,,,,,true
+maxima,2026-09-08,MX-16629,Makaronai Panzani penne 1000 g,Panzani,4770000000182,pasta_grains,1000,g,2.47,,,,,true
+maxima,2026-09-08,MX-53713,Makaronai Malsena spagečiai 500 g,Malsena,4770000000183,pasta_grains,500,g,0.92,,,,,true
+maxima,2026-09-08,MX-41925,Makaronai Malsena kriauklytės 500 g,Malsena,4770000000184,pasta_grains,500,g,0.9,,,,,true
+maxima,2026-09-08,MX-26505,Grikiai Malsena 400 g,Malsena,4770000000185,pasta_grains,400,g,0.98,,,,,true
+maxima,2026-09-08,MX-84000,Grikiai Malsena 800 g,Malsena,4770000000186,pasta_grains,800,g,1.96,1.61,2026-09-08,2026-09-14,1.76,false
+maxima,2026-09-08,MX-18992,Ryžiai Ūkio basmati 500 g,Ūkio,4770000000188,pasta_grains,500,g,1.43,,,,,true
+maxima,2026-09-08,MX-82641,Ryžiai Ūkio ilgagrūdžiai 1000 g,Ūkio,4770000000189,pasta_grains,1000,g,2.62,,,,,true
+maxima,2026-09-08,MX-37152,Ryžiai Ūkio basmati 1000 g,Ūkio,4770000000190,pasta_grains,1000,g,2.61,,,,,true
+maxima,2026-09-08,MX-86858,Avižiniai dribsniai Malsena 500 g,Malsena,4770000000191,pasta_grains,500,g,0.81,,,,,true
+maxima,2026-09-08,MX-38305,Avižiniai dribsniai Malsena 1000 g,Malsena,4770000000192,pasta_grains,1000,g,1.49,,,,,true
+maxima,2026-09-08,MX-40539,Bananai Chiquita 1 kg,Chiquita,4770000000193,fruit,1,kg,1.48,,,,,true
+maxima,2026-09-08,MX-53064,Apelsinai Jaffa 1 kg,Jaffa,4770000000194,fruit,1,kg,1.78,,,,,true
+maxima,2026-09-08,MX-29340,Apelsinai Jaffa 2 kg,Jaffa,4770000000195,fruit,2,kg,3.51,,,,,true
+maxima,2026-09-08,MX-88116,Obuoliai Ligol Gala 1 kg,Ligol,,fruit,1,kg,1.62,,,,,true
+maxima,2026-09-08,MX-46342,Kiviai Zespri žalieji 0.5 kg,Zespri,4770000000198,fruit,0.5,kg,3.06,,,,,true
+maxima,2026-09-08,MX-28964,Kiviai Zespri auksiniai 0.5 kg,Zespri,4770000000199,fruit,0.5,kg,2.95,,,,,true
+maxima,2026-09-08,MX-27038,Bulvės Ūkio 2 kg,Ūkio,4770000000200,vegetables,2,kg,1.77,,,,1.59,true
+maxima,2026-09-08,MX-42853,Morkos Ūkio 1 kg,Ūkio,4770000000202,vegetables,1,kg,1.07,,,,,true
+maxima,2026-09-08,MX-32871,Svogūnai Ūkio 1 kg,Ūkio,4770000000203,vegetables,1,kg,1.0,,,,,true
+maxima,2026-09-08,MX-96646,Konservuoti žirneliai Bonduelle 400 g,Bonduelle,,vegetables,400,g,1.76,,,,,true
+maxima,2026-09-08,MX-13379,Spraginti kukurūzai Mr.Check su druska 150 g,Mr.Check,4770000000206,snacks,150,g,1.51,,,,,true
+maxima,2026-09-08,MX-27275,Spraginti kukurūzai Mr.Check karamelizuoti 200 g,Mr.Check,4770000000207,snacks,200,g,1.69,,,,,true
+maxima,2026-09-08,MX-11947,Jūrų dumblių užkandis Samlip vasabio skonio 12 g,Samlip,4770000000208,snacks,12,g,2.12,1.65,2026-09-08,2026-09-14,,true
+maxima,2026-09-08,MX-56955,Jūrų dumblių užkandis Samlip su druska 12 g,Samlip,4770000000209,snacks,12,g,2.05,,,,,true
