@@ -9,9 +9,28 @@
   <nav id="nav"></nav>
   <main>
     <h1>Administravimas</h1>
-    <p>Bus padaryta 3, 7 etapuose.</p>
+
+    <h2>Laukiantys susiejimai</h2>
+    <p id="message" hidden></p>
+    <p id="empty" hidden>Laukiančių susiejimų nėra.</p>
+    <table id="suggestions">
+      <thead>
+        <tr>
+          <th>Tinklas</th>
+          <th>Tinklo prekė</th>
+          <th>Siūloma prekė</th>
+          <th>Panašumas</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="5">Kraunama...</td></tr>
+      </tbody>
+    </table>
   </main>
 
   <script src="js/nav.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
 </body>
 </html>

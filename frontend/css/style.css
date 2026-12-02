@@ -54,3 +54,47 @@ nav a.active {
   background: #fbe0e0;
   color: #8a1f1f;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e3e6ea;
+}
+
+th {
+  background: #eef1f5;
+  font-weight: 600;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.btn.approve { background: #d9f2e0; color: #17633a; }
+.btn.reject  { background: #fbe0e0; color: #8a1f1f; }
+.btn:hover   { filter: brightness(0.95); }
+
+.message {
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.message.success { background: #d9f2e0; color: #17633a; }
+.message.error   { background: #fbe0e0; color: #8a1f1f; }
+.error-text      { color: #8a1f1f; }
