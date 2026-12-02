@@ -2,13 +2,14 @@ from bson import ObjectId
 from db import mongo_db, es
 from matching import match_product
 
-TEST_PRODUCT = {"_id": "TEST1", "name": "Dvaro pienas 2.5% 1 l", "brand": "Dvaro",
+test_id = ObjectId()
+TEST_PRODUCT = {"_id": test_id, "name": "Dvaro pienas 2.5% 1 l", "brand": "Dvaro",
                 "category": "milk", "ean": "4779999999991", "quantity": 1, "unit": "l"}
 
 mongo_db.products.insert_one(dict(TEST_PRODUCT))
 doc = {k: v for k, v in TEST_PRODUCT.items() if k != "_id"}
-doc["product_id"] = TEST_PRODUCT["_id"]
-es.index(index="products", id="TEST1", document=doc)
+doc["product_id"] = str(test_id)
+es.index(index="products", id=str(test_id), document=doc)
 es.indices.refresh(index="products")
 
 created_products = []    # ką sukūrė testas, kad galėtume ištrinti
@@ -47,8 +48,7 @@ try:
     print("\nMaxima:", match_product(maxima))
 
 finally:
-    # Išvalom viską, ką sukūrė testas
-    for pid in ["TEST1"] + created_products:
+    for pid in [test_id] + created_products:
         mongo_db.products.delete_one({"_id": pid})
-        es.options(ignore_status=404).delete(index="products", id=pid)
+        es.options(ignore_status=404).delete(index="products", id=str(pid))
     mongo_db.match_suggestions.delete_many({"chain_product_id": {"$in": chain_product_ids}})

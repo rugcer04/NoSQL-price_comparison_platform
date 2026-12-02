@@ -31,15 +31,16 @@ def match_product(chain_product: dict) -> dict:
     # 3. Iš kandidatų išrenkam panašiausią pagal žodžius
     best = max(candidates, key=lambda c: similarity(chain_product["name"], c["name"]))
     score = round(similarity(chain_product["name"], best["name"]), 2)
+    best_id = ObjectId(best["product_id"])
 
     # 4. Sprendimas pagal panašumą
     if score >= AUTO_THRESHOLD:
-        return {"product_id": best["product_id"], "score": score, "method": "auto"}
+        return {"product_id": best_id, "score": score, "method": "auto"}
 
     if score >= SUGGEST_THRESHOLD:
-        create_suggestion(chain_product, best["product_id"], score)
+        create_suggestion(chain_product, best_id, score)
         return {"product_id": None, "score": score, "method": "suggestion",
-                "suggested_product_id": best["product_id"]}
+                "suggested_product_id": best_id}
 
     new_id = create_product_from_chain(chain_product)
     return {"product_id": new_id, "score": score, "method": "new"}
@@ -111,10 +112,9 @@ def create_suggestion(chain_product: dict, suggested_product_id: str, score: flo
         upsert=True,
     )
 
-
-def create_product_from_chain(chain_product: dict) -> str:
+def create_product_from_chain(chain_product: dict) -> ObjectId:
     """Iš tinklo prekės sukuria naują kanoninę prekę Mongo ir Elasticsearch."""
-    product_id = str(ObjectId())
+    product_id = ObjectId()
 
     product = {
         "_id": product_id,
@@ -130,8 +130,8 @@ def create_product_from_chain(chain_product: dict) -> str:
 
     mongo_db.products.insert_one(product)
 
-    es.index(index="products", id=product_id, document={
-        "product_id": product_id,
+    es.index(index="products", id=str(product_id), document={
+        "product_id": str(product_id),
         "name": product["name"],
         "brand": product["brand"],
         "category": product["category_id"],
