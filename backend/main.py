@@ -2,8 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from init_mongo import init_mongo
 from contextlib import asynccontextmanager
-
 from db import mongo_client, redis_client, es, get_clickhouse
+from admin_matching import router as admin_matching_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -26,6 +26,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(admin_matching_router)
 
 
 @app.get("/api/health", tags=["System"], summary="Checks if all databases are running")
