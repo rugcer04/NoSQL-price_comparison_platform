@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <title>Prekė – Krepšelio palyginimas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+  <main>
+    <a class="back" href="search.html" onclick="history.back(); return false;">← Atgal į paiešką</a>
+    <h1 id="name">Kraunama...</h1>
+    <p id="message" hidden></p>
+
+    <div class="card product-card">
+      <dl id="details" class="details"></dl>
+    </div>
+
+    <h2>Kainos tinkluose</h2>
+    <p id="empty" class="note" hidden>Šios prekės šiuo metu neparduoda nė vienas tinklas.</p>
+    <table id="offers" hidden>
+      <thead>
+        <tr>
+          <th>Tinklas</th>
+          <th>Pavadinimas tinkle</th>
+          <th>Kaina</th>
+          <th>Su kortele</th>
+          <th>Vieneto kaina</th>
+          <th>Prekyboje</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

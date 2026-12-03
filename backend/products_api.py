@@ -1,8 +1,8 @@
-# Prekių paieška ir kategorijos (4.3 uždavinys).
+# Prekių paieška ir kategorijos.
 # Endpointai prijungiami main.py faile:  app.include_router(products_router)
 
 from bson import ObjectId
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, HTTPException, Query
 
 from db import mongo_db, es
 
@@ -116,9 +116,69 @@ def search_products(
 
     return {
         "total": response["hits"]["total"]["value"],
-        "fuzzy_used": fuzzy_used,
+        "fuzzy_used": fuzzy_used,   # True – rezultatai rasti taisant klaidas
         "results": results,
     }
+
+
+@router.get(
+    "/products/{product_id}",
+    summary="Prekės informacija ir kainos visuose tinkluose",
+    description="Grąžina prekę ir jos kainas kiekviename tinkle (įprasta, akcijos, "
+                "su kortele, vieneto kaina). Pigiausias tinklas – pirmas.",
+)
+def get_product(product_id: str):
+    if not ObjectId.is_valid(product_id):
+        raise HTTPException(status_code=404, detail="Prekė nerasta")
+
+    product = mongo_db.products.find_one({"_id": ObjectId(product_id)})
+    if not product:
+        raise HTTPException(status_code=404, detail="Prekė nerasta")
+
+    chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
+    category = mongo_db.categories.find_one({"_id": product.get("category_id")}) or {}
+
+    offers = []
+    for cp in mongo_db.chain_products.find({"product_id": product["_id"]}):
+        offers.append({
+            "chain": cp["chain_id"],
+            "chain_name": chain_names.get(cp["chain_id"], cp["chain_id"]),
+            "name_in_chain": cp.get("name"),
+            "price": cp.get("price"),
+            "promo_price": cp.get("promo_price"),
+            "promo_until": cp.get("promo_until"),
+            "card_price": cp.get("card_price"),
+            "unit_price": cp.get("unit_price"),
+            "current_price": current_price(cp),
+            "in_stock": cp.get("in_stock", False),
+            "updated_at": cp.get("updated_at"),
+        })
+
+    # Pirmiausia prekyboje esantys, tada pagal kainą (pigiausias – pirmas)
+    offers.sort(key=lambda o: (not o["in_stock"], o["current_price"] or float("inf")))
+
+    return {
+        "product_id": str(product["_id"]),
+        "name": product["name"],
+        "brand": product.get("brand"),
+        "category": product.get("category_id"),
+        "category_name": category.get("name"),
+        "quantity": product.get("quantity"),
+        "unit": product.get("unit"),
+        "ean": product.get("ean"),
+        "attributes": product.get("attributes", {}),
+        "offers": offers,
+    }
+
+
+@router.get(
+    "/brands",
+    summary="Prekės ženklų sąrašas",
+    description="Visi prekės ženklai (paieškos filtrui). Galima apriboti kategorija.",
+)
+def list_brands(category: str | None = Query(None, description="Kategorijos kodas")):
+    query = {"category_id": category} if category else {}
+    return sorted(b for b in mongo_db.products.distinct("brand", query) if b)
 
 
 @router.get(

@@ -4,14 +4,48 @@
   <meta charset="UTF-8">
   <title>Paieška – Krepšelio palyginimas</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
 </head>
 <body>
   <nav id="nav"></nav>
   <main>
     <h1>Paieška</h1>
-    <p>Bus padaryta 4 etape.</p>
+    <p id="message" hidden></p>
+
+    <form id="search-form" class="card search-form">
+      <label class="wide">Prekė
+        <input name="q" placeholder="pvz. pienas dvaro, kava jakobs">
+      </label>
+      <label>Kategorija
+        <select name="category"><option value="">Visos kategorijos</option></select>
+      </label>
+      <label>Prekės ženklas
+        <select name="brand"><option value="">Visi prekės ženklai</option></select>
+      </label>
+      <button class="btn primary" type="submit">Ieškoti</button>
+    </form>
+
+    <p id="info" class="note">Įveskite prekės pavadinimą arba pasirinkite kategoriją.</p>
+
+    <table id="results" hidden>
+      <thead>
+        <tr>
+          <th>Prekė</th>
+          <th>Prekės ženklas</th>
+          <th>Kiekis</th>
+          <th>Pigiausia kaina</th>
+          <th>Kur pigiausia</th>
+          <th>Tinklų</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
   </main>
 
   <script src="js/nav.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/search.js"></script>
 </body>
 </html>
