@@ -2,13 +2,17 @@ from datetime import datetime, timezone
 
 from bson import ObjectId
 from bson.errors import InvalidId
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
+from auth import require_admin
 
 from db import mongo_db
 from matching import create_product_from_chain
 
-router = APIRouter(prefix="/api/admin/match-suggestions", tags=["Admin: susiejimai"])
-
+router = APIRouter(
+    prefix="/api/admin/match-suggestions",
+    tags=["Admin: susiejimai"],
+    dependencies=[Depends(require_admin)],
+)
 
 def get_pending(suggestion_id: str) -> dict:
     """Suranda laukiantį pasiūlymą arba grąžina klaidą."""

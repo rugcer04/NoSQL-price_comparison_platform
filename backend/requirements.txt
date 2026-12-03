@@ -4,3 +4,4 @@ pymongo
 redis
 elasticsearch>=8,<9
 clickhouse-connect
+bcrypt
