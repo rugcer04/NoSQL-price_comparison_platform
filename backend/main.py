@@ -6,6 +6,7 @@ from db import mongo_client, redis_client, es, get_clickhouse
 from admin_matching import router as admin_matching_router
 from auth import router as auth_router
 from products_api import router as products_router
+from profile import router as profile_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -32,6 +33,7 @@ app.add_middleware(
 app.include_router(admin_matching_router)
 app.include_router(auth_router)
 app.include_router(products_router)
+app.include_router(profile_router)
 
 
 @app.get("/api/health", tags=["System"], summary="Checks if all databases are running")

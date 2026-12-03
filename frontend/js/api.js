@@ -17,6 +17,12 @@ async function api(method, path, body = null) {
   }
 
   if (!response.ok) {
+    // Sesija pasibaigė arba neprisijungta: išvalom senus duomenis
+    if (response.status === 401) {
+      localStorage.removeItem("token");
+      localStorage.removeItem("user");
+    }
+
     let detail = response.statusText;
     try {
       const data = await response.json();
