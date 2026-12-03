@@ -11,15 +11,23 @@ import csv
 import sys
 from collections import Counter
 from datetime import datetime
+from decimal import Decimal
 from pathlib import Path
+
+from datetime import datetime, timezone
 
 from pymongo import ReturnDocument
 
-from db import mongo_db, redis_client
+from db import mongo_db, redis_client, get_clickhouse
 from matching import match_product
 
 CHAINS_DIR = Path(__file__).parent.parent / "data" / "chains"
 LOCK_SECONDS = 300   # užraktas pats dingsta po 5 min., jei importas „nulūžtų“
+
+PRICE_EVENTS_TABLE = "price_comparison.price_events"
+PRICE_EVENT_COLUMNS = ["ts", "chain", "chain_product_id", "product_id", "category",
+                       "regular_price", "promo_price", "promo_until", "card_price",
+                       "unit_price"]
 
 
 # ---------------------------------------------------------------
@@ -32,13 +40,29 @@ def to_number(value):
 
 
 def to_date(value):
-    """'2026-09-08' -> datetime   |   '' -> None"""
-    return datetime.strptime(value, "%Y-%m-%d") if value else None
+    """'2026-09-08' -> datetime (UTC)   |   '' -> None"""
+    if not value:
+        return None
+    return datetime.strptime(value, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+
+
+def calc_unit_price(price, quantity, unit):
+    """Kaina už 1 kg, 1 l arba 1 vnt.:  2.31 € už 2 l -> 1.155 €/l"""
+    if price is None or not quantity:
+        return None
+
+    # Gramus ir mililitrus paverčiame kilogramais ir litrais
+    if unit in ("g", "ml"):
+        amount = quantity / 1000
+    else:
+        amount = quantity
+
+    return round(price / amount, 4)
 
 
 def parse_row(row):
     """CSV eilutė (visi laukai – tekstas) -> tvarkingi tipai."""
-    return {
+    r = {
         "chain_id": row["chain"],
         "chain_product_code": row["chain_product_code"],
         "price_date": to_date(row["price_date"]),
@@ -55,6 +79,8 @@ def parse_row(row):
         "card_price": to_number(row["card_price"]),
         "in_stock": row["in_stock"] == "true",
     }
+    r["unit_price"] = calc_unit_price(r["price"], r["quantity"], r["unit"])
+    return r
 
 
 # ---------------------------------------------------------------
@@ -64,7 +90,7 @@ def parse_row(row):
 def save_chain_product(r):
     """Atnaujina tinklo prekę arba ją sukuria. Grąžina išsaugotą dokumentą."""
     return mongo_db.chain_products.find_one_and_update(
-        # Ieškome pagal tinklą ir tinklo prekės kodą (draugės unikalus indeksas)
+        # Ieškome pagal tinklą ir tinklo prekės kodą (unikalus indeksas)
         {"chain_id": r["chain_id"], "chain_product_code": r["chain_product_code"]},
         {"$set": {
             "name": r["name"],
@@ -73,6 +99,7 @@ def save_chain_product(r):
             "promo_from": r["promo_from"],
             "promo_until": r["promo_until"],
             "card_price": r["card_price"],
+            "unit_price": r["unit_price"],
             "in_stock": r["in_stock"],
             "updated_at": r["price_date"],
         }},
@@ -82,13 +109,14 @@ def save_chain_product(r):
 
 
 # ---------------------------------------------------------------
-# 3. SUSIEJIMAS SU KATALOGU (draugės match_product)
+# 3. SUSIEJIMAS SU KATALOGU (match_product)
 # ---------------------------------------------------------------
 
 def link_to_catalog(doc, r):
-    """Jei tinklo prekė dar nesusieta – susieja. Grąžina, kaip buvo susieta."""
+    """Jei tinklo prekė dar nesusieta – susieja.
+    Grąžina (kaip susieta, product_id)."""
     if doc.get("product_id"):
-        return "already_linked"   # susieta ankstesnėse savaitėse
+        return "already_linked", doc["product_id"]   # susieta ankstesnėse savaitėse
 
     result = match_product({
         "_id": doc["_id"],
@@ -107,7 +135,44 @@ def link_to_catalog(doc, r):
             {"$set": {"product_id": result["product_id"]}},
         )
 
-    return result["method"]
+    return result["method"], result["product_id"]
+
+
+# ---------------------------------------------------------------
+# 3.2 KAINŲ ĮVYKIAI Į CLICKHOUSE
+# ---------------------------------------------------------------
+
+def to_decimal(value, places):
+    """1.155 -> Decimal('1.16')   |   None -> None  (ClickHouse Decimal tipui)"""
+    return None if value is None else Decimal(str(round(value, places)))
+
+
+def price_event(doc, r, product_id):
+    """Viena price_events eilutė (stulpelių tvarka – PRICE_EVENT_COLUMNS)."""
+    return [
+        r["price_date"],                              # ts
+        r["chain_id"],                                # chain
+        str(doc["_id"]),                              # chain_product_id (tekstu)
+        str(product_id) if product_id else "",        # product_id ("" – dar nesusieta)
+        r["category"],                                # category
+        to_decimal(r["price"], 2),                    # regular_price
+        to_decimal(r["promo_price"], 2),              # promo_price
+        r["promo_until"].date() if r["promo_until"] else None,   # promo_until
+        to_decimal(r["card_price"], 2),               # card_price
+        to_decimal(r["unit_price"], 4),               # unit_price
+    ]
+
+
+def save_price_events(chain_id, price_date, events):
+    """Įrašo savaitės kainas į ClickHouse.
+    Pirmiausia ištrina tos savaitės ir tinklo įrašus, kad pakartotinis
+    importas nesukurtų dublikatų."""
+    clickhouse = get_clickhouse()
+    clickhouse.command(
+        f"DELETE FROM {PRICE_EVENTS_TABLE} WHERE chain = {{chain:String}} AND ts = {{ts:DateTime}}",
+        parameters={"chain": chain_id, "ts": price_date},
+    )
+    clickhouse.insert(PRICE_EVENTS_TABLE, events, column_names=PRICE_EVENT_COLUMNS)
 
 
 # ---------------------------------------------------------------
@@ -128,19 +193,24 @@ def import_file(path):
             rows = [parse_row(row) for row in csv.DictReader(f)]
 
         stats = Counter()
+        events = []
         for r in rows:
             doc = save_chain_product(r)
-            stats[link_to_catalog(doc, r)] += 1
+            method, product_id = link_to_catalog(doc, r)
+            stats[method] += 1
+            events.append(price_event(doc, r, product_id))
 
-            # 3.2: čia bus vieneto kaina ir kainos įvykis į ClickHouse
+        # Kainų istorija į ClickHouse (visa savaitė vienu kartu)
+        save_price_events(chain_id, rows[0]["price_date"], events)
+
+        # Kainos pasikeitė -> krepšelio palyginimo cache tampa pasenęs
+        redis_client.incr("price_version")
 
         print(f"  {chain_id}: {len(rows)} eilučių {dict(stats)}")
 
     finally:
         # Užraktas atlaisvinamas net jei įvyko klaida
         redis_client.delete(lock_key)
-
-    # 3.2: čia bus Redis price_version padidinimas
 
 
 # ---------------------------------------------------------------
