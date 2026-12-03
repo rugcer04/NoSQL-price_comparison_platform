@@ -29,7 +29,7 @@ docker compose exec clickhouse clickhouse-client --user admin --password admin12
 ```
 Turi matytis `price_events` ir `user_events`.
 
-### 2. Backend
+
 ### 2. Backend
 
 **Pirmą kartą** (sukuria Python aplinką ir įdiegia bibliotekas):
@@ -45,6 +45,18 @@ pip install -r requirements.txt
 > VS Code: apačioje dešinėje paspauskite Python versiją → **Enter interpreter path...** →
 > `backend\.venv\Scripts\python.exe`.
 
+
+**Duomenų įkėlimas (vieną kartą)**, aplanke `backend`, su `(.venv)`:
+```bash
+python seed_catalog.py
+python import_prices.py
+```
+- `seed_catalog.py`: tinklai, kategorijos ir 209 prekės → MongoDB ir Elasticsearch.
+- `import_prices.py`: 4 savaičių kainos → MongoDB, ClickHouse ir Redis.
+
+Patikrinti: http://localhost:9200/products/_count turi rodyti `"count": 209`.
+
+
 **Kiekvieną kartą:**
 ```bash
 cd backend
@@ -55,6 +67,7 @@ Patikrinti: http://localhost:8000/api/health turi rodyti `"ok"` prie visų ketur
 Sustabdyti: **Ctrl + C**.
 
 ### 3. Frontend
+Paleidžiamas **atskirame terminale**, backend turi veikti tuo pačiu metu:
 ```bash
 cd frontend
 python -m http.server 5500
