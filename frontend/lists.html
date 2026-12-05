@@ -9,9 +9,26 @@
   <nav id="nav"></nav>
   <main>
     <h1>Mano sąrašai</h1>
-    <p>Bus padaryta 5 etape.</p>
+    <p id="message" hidden></p>
+
+    <div class="lists-layout">
+      <section class="card">
+        <form id="create-form" class="inline-form">
+          <input name="name" placeholder="Naujo sąrašo pavadinimas" required>
+          <button class="btn primary" type="submit">Sukurti</button>
+        </form>
+        <ul id="lists" class="list-menu"></ul>
+      </section>
+
+      <section class="card" id="details">
+        <p class="muted">Pasirinkite sąrašą kairėje.</p>
+      </section>
+    </div>
   </main>
 
   <script src="js/nav.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/lists.js"></script>
 </body>
 </html>

@@ -170,6 +170,27 @@ def delete_list(list_id: str, user: dict = Depends(get_current_user)):
 def get_list(list_id: str, user: dict = Depends(get_current_user)):
     return full_list(get_own_list(list_id, user))
 
+@router.get("/filter-options/{category_id}", summary="Bendros prekės filtrų reikšmės")
+def filter_options(category_id: str, user: dict = Depends(get_current_user)):
+    category = mongo_db.categories.find_one({"_id": category_id})
+    if not category:
+        raise HTTPException(status_code=404, detail="Kategorija nerasta")
+
+    # Kiekvienam atributui: visos skirtingos reikšmės tos kategorijos prekėse
+    keys = [a["key"] if isinstance(a, dict) else a for a in category.get("attributes", [])]
+    attributes = {
+        key: sorted(mongo_db.products.distinct(f"attributes.{key}", {"category_id": category_id}), key=str)
+        for key in keys
+    }
+
+    # Visi skirtingi pakuočių dydžiai (kiekis + vienetas)
+    sizes = mongo_db.products.aggregate([
+        {"$match": {"category_id": category_id}},
+        {"$group": {"_id": {"quantity": "$quantity", "unit": "$unit"}}},
+        {"$sort": {"_id.unit": 1, "_id.quantity": 1}},
+    ])
+
+    return {"attributes": attributes, "sizes": [s["_id"] for s in sizes]}
 
 @router.post("/{list_id}/items", status_code=201, summary="Pridėti prekę į sąrašą")
 def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)):
