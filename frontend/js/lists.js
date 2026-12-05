@@ -100,7 +100,10 @@ function renderDetails(list) {
   document.getElementById("details").innerHTML = `
     <div class="details-header">
       <h2>${escapeHtml(list.name)}</h2>
-      <button class="btn reject" onclick="deleteList('${list.id}')">Ištrinti sąrašą</button>
+      <div>
+        <a class="btn primary" href="compare.html?list=${list.id}">Palyginti</a>
+        <button class="btn reject" onclick="deleteList('${list.id}')">Ištrinti sąrašą</button>
+      </div>
     </div>
     <label class="inline-label">Kiek tinklų sutinku aplankyti:
       <select onchange="changeMaxChains(this.value)">${options}</select>
