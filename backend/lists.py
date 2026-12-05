@@ -1,0 +1,236 @@
+from datetime import datetime, timezone
+
+from bson import ObjectId
+from bson.errors import InvalidId
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import BaseModel, Field
+from pymongo import ReturnDocument
+
+from auth import get_current_user
+from db import mongo_db
+
+from typing import Literal
+
+router = APIRouter(prefix="/api/lists", tags=["Pirkinių sąrašai"])
+
+
+# Ką priima endpoint'ai 
+
+class ListCreate(BaseModel):
+    name: str = Field(min_length=1, max_length=100)
+    max_chains: int = Field(default=1, ge=1)
+
+
+class ListUpdate(BaseModel):
+    name: str | None = Field(default=None, min_length=1, max_length=100)
+    max_chains: int | None = Field(default=None, ge=1)
+    is_favorite: bool | None = None
+
+class ItemAdd(BaseModel):
+    type: Literal["specific", "generic"]
+    product_id: str | None = None                  # konkrečiai prekei
+    category_id: str | None = None                 # bendrai prekei
+    filters: dict[str, float | str] = {}           # bendrai prekei, pvz. {"fat_pct": 2.5, "quantity": 1}
+    qty: int = Field(default=1, ge=1, le=99)
+
+
+class ItemUpdate(BaseModel):
+    qty: int = Field(ge=1, le=99)
+
+# Pagalbinės funkcijos 
+
+def to_object_id(value: str) -> ObjectId:
+    try:
+        return ObjectId(value)
+    except InvalidId:
+        raise HTTPException(status_code=400, detail="Neteisingas ID")
+
+def check_max_chains(value: int):
+    """Daugiau tinklų nei yra sistemoje pasirinkti negalima."""
+    total = mongo_db.chains.count_documents({})
+    if value > total:
+        raise HTTPException(status_code=400, detail=f"Galima pasirinkti nuo 1 iki {total} tinklų")
+
+def get_own_list(list_id: str, user: dict) -> dict:
+    """Suranda sąrašą, bet tik jei jis priklauso prisijungusiam vartotojui."""
+    doc = mongo_db.shopping_lists.find_one({"_id": to_object_id(list_id), "user_id": user["_id"]})
+    if not doc:
+        raise HTTPException(status_code=404, detail="Sąrašas nerastas")
+    return doc
+
+
+def list_summary(doc: dict) -> dict:
+    return {
+        "id": str(doc["_id"]),
+        "name": doc["name"],
+        "max_chains": doc["max_chains"],
+        "is_favorite": doc.get("is_favorite", False),
+        "item_count": len(doc.get("items", [])),
+        "version": doc["version"],
+    }
+
+SIZE_KEYS = {"quantity", "unit"}   # šie filtrai yra prekės laukai, ne atributai
+
+
+def generic_query(category_id: str, filters: dict) -> dict:
+    """Bendros prekės filtrai -> MongoDB užklausa products kolekcijai."""
+    query = {"category_id": category_id}
+    for key, value in filters.items():
+        field = key if key in SIZE_KEYS else f"attributes.{key}"
+        query[field] = value
+    return query
+
+
+def full_list(doc: dict) -> dict:
+    """Sąrašas su prekėmis ir jų pavadinimais."""
+    items = doc.get("items", [])
+
+    # Visos konkrečios prekės VIENA užklausa, o ne po vieną kiekvienai
+    product_ids = [i["product_id"] for i in items if i["type"] == "specific"]
+    products = {p["_id"]: p for p in mongo_db.products.find({"_id": {"$in": product_ids}})}
+    categories = {c["_id"]: c for c in mongo_db.categories.find()}
+
+    result = []
+    for i in items:
+        if i["type"] == "specific":
+            title = products.get(i["product_id"], {}).get("name", "Prekė nerasta")
+        else:
+            category = categories.get(i["category_id"], {})
+            filters = ", ".join(f"{k}: {v}" for k, v in i.get("filters", {}).items())
+            title = category.get("name", i["category_id"]) + (f" ({filters})" if filters else "")
+
+        result.append({
+            "item_id": str(i["item_id"]),
+            "type": i["type"],
+            "title": title,
+            "qty": i["qty"],
+            "product_id": str(i["product_id"]) if i.get("product_id") else None,
+            "category_id": i.get("category_id"),
+            "filters": i.get("filters", {}),
+        })
+
+    return {**list_summary(doc), "items": result}
+
+# Endpoint'ai 
+
+@router.get("", summary="Mano sąrašai")
+def my_lists(user: dict = Depends(get_current_user)):
+    docs = mongo_db.shopping_lists.find({"user_id": user["_id"]}).sort(
+        [("is_favorite", -1), ("created_at", -1)]
+    )
+    return [list_summary(d) for d in docs]
+
+
+@router.post("", status_code=201, summary="Sukurti sąrašą")
+def create_list(data: ListCreate, user: dict = Depends(get_current_user)):
+    check_max_chains(data.max_chains)
+
+    doc = {
+        "user_id": user["_id"],
+        "name": data.name.strip(),
+        "max_chains": data.max_chains,
+        "is_favorite": False,
+        "version": 1,
+        "items": [],
+        "created_at": datetime.now(timezone.utc),
+    }
+    doc["_id"] = mongo_db.shopping_lists.insert_one(doc).inserted_id
+    return list_summary(doc)
+
+
+@router.put("/{list_id}", summary="Pakeisti sąrašą (pavadinimą, tinklų skaičių, mėgstamą)")
+def update_list(list_id: str, data: ListUpdate, user: dict = Depends(get_current_user)):
+    doc = get_own_list(list_id, user)
+
+    changes = data.model_dump(exclude_none=True)   # tik tie laukai, kurie atsiųsti
+
+    if "max_chains" in changes:
+        check_max_chains(changes["max_chains"])
+    
+    if not changes:
+        return list_summary(doc)
+
+    update = {"$set": changes}
+    # Versija didinama tik tada, kai keičiasi palyginimo rezultatas
+    if "max_chains" in changes and changes["max_chains"] != doc["max_chains"]:
+        update["$inc"] = {"version": 1}
+
+    updated = mongo_db.shopping_lists.find_one_and_update(
+        {"_id": doc["_id"]}, update, return_document=ReturnDocument.AFTER
+    )
+    return list_summary(updated)
+
+
+@router.delete("/{list_id}", status_code=204, summary="Ištrinti sąrašą")
+def delete_list(list_id: str, user: dict = Depends(get_current_user)):
+    doc = get_own_list(list_id, user)
+    mongo_db.shopping_lists.delete_one({"_id": doc["_id"]})
+
+@router.get("/{list_id}", summary="Sąrašas su prekėmis")
+def get_list(list_id: str, user: dict = Depends(get_current_user)):
+    return full_list(get_own_list(list_id, user))
+
+
+@router.post("/{list_id}/items", status_code=201, summary="Pridėti prekę į sąrašą")
+def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)):
+    doc = get_own_list(list_id, user)
+    item = {"item_id": ObjectId(), "type": data.type, "qty": data.qty}
+
+    if data.type == "specific":
+        if not data.product_id:
+            raise HTTPException(status_code=400, detail="Nurodykite product_id")
+        product_id = to_object_id(data.product_id)
+        if not mongo_db.products.find_one({"_id": product_id}, {"_id": 1}):
+            raise HTTPException(status_code=404, detail="Prekė nerasta")
+        item["product_id"] = product_id
+
+    else:  # generic
+        if not data.category_id:
+            raise HTTPException(status_code=400, detail="Nurodykite category_id")
+        category = mongo_db.categories.find_one({"_id": data.category_id})
+        if not category:
+            raise HTTPException(status_code=404, detail="Kategorija nerasta")
+
+        # Leidžiami filtrai: kategorijos atributai + kiekis ir vienetas
+        allowed = {a["key"] if isinstance(a, dict) else a for a in category.get("attributes", [])}
+        unknown = set(data.filters) - allowed - SIZE_KEYS
+        if unknown:
+            raise HTTPException(status_code=400, detail=f"Nežinomi filtrai: {', '.join(sorted(unknown))}")
+
+        # Bent viena tokia prekė turi egzistuoti
+        if not mongo_db.products.find_one(generic_query(data.category_id, data.filters), {"_id": 1}):
+            raise HTTPException(status_code=400, detail="Tokių prekių sistemoje nėra")
+
+        item["category_id"] = data.category_id
+        item["filters"] = data.filters
+
+    updated = mongo_db.shopping_lists.find_one_and_update(
+        {"_id": doc["_id"]},
+        {"$push": {"items": item}, "$inc": {"version": 1}},
+        return_document=ReturnDocument.AFTER,
+    )
+    return full_list(updated)
+
+
+@router.put("/{list_id}/items/{item_id}", summary="Pakeisti kiekį")
+def update_item(list_id: str, item_id: str, data: ItemUpdate, user: dict = Depends(get_current_user)):
+    doc = get_own_list(list_id, user)
+    result = mongo_db.shopping_lists.update_one(
+        {"_id": doc["_id"], "items.item_id": to_object_id(item_id)},
+        {"$set": {"items.$.qty": data.qty}, "$inc": {"version": 1}},
+    )
+    if result.matched_count == 0:
+        raise HTTPException(status_code=404, detail="Prekė sąraše nerasta")
+    return full_list(mongo_db.shopping_lists.find_one({"_id": doc["_id"]}))
+
+
+@router.delete("/{list_id}/items/{item_id}", summary="Išimti prekę")
+def remove_item(list_id: str, item_id: str, user: dict = Depends(get_current_user)):
+    doc = get_own_list(list_id, user)
+    result = mongo_db.shopping_lists.update_one(
+        {"_id": doc["_id"]},
+        {"$pull": {"items": {"item_id": to_object_id(item_id)}}, "$inc": {"version": 1}},
+    )
+    if result.modified_count == 0:
+        raise HTTPException(status_code=404, detail="Prekė sąraše nerasta")
+    return full_list(mongo_db.shopping_lists.find_one({"_id": doc["_id"]}))
