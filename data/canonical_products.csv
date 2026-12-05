@@ -194,10 +194,10 @@ P192,Malsena avižiniai dribsniai 1000 g,Malsena,pasta_grains,1000,g,47700000001
 P193,Chiquita bananai 1 kg,Chiquita,fruit,1,kg,4770000000193,1.49,
 P194,Jaffa apelsinai 1 kg,Jaffa,fruit,1,kg,4770000000194,1.79,
 P195,Jaffa apelsinai 2 kg,Jaffa,fruit,2,kg,4770000000195,3.4,
-P196,Ligol obuoliai Gala 1 kg,Ligol,fruit,1,kg,4770000000196,1.6,type=Gala
-P197,Ligol obuoliai Golden 1 kg,Ligol,fruit,1,kg,4770000000197,1.6,type=Golden
-P198,Zespri kiviai žalieji 0.5 kg,Zespri,fruit,0.5,kg,4770000000198,3.0,type=žalieji
-P199,Zespri kiviai auksiniai 0.5 kg,Zespri,fruit,0.5,kg,4770000000199,3.0,type=auksiniai
+P196,Ligol obuoliai Gala 1 kg,Ligol,fruit,1,kg,4770000000196,1.6,variety=Gala
+P197,Ligol obuoliai Golden 1 kg,Ligol,fruit,1,kg,4770000000197,1.6,variety=Golden
+P198,Zespri kiviai žalieji 0.5 kg,Zespri,fruit,0.5,kg,4770000000198,3.0,color=žalieji
+P199,Zespri kiviai geltonieji 0.5 kg,Zespri,fruit,0.5,kg,4770000000199,3.0,color=geltonieji
 P200,Ūkio bulvės 2 kg,Ūkio,vegetables,2,kg,4770000000200,1.8,
 P201,Ūkio bulvės 5 kg,Ūkio,vegetables,5,kg,4770000000201,4.27,
 P202,Ūkio morkos 1 kg,Ūkio,vegetables,1,kg,4770000000202,1.1,

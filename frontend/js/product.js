@@ -7,6 +7,8 @@ const ATTRIBUTE_LABELS = {
   aging: "Brandinimas",
   cocoa: "Kakava",
   egg_size: "Dydis",
+  variety: "Veislė",
+  color: "Spalva",
 };
 
 function attributeValue(key, value) {

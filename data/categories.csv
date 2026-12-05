@@ -12,6 +12,6 @@ soft_drinks,Gaivieji gėrimai,type;flavor
 water,Vanduo,type
 juice,Sultys,flavor
 pasta_grains,Makaronai ir kruopos,type
-fruit,Vaisiai,type
+fruit,Vaisiai,variety;color
 vegetables,Daržovės,
 snacks,Užkandžiai,flavor

@@ -3,7 +3,7 @@ if (!localStorage.getItem("token")) {
 }
 
 // Kol draugės palyginimo endpoint'o (5.3) nėra, naudojam netikrus duomenis
-const USE_MOCK = true;
+const USE_MOCK = false;
 
 // 1.14 -> "1,14 €"
 const money = new Intl.NumberFormat("lt-LT", { style: "currency", currency: "EUR" });
@@ -71,7 +71,7 @@ function renderComparison(data) {
           <span class="chain-name">${escapeHtml(chain.chain_name)}</span>
           ${isCheapest
             ? `<span class="badge best">Pigiausia</span>`
-            : `<span class="muted">+${money.format(difference)}</span>`}
+            : difference > 0 ? `<span class="muted">+${money.format(difference)}</span>` : ""}
           ${chain.missing.length
             ? `<span class="badge warn">Trūksta: ${chain.missing.length}</span>`
             : ""}

@@ -753,7 +753,7 @@ PRODUCTS = [
         "sizes": [1],
         "price_per_unit": 1.60,
         "attributes": {
-            "type": ["Gala", "Golden"],
+            "variety": ["Gala", "Golden"],
         },
     },
     {
@@ -764,7 +764,7 @@ PRODUCTS = [
         "sizes": [0.5],
         "price_per_unit": 6.00,
         "attributes": {
-            "type": ["žalieji", "auksiniai"],
+            "color": ["žalieji", "geltonieji"],
         },
     },
 

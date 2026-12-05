@@ -16,6 +16,8 @@ const ATTRIBUTE_LABELS = {
   aging: "Brandinimas",
   egg_size: "Dydis",
   cocoa: "Kakava",
+  variety: "Veislė",
+  color: "Spalva",
 };
 
 // Kairė pusė: sąrašai 
