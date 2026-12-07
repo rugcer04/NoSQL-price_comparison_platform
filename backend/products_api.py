@@ -1,14 +1,17 @@
 # Prekių paieška ir kategorijos.
 # Endpointai prijungiami main.py faile:  app.include_router(products_router)
 
+import json
+
 from bson import ObjectId
 from fastapi import APIRouter, HTTPException, Query
 
-from db import mongo_db, es
+from db import mongo_db, es, redis_client, get_clickhouse
 
 router = APIRouter(prefix="/api", tags=["Products"])
 
 INDEX_NAME = "products"
+CACHE_SECONDS = 3600   # kainų istorijos cache galioja 1 val.
 
 
 # ---------------------------------------------------------------
@@ -191,3 +194,70 @@ def list_categories():
         {"code": c["_id"], "name": c["name"], "attributes": c.get("attributes", [])}
         for c in mongo_db.categories.find().sort("name", 1)
     ]
+
+
+# ---------------------------------------------------------------
+# 6.3 KAINŲ ISTORIJA (ClickHouse)
+# ---------------------------------------------------------------
+
+HISTORY_SQL = """
+    SELECT toDate(ts) AS day, chain, regular_price, promo_price, unit_price
+    FROM price_comparison.price_events
+    WHERE product_id = {product_id:String}
+      AND ts >= (SELECT max(ts) FROM price_comparison.price_events) - toIntervalDay({days:UInt32})
+    ORDER BY chain, day
+"""
+
+
+def to_float(value):
+    """ClickHouse Decimal -> float (JSON neturi Decimal tipo)."""
+    return float(value) if value is not None else None
+
+
+@router.get(
+    "/products/{product_id}/history",
+    summary="Prekės kainų istorija",
+    description="Prekės kainos kiekviename tinkle per paskutines N dienų (iš ClickHouse). "
+                "Laikotarpis skaičiuojamas nuo paskutinio importo. Rezultatas laikomas "
+                "Redis cache 1 val.",
+)
+def price_history(
+    product_id: str,
+    days: int = Query(90, ge=1, le=365, description="Kiek dienų atgal"),
+):
+    # Cache raktas pasikeičia, kai importuojamos naujos kainos (price_version)
+    price_version = redis_client.get("price_version") or "0"
+    cache_key = f"history:{product_id}:{days}:{price_version}"
+    cached = redis_client.get(cache_key)
+    if cached:
+        return json.loads(cached)
+
+    rows = get_clickhouse().query(
+        HISTORY_SQL, parameters={"product_id": product_id, "days": days}
+    ).result_rows
+
+    chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
+    series = {}
+    for day, chain, regular_price, promo_price, unit_price in rows:
+        regular, promo = to_float(regular_price), to_float(promo_price)
+        line = series.setdefault(chain, {
+            "chain": chain,
+            "chain_name": chain_names.get(chain, chain),
+            "points": [],
+        })
+        line["points"].append({
+            "date": day.isoformat(),
+            "price": promo if promo is not None else regular,   # kaina lentynoje
+            "regular_price": regular,
+            "promo_price": promo,
+            "unit_price": to_float(unit_price),
+        })
+
+    result = {
+        "product_id": product_id,
+        "days": days,
+        "dates": sorted({p["date"] for s in series.values() for p in s["points"]}),
+        "series": list(series.values()),
+    }
+    redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
+    return result

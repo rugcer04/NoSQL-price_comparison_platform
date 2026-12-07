@@ -32,12 +32,26 @@
       </thead>
       <tbody></tbody>
     </table>
+
+    <h2>Kainų istorija</h2>
+    <p id="history-empty" class="note" hidden>Kainų istorijos dar nėra.</p>
+    <div id="history" class="card chart-card" hidden>
+      <div class="chart-box">
+        <canvas id="history-chart" aria-label="Prekės kainų istorija pagal tinklus"></canvas>
+      </div>
+      <table id="history-table" class="history-table">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <p class="note">Rodoma kaina lentynoje. <strong>Paryškinta</strong> – akcijos kaina.</p>
+    </div>
   </main>
 
   <script src="js/nav.js"></script>
   <script src="js/api.js"></script>
   <script src="js/common.js"></script>
   <script src="js/format.js"></script>
+  <script src="js/vendor/chart.umd.min.js"></script>
   <script src="js/product.js"></script>
 </body>
 </html>

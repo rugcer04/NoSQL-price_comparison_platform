@@ -100,3 +100,26 @@ tr.out-of-stock td {
   font-size: 0.8em;
   font-weight: 600;
 }
+
+
+.chart-card {
+  margin-bottom: 24px;
+}
+
+.chart-box {
+  position: relative;
+  height: 320px;
+}
+
+.history-table {
+  margin-top: 16px;
+  font-size: 0.9em;
+}
+
+.swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 8px;
+}
