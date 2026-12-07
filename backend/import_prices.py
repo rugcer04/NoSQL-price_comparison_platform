@@ -10,11 +10,9 @@
 import csv
 import sys
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
-
-from datetime import datetime, timezone
 
 from pymongo import ReturnDocument
 
@@ -175,6 +173,25 @@ def save_price_events(chain_id, price_date, events):
     clickhouse.insert(PRICE_EVENTS_TABLE, events, column_names=PRICE_EVENT_COLUMNS)
 
 
+
+# ---------------------------------------------------------------
+# IDŽIAUSIOS AKCIJOS Į REDIS
+# ---------------------------------------------------------------
+
+def save_top_deals(chain_id, rows, events):
+    """Tinklo akcijos į Redis Sorted Set „top:deals:<tinklas>“.
+    Reikšmė – prekės ID, balas – nuolaida procentais."""
+    deals = {}
+    for r, event in zip(rows, events):
+        product_id = event[3]   # product_id stulpelis ("" – nesusieta)
+        if product_id and r["promo_price"] is not None and r["price"]:
+            deals[product_id] = round((r["price"] - r["promo_price"]) / r["price"] * 100, 1)
+
+    key = f"top:deals:{chain_id}"
+    redis_client.delete(key)       # senos savaitės akcijos nebegalioja
+    if deals:
+        redis_client.zadd(key, deals)
+
 # ---------------------------------------------------------------
 # 4. VIENO FAILO IMPORTAS SU REDIS UŽRAKTU
 # ---------------------------------------------------------------
@@ -202,6 +219,9 @@ def import_file(path):
 
         # Kainų istorija į ClickHouse (visa savaitė vienu kartu)
         save_price_events(chain_id, rows[0]["price_date"], events)
+        
+        # šios savaitės akcijos -> Redis
+        save_top_deals(chain_id, rows, events)
 
         # Kainos pasikeitė -> krepšelio palyginimo cache tampa pasenęs
         redis_client.incr("price_version")

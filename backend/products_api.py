@@ -12,6 +12,7 @@ router = APIRouter(prefix="/api", tags=["Products"])
 
 INDEX_NAME = "products"
 CACHE_SECONDS = 3600   # kainų istorijos cache galioja 1 val.
+TOP_PRODUCTS_KEY = "top:products"   # Redis Sorted Set: prekė -> peržiūrų skaičius
 
 
 # ---------------------------------------------------------------
@@ -138,6 +139,9 @@ def get_product(product_id: str):
     if not product:
         raise HTTPException(status_code=404, detail="Prekė nerasta")
 
+    # 6.4: +1 peržiūra šiai prekei (populiariausių prekių sąrašui)
+    redis_client.zincrby(TOP_PRODUCTS_KEY, 1, product_id)
+
     chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
     category = mongo_db.categories.find_one({"_id": product.get("category_id")}) or {}
 
@@ -261,3 +265,81 @@ def price_history(
     }
     redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
     return result
+
+
+# ---------------------------------------------------------------
+# 6.4 TOP SĄRAŠAI (Redis Sorted Set)
+# ---------------------------------------------------------------
+
+@router.get(
+    "/top/products",
+    summary="Populiariausios prekės",
+    description="Dažniausiai peržiūrimos prekės (Redis Sorted Set „top:products“) "
+                "su pigiausia kaina.",
+)
+def top_products(limit: int = Query(8, ge=1, le=50, description="Kiek prekių grąžinti")):
+    # Didžiausi peržiūrų skaičiai pirmi: [("66f1...", 12.0), ("66f2...", 7.0), ...]
+    top = redis_client.zrevrange(TOP_PRODUCTS_KEY, 0, limit - 1, withscores=True)
+    top = [(pid, views) for pid, views in top if ObjectId.is_valid(pid)]
+
+    ids = [ObjectId(pid) for pid, _ in top]
+    names = {p["_id"]: p["name"] for p in mongo_db.products.find({"_id": {"$in": ids}}, {"name": 1})}
+    prices = prices_by_product(ids)
+    chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
+
+    results = []
+    for pid, views in top:
+        oid = ObjectId(pid)
+        if oid not in names:
+            continue   # prekė ištrinta iš katalogo
+        cheapest = prices.get(oid, {}).get("cheapest")
+        if cheapest:
+            cheapest["chain_name"] = chain_names.get(cheapest["chain"], cheapest["chain"])
+        results.append({
+            "product_id": pid,
+            "name": names[oid],
+            "views": int(views),
+            "cheapest": cheapest,   # {"chain": "lidl", "price": 1.14, "chain_name": "Lidl"}
+        })
+    return results
+
+
+@router.get(
+    "/top/deals",
+    summary="Didžiausios akcijos",
+    description="Prekės su didžiausia nuolaida procentais visuose tinkluose. "
+                "Sąrašus „top:deals:<tinklas>“ užpildo import_prices.py.",
+)
+def top_deals(limit: int = Query(8, ge=1, le=50, description="Kiek akcijų grąžinti")):
+    chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
+
+    # 1. Surenkame kiekvieno tinklo geriausias akcijas
+    deals = []
+    for chain in chain_names:
+        key = f"top:deals:{chain}"
+        for pid, discount in redis_client.zrevrange(key, 0, limit - 1, withscores=True):
+            deals.append((discount, chain, pid))
+
+    # 2. Sujungiame ir paliekame didžiausias nuolaidas
+    deals.sort(reverse=True)
+    deals = deals[:limit]
+
+    # 3. Pridedame pavadinimą ir kainas iš MongoDB
+    results = []
+    for discount, chain, pid in deals:
+        oid = ObjectId(pid)
+        product = mongo_db.products.find_one({"_id": oid}, {"name": 1})
+        cp = mongo_db.chain_products.find_one({"chain_id": chain, "product_id": oid})
+        if not product or not cp:
+            continue
+        results.append({
+            "product_id": pid,
+            "name": product["name"],
+            "chain": chain,
+            "chain_name": chain_names[chain],
+            "price": cp.get("price"),
+            "promo_price": cp.get("promo_price"),
+            "promo_until": cp.get("promo_until"),
+            "discount_pct": discount,   # pvz. 35.0
+        })
+    return results

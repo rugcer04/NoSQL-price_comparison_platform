@@ -123,3 +123,46 @@ tr.out-of-stock td {
   border-radius: 2px;
   margin-right: 8px;
 }
+
+
+/* Pagrindinis puslapis: akcijos ir populiariausios prekės */
+.top-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.deal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+}
+
+.deal-card a {
+  color: #1f3a5f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.deal-card a:hover {
+  text-decoration: underline;
+}
+
+.deal-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: auto;   /* kainos visada kortelės apačioje */
+}
+
+.discount {
+  align-self: flex-start;
+  background: #fde8d7;
+  color: #8a3b00;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-weight: 700;
+  font-size: 0.9em;
+}
