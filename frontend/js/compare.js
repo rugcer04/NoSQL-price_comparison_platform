@@ -99,7 +99,9 @@ function renderItems(chain) {
       <tr>
         <td>
           ${escapeHtml(item.title)}
-          <div class="muted">${escapeHtml(item.product_name)}</div>
+          ${item.is_substitute
+            ? `<div class="substitute-note">Šios prekės nėra, pakeista į: <strong>${escapeHtml(item.product_name)}</strong></div>`
+            : `<div class="muted">${escapeHtml(item.product_name)}</div>`}
         </td>
         <td>${item.qty} × ${money.format(item.price)} ${badges}</td>
         <td class="num">${money.format(item.line_total)}</td>

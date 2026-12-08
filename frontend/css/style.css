@@ -394,3 +394,8 @@ input.qty {
   font-size: 1.15em;
   margin-bottom: 0;
 }
+
+.substitute-note {
+  color: #8a5a00;
+  font-size: 0.9em;
+}
