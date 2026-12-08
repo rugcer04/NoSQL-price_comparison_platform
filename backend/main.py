@@ -9,6 +9,7 @@ from products_api import router as products_router
 from profile import router as profile_router
 from lists import router as lists_router
 from compare import router as compare_router
+from optimal import router as optimal_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -38,6 +39,7 @@ app.include_router(products_router)
 app.include_router(profile_router)
 app.include_router(lists_router)
 app.include_router(compare_router)
+app.include_router(optimal_router)
 
 
 @app.get("/api/health", tags=["System"], summary="Checks if all databases are running")
