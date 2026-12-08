@@ -357,3 +357,40 @@ input.qty {
   padding: 0 18px 14px;
   color: #8a5a00;
 }
+
+.optimal {
+  margin-top: 24px;
+}
+
+.optimal-summary {
+  font-size: 1.05em;
+  background: #eef6f0;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.stores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.store ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.store li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.optimal-total {
+  text-align: right;
+  font-size: 1.15em;
+  margin-bottom: 0;
+}

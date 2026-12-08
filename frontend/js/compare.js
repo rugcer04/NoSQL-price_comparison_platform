@@ -2,11 +2,15 @@ if (!localStorage.getItem("token")) {
   location.href = "login.html";
 }
 
-// Kol draugės palyginimo endpoint'o (5.3) nėra, naudojam netikrus duomenis
 const USE_MOCK = false;
 
 // 1.14 -> "1,14 €"
 const money = new Intl.NumberFormat("lt-LT", { style: "currency", currency: "EUR" });
+
+let chainCount = 4;   // kiek tinklų yra (pasirinkimui 1..N)
+api("GET", "/api/chains")
+  .then(chains => { chainCount = chains.length; })
+  .catch(() => {});
 
 // Sąrašo pasirinkimas 
 
@@ -44,6 +48,7 @@ async function compare() {
   try {
     const data = USE_MOCK ? mockComparison() : await api("GET", `/api/lists/${listId}/compare`);
     renderComparison(data);
+    loadOptimal(listId);
   } catch (e) {
     result.innerHTML = "";
     showMessage(e.message, "error");
@@ -108,7 +113,83 @@ function renderItems(chain) {
   return `<table><tbody>${rows}</tbody></table>${missing}`;
 }
 
-// Netikri duomenys (kol nėra 5.3)
+// ---------- Optimalus krepšelis (6.2) ----------
+
+async function loadOptimal(listId, maxChains) {
+  const box = document.getElementById("optimal");
+  box.innerHTML = `<p class="muted">Skaičiuojamas optimalus krepšelis...</p>`;
+  try {
+    const query = maxChains ? `?max_chains=${maxChains}` : "";   // be parametro: iš sąrašo nustatymų
+    renderOptimal(listId, await api("GET", `/api/lists/${listId}/optimal${query}`));
+  } catch (e) {
+    box.innerHTML = "";
+    showMessage(e.message, "error");
+  }
+}
+
+function renderOptimal(listId, data) {
+  const box = document.getElementById("optimal");
+  if (data.stores.length === 0) {
+    box.innerHTML = "";
+    return;
+  }
+
+  const options = Array.from({ length: chainCount }, (_, i) => i + 1)
+    .map(n => `<option value="${n}" ${n === data.max_chains ? "selected" : ""}>${n}</option>`)
+    .join("");
+
+  const stores = data.stores.map(store => `
+    <div class="store">
+      <h3>${escapeHtml(store.chain_name)} <span class="muted">${money.format(store.total)}</span></h3>
+      <ul>
+        ${store.items.map(i => `
+          <li>
+            ${escapeHtml(i.product_name)} × ${i.qty}
+            <span class="muted">${money.format(i.line_total)}</span>
+          </li>`).join("")}
+      </ul>
+    </div>`).join("");
+
+  const missing = data.missing.length
+    ? `<p class="missing">Niekur nėra: ${data.missing.map(m => escapeHtml(m.title)).join(", ")}</p>`
+    : "";
+
+  box.innerHTML = `
+    <section class="card optimal">
+      <div class="details-header">
+        <h2>Optimalus krepšelis</h2>
+        <label class="inline-label">Kiek tinklų aplankyti:
+          <select id="optimal-chains">${options}</select>
+        </label>
+      </div>
+      <p class="optimal-summary">${optimalSummary(data)}</p>
+      <div class="stores">${stores}</div>
+      ${missing}
+      <p class="optimal-total">Iš viso: <strong>${money.format(data.total)}</strong></p>
+    </section>`;
+
+  document.getElementById("optimal-chains")
+    .addEventListener("change", event => loadOptimal(listId, event.target.value));
+}
+
+// Sakinys kaip FR7: „Daugumą pirk Lidl, o kavą – Rimi. Sutaupysi 1,85 €.“
+function optimalSummary(data) {
+  if (data.stores.length === 1) {
+    return `Viską pirk <strong>${escapeHtml(data.stores[0].chain_name)}</strong>: skaidyti į kelis tinklus neapsimoka.`;
+  }
+
+  const [main, ...others] = data.stores;   // pirmas: tinklas su didžiausia suma
+  const rest = others
+    .map(s => `${s.items.map(i => escapeHtml(i.title)).join(", ")} – <strong>${escapeHtml(s.chain_name)}</strong>`)
+    .join("; ");
+  const savings = data.savings > 0
+    ? ` Sutaupysi <strong>${money.format(data.savings)}</strong>, palyginti su pigiausiu vienu tinklu.`
+    : "";
+
+  return `Daugumą pirk <strong>${escapeHtml(main.chain_name)}</strong>, o ${rest}.${savings}`;
+}
+
+// Netikri duomenys 
 
 function mockComparison() {
   const item = (title, product_name, qty, price, extra = {}) => ({
