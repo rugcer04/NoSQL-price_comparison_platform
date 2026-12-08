@@ -138,6 +138,8 @@ tr.out-of-stock td {
   flex-direction: column;
   gap: 6px;
   margin: 0;
+  box-sizing: border-box;   /* padding įskaičiuojamas į plotį */
+  min-width: 0;             /* ilgas pavadinimas neišplečia kortelės */
 }
 
 .deal-card a {

@@ -19,7 +19,7 @@ async function loadTopDeals() {
       <div class="card deal-card">
         <span class="discount">−${Math.round(d.discount_pct)} %</span>
         ${productLink(d.product_id, d.name)}
-        <span class="note">${escapeHtml(d.chain_name)} · iki ${formatDate(d.promo_until)}</span>
+        <span class="note">${escapeHtml(d.chain_name)} · akcija iki ${formatDate(d.promo_until)}</span>
         <div class="deal-prices">
           <s>${formatPrice(d.price)}</s>
           <strong>${formatPrice(d.promo_price)}</strong>
