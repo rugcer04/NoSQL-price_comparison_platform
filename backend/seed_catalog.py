@@ -91,6 +91,7 @@ def seed_products():
             "name": row["name"],
             "brand": row["brand"],
             "category_id": row["category"],
+            "kind": row["kind"],
             "quantity": float(row["quantity"]),
             "unit": row["unit"],
             "attributes": parse_attributes(row["attributes"]),

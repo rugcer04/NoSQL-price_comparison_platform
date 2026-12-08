@@ -1,210 +1,210 @@
-product_id,name,brand,category,quantity,unit,ean,price,attributes
-P001,Dvaro pienas 2.5% 1 l,Dvaro,milk,1,l,4770000000001,1.2,fat_pct=2.5
-P002,Dvaro pienas 3.2% 1 l,Dvaro,milk,1,l,4770000000002,1.2,fat_pct=3.2
-P003,Dvaro pienas 2.5% 2 l,Dvaro,milk,2,l,4770000000003,2.28,fat_pct=2.5
-P004,Dvaro pienas 3.2% 2 l,Dvaro,milk,2,l,4770000000004,2.28,fat_pct=3.2
-P005,Rokiškio naminis pienas 2.5% 1 l,Rokiškio,milk,1,l,4770000000005,1.15,fat_pct=2.5
-P006,Rokiškio naminis pienas 3.5% 1 l,Rokiškio,milk,1,l,4770000000006,1.15,fat_pct=3.5
-P007,Rokiškio naminis pienas 2.5% 2 l,Rokiškio,milk,2,l,4770000000007,2.18,fat_pct=2.5
-P008,Rokiškio naminis pienas 3.5% 2 l,Rokiškio,milk,2,l,4770000000008,2.18,fat_pct=3.5
-P009,Pieno žvaigždės pienas 1.5% 1 l,Pieno žvaigždės,milk,1,l,4770000000009,1.1,fat_pct=1.5
-P010,Pieno žvaigždės pienas 2.5% 1 l,Pieno žvaigždės,milk,1,l,4770000000010,1.1,fat_pct=2.5
-P011,Pieno žvaigždės pienas 3.5% 1 l,Pieno žvaigždės,milk,1,l,4770000000011,1.1,fat_pct=3.5
-P012,Pieno žvaigždės pienas 1.5% 2 l,Pieno žvaigždės,milk,2,l,4770000000012,2.09,fat_pct=1.5
-P013,Pieno žvaigždės pienas 2.5% 2 l,Pieno žvaigždės,milk,2,l,4770000000013,2.09,fat_pct=2.5
-P014,Pieno žvaigždės pienas 3.5% 2 l,Pieno žvaigždės,milk,2,l,4770000000014,2.09,fat_pct=3.5
-P015,Žemaitijos pienas 2.5% 1 l,Žemaitijos,milk,1,l,4770000000015,1.25,fat_pct=2.5
-P016,Žemaitijos pienas 3.5% 1 l,Žemaitijos,milk,1,l,4770000000016,1.25,fat_pct=3.5
-P017,Žemaitijos pienas 2.5% 2 l,Žemaitijos,milk,2,l,4770000000017,2.38,fat_pct=2.5
-P018,Žemaitijos pienas 3.5% 2 l,Žemaitijos,milk,2,l,4770000000018,2.38,fat_pct=3.5
-P019,Activia jogurtas natūralus 140 g,Activia,yogurt,140,g,4770000000019,0.9,flavor=natūralus
-P020,Activia jogurtas braškių 140 g,Activia,yogurt,140,g,4770000000020,0.9,flavor=braškių
-P021,Activia jogurtas mėlynių 140 g,Activia,yogurt,140,g,4770000000021,0.9,flavor=mėlynių
-P022,Activia jogurtas persikų 140 g,Activia,yogurt,140,g,4770000000022,0.9,flavor=persikų
-P023,Rokiškio jogurtas natūralus 400 g,Rokiškio,yogurt,400,g,4770000000023,1.8,flavor=natūralus
-P024,Rokiškio jogurtas vyšnių 400 g,Rokiškio,yogurt,400,g,4770000000024,1.8,flavor=vyšnių
-P025,Svalya graikiškas jogurtas natūralus 400 g,Svalya,yogurt,400,g,4770000000025,2.08,flavor=natūralus
-P026,Svalya graikiškas jogurtas braškių 400 g,Svalya,yogurt,400,g,4770000000026,2.08,flavor=braškių
-P027,Svalya graikiškas jogurtas vanilės 400 g,Svalya,yogurt,400,g,4770000000027,2.08,flavor=vanilės
-P028,Dvaro kefyras 2.5% 0.5 l,Dvaro,yogurt,0.5,l,4770000000028,0.8,fat_pct=2.5
-P029,Dvaro kefyras 3.2% 0.5 l,Dvaro,yogurt,0.5,l,4770000000029,0.8,fat_pct=3.2
-P030,Dvaro kefyras 2.5% 1 l,Dvaro,yogurt,1,l,4770000000030,1.52,fat_pct=2.5
-P031,Dvaro kefyras 3.2% 1 l,Dvaro,yogurt,1,l,4770000000031,1.52,fat_pct=3.2
-P032,Rokiškio kefyras 1.0% 1 l,Rokiškio,yogurt,1,l,4770000000032,1.5,fat_pct=1.0
-P033,Rokiškio kefyras 2.5% 1 l,Rokiškio,yogurt,1,l,4770000000033,1.5,fat_pct=2.5
-P034,Saulės pievos sviestas 82% 200 g,Saulės pievos,butter,200,g,4770000000034,1.19,fat_pct=82
-P035,Rokiškio sviestas 82% 200 g,Rokiškio,butter,200,g,4770000000035,1.59,fat_pct=82
-P036,Dvaro sviestas 72.5% 200 g,Dvaro,butter,200,g,4770000000036,1.3,fat_pct=72.5
-P037,Dvaro sviestas 82% 200 g,Dvaro,butter,200,g,4770000000037,1.3,fat_pct=82
-P038,Valio sviestas 82% 200 g,Valio,butter,200,g,4770000000038,1.7,fat_pct=82
-P039,Valio sviestas 82% 500 g,Valio,butter,500,g,4770000000039,4.04,fat_pct=82
-P040,Džiugas kietasis sūris 12 mėn. 180 g,Džiugas,cheese,180,g,4770000000040,4.5,aging=12 mėn.
-P041,Džiugas kietasis sūris 24 mėn. 180 g,Džiugas,cheese,180,g,4770000000041,4.5,aging=24 mėn.
-P042,Džiugas kietasis sūris 36 mėn. 180 g,Džiugas,cheese,180,g,4770000000042,4.5,aging=36 mėn.
-P043,Džiugas kietasis sūris 12 mėn. 300 g,Džiugas,cheese,300,g,4770000000043,7.12,aging=12 mėn.
-P044,Džiugas kietasis sūris 24 mėn. 300 g,Džiugas,cheese,300,g,4770000000044,7.12,aging=24 mėn.
-P045,Džiugas kietasis sūris 36 mėn. 300 g,Džiugas,cheese,300,g,4770000000045,7.12,aging=36 mėn.
-P046,Rokiškio fermentinis sūris gouda 250 g,Rokiškio,cheese,250,g,4770000000046,2.38,type=gouda
-P047,Rokiškio fermentinis sūris edam 250 g,Rokiškio,cheese,250,g,4770000000047,2.38,type=edam
-P048,Rokiškio fermentinis sūris gouda 500 g,Rokiškio,cheese,500,g,4770000000048,4.51,type=gouda
-P049,Rokiškio fermentinis sūris edam 500 g,Rokiškio,cheese,500,g,4770000000049,4.51,type=edam
-P050,Galbani mozzarella sūris 125 g,Galbani,cheese,125,g,4770000000050,1.75,
-P051,Dvaro varškė 0.5% 200 g,Dvaro,cheese,200,g,4770000000051,1.0,fat_pct=0.5
-P052,Dvaro varškė 9% 200 g,Dvaro,cheese,200,g,4770000000052,1.0,fat_pct=9
-P053,Dvaro varškė 0.5% 400 g,Dvaro,cheese,400,g,4770000000053,1.9,fat_pct=0.5
-P054,Dvaro varškė 9% 400 g,Dvaro,cheese,400,g,4770000000054,1.9,fat_pct=9
-P055,Rokiškio varškė 5% 200 g,Rokiškio,cheese,200,g,4770000000055,1.08,fat_pct=5
-P056,Vilniaus paukštynas kiaušiniai M 10 vnt,Vilniaus paukštynas,eggs,10,vnt,4770000000056,2.5,egg_size=M
-P057,Vilniaus paukštynas kiaušiniai L 10 vnt,Vilniaus paukštynas,eggs,10,vnt,4770000000057,2.5,egg_size=L
-P058,Vilniaus paukštynas kiaušiniai M 30 vnt,Vilniaus paukštynas,eggs,30,vnt,4770000000058,7.12,egg_size=M
-P059,Vilniaus paukštynas kiaušiniai L 30 vnt,Vilniaus paukštynas,eggs,30,vnt,4770000000059,7.12,egg_size=L
-P060,Ūkio laisvai laikomų vištų kiaušiniai L 10 vnt,Ūkio,eggs,10,vnt,4770000000060,3.5,egg_size=L
-P061,Vilniaus Bočių duona pjaustyta 400 g,Vilniaus,bread,400,g,4770000000061,0.72,sliced=pjaustyta
-P062,Vilniaus Bočių duona nepjaustyta 400 g,Vilniaus,bread,400,g,4770000000062,0.72,sliced=nepjaustyta
-P063,Vilniaus Bočių duona pjaustyta 800 g,Vilniaus,bread,800,g,4770000000063,1.37,sliced=pjaustyta
-P064,Vilniaus Bočių duona nepjaustyta 800 g,Vilniaus,bread,800,g,4770000000064,1.37,sliced=nepjaustyta
-P065,Morta duona su medumi nepjaustyta 500 g,Morta,bread,500,g,4770000000065,0.75,sliced=nepjaustyta
-P066,Gardėsis baltas batonas pjaustytas 400 g,Gardėsis,bread,400,g,4770000000066,1.2,sliced=pjaustytas
-P067,Gardėsis baltas batonas nepjaustytas 400 g,Gardėsis,bread,400,g,4770000000067,1.2,sliced=nepjaustytas
-P068,Biržų duona su saulėgrąžomis pjaustyta 400 g,Biržų,bread,400,g,4770000000068,1.28,sliced=pjaustyta
-P069,Biržų duona su saulėgrąžomis pjaustyta 800 g,Biržų,bread,800,g,4770000000069,2.43,sliced=pjaustyta
-P070,Fazer skrudinimo duona balta 500 g,Fazer,bread,500,g,4770000000070,2.0,type=balta
-P071,Fazer skrudinimo duona pilno grūdo 500 g,Fazer,bread,500,g,4770000000071,2.0,type=pilno grūdo
-P072,Illy Espresso Classico kava malta 250 g,Illy,coffee,250,g,4770000000072,8.75,type=malta
-P073,Illy Espresso Classico kava pupelės 250 g,Illy,coffee,250,g,4770000000073,8.75,type=pupelės
-P074,Illy Espresso Classico kava malta 500 g,Illy,coffee,500,g,4770000000074,16.62,type=malta
-P075,Illy Espresso Classico kava pupelės 500 g,Illy,coffee,500,g,4770000000075,16.62,type=pupelės
-P076,Lavazza Qualita Oro kava malta 250 g,Lavazza,coffee,250,g,4770000000076,5.59,type=malta
-P077,Lavazza Qualita Oro kava pupelės 250 g,Lavazza,coffee,250,g,4770000000077,5.59,type=pupelės
-P078,Lavazza Qualita Oro kava malta 500 g,Lavazza,coffee,500,g,4770000000078,10.62,type=malta
-P079,Lavazza Qualita Oro kava pupelės 500 g,Lavazza,coffee,500,g,4770000000079,10.62,type=pupelės
-P080,Jacobs Krönung kava malta 250 g,Jacobs,coffee,250,g,4770000000080,5.0,type=malta
-P081,Jacobs Krönung kava pupelės 250 g,Jacobs,coffee,250,g,4770000000081,5.0,type=pupelės
-P082,Jacobs Krönung kava malta 500 g,Jacobs,coffee,500,g,4770000000082,9.5,type=malta
-P083,Jacobs Krönung kava pupelės 500 g,Jacobs,coffee,500,g,4770000000083,9.5,type=pupelės
-P084,Paulig Presidentti kava malta 500 g,Paulig,coffee,500,g,4770000000084,9.0,type=malta
-P085,Paulig Presidentti kava pupelės 500 g,Paulig,coffee,500,g,4770000000085,9.0,type=pupelės
-P086,Nescafé Gold tirpioji kava 100 g,Nescafé,coffee,100,g,4770000000086,5.5,
-P087,Nescafé Gold tirpioji kava 200 g,Nescafé,coffee,200,g,4770000000087,10.45,
-P088,Lipton arbata juodoji 20 vnt,Lipton,tea,20,vnt,4770000000088,1.8,type=juodoji
-P089,Lipton arbata žalioji 20 vnt,Lipton,tea,20,vnt,4770000000089,1.8,type=žalioji
-P090,Lipton arbata citrininė 20 vnt,Lipton,tea,20,vnt,4770000000090,1.8,type=citrininė
-P091,Lipton arbata juodoji 50 vnt,Lipton,tea,50,vnt,4770000000091,4.27,type=juodoji
-P092,Lipton arbata žalioji 50 vnt,Lipton,tea,50,vnt,4770000000092,4.27,type=žalioji
-P093,Lipton arbata citrininė 50 vnt,Lipton,tea,50,vnt,4770000000093,4.27,type=citrininė
-P094,Ahmad Tea arbata Earl Grey 25 vnt,Ahmad Tea,tea,25,vnt,4770000000094,3.0,type=Earl Grey
-P095,Ahmad Tea arbata English Breakfast 25 vnt,Ahmad Tea,tea,25,vnt,4770000000095,3.0,type=English Breakfast
-P096,Greenfield žalioji arbata 25 vnt,Greenfield,tea,25,vnt,4770000000096,2.75,
-P097,Milka pieninis šokoladas su lazdynų riešutais 95 g,Milka,sweets,95,g,4770000000097,2.19,flavor=su lazdynų riešutais
-P098,Milka pieninis šokoladas alpių pieno 95 g,Milka,sweets,95,g,4770000000098,2.19,flavor=alpių pieno
-P099,Milka pieninis šokoladas su braškėmis 95 g,Milka,sweets,95,g,4770000000099,2.19,flavor=su braškėmis
-P100,Milka pieninis šokoladas su ryžių traškučiais 95 g,Milka,sweets,95,g,4770000000100,2.19,flavor=su ryžių traškučiais
-P101,Lindt Excellence juodasis šokoladas 70% 100 g,Lindt,sweets,100,g,4770000000101,4.59,cocoa=70%
-P102,Lindt Excellence juodasis šokoladas 85% 100 g,Lindt,sweets,100,g,4770000000102,4.59,cocoa=85%
-P103,Rūta pieninis šokoladas klasikinis 100 g,Rūta,sweets,100,g,4770000000103,1.69,flavor=klasikinis
-P104,Rūta pieninis šokoladas su riešutais 100 g,Rūta,sweets,100,g,4770000000104,1.69,flavor=su riešutais
-P105,Rūta pieninis šokoladas su razinomis 100 g,Rūta,sweets,100,g,4770000000105,1.69,flavor=su razinomis
-P106,Rūta pieninis šokoladas klasikinis 200 g,Rūta,sweets,200,g,4770000000106,3.21,flavor=klasikinis
-P107,Rūta pieninis šokoladas su riešutais 200 g,Rūta,sweets,200,g,4770000000107,3.21,flavor=su riešutais
-P108,Rūta pieninis šokoladas su razinomis 200 g,Rūta,sweets,200,g,4770000000108,3.21,flavor=su razinomis
-P109,Ritter Sport šokoladas su lazdynų riešutais 100 g,Ritter Sport,sweets,100,g,4770000000109,2.19,flavor=su lazdynų riešutais
-P110,Ritter Sport šokoladas jogurtinis 100 g,Ritter Sport,sweets,100,g,4770000000110,2.19,flavor=jogurtinis
-P111,Karūna juodasis šokoladas 50% 100 g,Karūna,sweets,100,g,4770000000111,1.59,cocoa=50%
-P112,Karūna juodasis šokoladas 70% 100 g,Karūna,sweets,100,g,4770000000112,1.59,cocoa=70%
-P113,Sour Patch Kids guminukai 99 g,Sour Patch,sweets,99,g,4770000000113,2.79,
-P114,Haribo guminukai Goldbären 100 g,Haribo,sweets,100,g,4770000000114,1.59,type=Goldbären
-P115,Haribo guminukai Happy Cola 100 g,Haribo,sweets,100,g,4770000000115,1.59,type=Happy Cola
-P116,Haribo guminukai Goldbären 200 g,Haribo,sweets,200,g,4770000000116,3.02,type=Goldbären
-P117,Haribo guminukai Happy Cola 200 g,Haribo,sweets,200,g,4770000000117,3.02,type=Happy Cola
-P118,Rūta Karvutė saldainiai 150 g,Rūta,sweets,150,g,4770000000118,2.1,
-P119,Rūta Karvutė saldainiai 300 g,Rūta,sweets,300,g,4770000000119,3.99,
-P120,Coca-Cola gazuotas gėrimas original 0.5 l,Coca-Cola,soft_drinks,0.5,l,4770000000120,0.95,type=original
-P121,Coca-Cola gazuotas gėrimas zero 0.5 l,Coca-Cola,soft_drinks,0.5,l,4770000000121,0.95,type=zero
-P122,Coca-Cola gazuotas gėrimas original 1.5 l,Coca-Cola,soft_drinks,1.5,l,4770000000122,2.71,type=original
-P123,Coca-Cola gazuotas gėrimas zero 1.5 l,Coca-Cola,soft_drinks,1.5,l,4770000000123,2.71,type=zero
-P124,Sprite gaivusis gėrimas 330 ml,Sprite,soft_drinks,330,ml,4770000000124,0.66,
-P125,Sprite gaivusis gėrimas 500 ml,Sprite,soft_drinks,500,ml,4770000000125,0.95,
-P126,Sprite gaivusis gėrimas 850 ml,Sprite,soft_drinks,850,ml,4770000000126,1.61,
-P127,Fanta gazuotas gėrimas apelsinų 0.5 l,Fanta,soft_drinks,0.5,l,4770000000127,0.9,flavor=apelsinų
-P128,Fanta gazuotas gėrimas exotic 0.5 l,Fanta,soft_drinks,0.5,l,4770000000128,0.9,flavor=exotic
-P129,Fanta gazuotas gėrimas apelsinų 1.5 l,Fanta,soft_drinks,1.5,l,4770000000129,2.56,flavor=apelsinų
-P130,Fanta gazuotas gėrimas exotic 1.5 l,Fanta,soft_drinks,1.5,l,4770000000130,2.56,flavor=exotic
-P131,Pepsi gazuotas gėrimas original 0.5 l,Pepsi,soft_drinks,0.5,l,4770000000131,0.85,type=original
-P132,Pepsi gazuotas gėrimas max 0.5 l,Pepsi,soft_drinks,0.5,l,4770000000132,0.85,type=max
-P133,Pepsi gazuotas gėrimas original 1.5 l,Pepsi,soft_drinks,1.5,l,4770000000133,2.42,type=original
-P134,Pepsi gazuotas gėrimas max 1.5 l,Pepsi,soft_drinks,1.5,l,4770000000134,2.42,type=max
-P135,Volfas Engelman gira klasikinė 0.5 l,Volfas Engelman,soft_drinks,0.5,l,4770000000135,0.8,type=klasikinė
-P136,Volfas Engelman gira šviesi 0.5 l,Volfas Engelman,soft_drinks,0.5,l,4770000000136,0.8,type=šviesi
-P137,Volfas Engelman gira klasikinė 1.5 l,Volfas Engelman,soft_drinks,1.5,l,4770000000137,2.28,type=klasikinė
-P138,Volfas Engelman gira šviesi 1.5 l,Volfas Engelman,soft_drinks,1.5,l,4770000000138,2.28,type=šviesi
-P139,Red Bull energinis gėrimas original 250 ml,Red Bull,soft_drinks,250,ml,4770000000139,1.69,type=original
-P140,Red Bull energinis gėrimas sugarfree 250 ml,Red Bull,soft_drinks,250,ml,4770000000140,1.69,type=sugarfree
-P141,Red Bull energinis gėrimas tropical 250 ml,Red Bull,soft_drinks,250,ml,4770000000141,1.69,type=tropical
-P142,Red Bull energinis gėrimas original 355 ml,Red Bull,soft_drinks,355,ml,4770000000142,2.28,type=original
-P143,Red Bull energinis gėrimas sugarfree 355 ml,Red Bull,soft_drinks,355,ml,4770000000143,2.28,type=sugarfree
-P144,Red Bull energinis gėrimas tropical 355 ml,Red Bull,soft_drinks,355,ml,4770000000144,2.28,type=tropical
-P145,Brite natūralus energinis gėrimas citrina ir laimas 330 ml,Brite,soft_drinks,330,ml,4770000000145,1.99,flavor=citrina ir laimas
-P146,Brite natūralus energinis gėrimas uogos 330 ml,Brite,soft_drinks,330,ml,4770000000146,1.99,flavor=uogos
-P147,Monster Energy energinis gėrimas original 500 ml,Monster,soft_drinks,500,ml,4770000000147,2.1,type=original
-P148,Monster Energy energinis gėrimas ultra 500 ml,Monster,soft_drinks,500,ml,4770000000148,2.1,type=ultra
-P149,Neptūnas mineralinis vanduo gazuotas 0.5 l,Neptūnas,water,0.5,l,4770000000149,0.3,type=gazuotas
-P150,Neptūnas mineralinis vanduo negazuotas 0.5 l,Neptūnas,water,0.5,l,4770000000150,0.3,type=negazuotas
-P151,Neptūnas mineralinis vanduo gazuotas 1 l,Neptūnas,water,1,l,4770000000151,0.57,type=gazuotas
-P152,Neptūnas mineralinis vanduo negazuotas 1 l,Neptūnas,water,1,l,4770000000152,0.57,type=negazuotas
-P153,Neptūnas mineralinis vanduo gazuotas 1.5 l,Neptūnas,water,1.5,l,4770000000153,0.85,type=gazuotas
-P154,Neptūnas mineralinis vanduo negazuotas 1.5 l,Neptūnas,water,1.5,l,4770000000154,0.85,type=negazuotas
-P155,Akvilė natūralus mineralinis vanduo gazuotas 0.5 l,Akvilė,water,0.5,l,4770000000155,0.28,type=gazuotas
-P156,Akvilė natūralus mineralinis vanduo negazuotas 0.5 l,Akvilė,water,0.5,l,4770000000156,0.28,type=negazuotas
-P157,Akvilė natūralus mineralinis vanduo gazuotas 1 l,Akvilė,water,1,l,4770000000157,0.52,type=gazuotas
-P158,Akvilė natūralus mineralinis vanduo negazuotas 1 l,Akvilė,water,1,l,4770000000158,0.52,type=negazuotas
-P159,Akvilė natūralus mineralinis vanduo gazuotas 1.5 l,Akvilė,water,1.5,l,4770000000159,0.78,type=gazuotas
-P160,Akvilė natūralus mineralinis vanduo negazuotas 1.5 l,Akvilė,water,1.5,l,4770000000160,0.78,type=negazuotas
-P161,Vytautas mineralinis vanduo 0.5 l,Vytautas,water,0.5,l,4770000000161,0.4,
-P162,Vytautas mineralinis vanduo 1 l,Vytautas,water,1,l,4770000000162,0.76,
-P163,Vytautas mineralinis vanduo 1.5 l,Vytautas,water,1.5,l,4770000000163,1.14,
-P164,Cido sultys apelsinų 1 l,Cido,juice,1,l,4770000000164,1.9,flavor=apelsinų
-P165,Cido sultys obuolių 1 l,Cido,juice,1,l,4770000000165,1.9,flavor=obuolių
-P166,Cido sultys multivitaminų 1 l,Cido,juice,1,l,4770000000166,1.9,flavor=multivitaminų
-P167,Elmenhorster sultys apelsinų 1 l,Elmenhorster,juice,1,l,4770000000167,1.7,flavor=apelsinų
-P168,Elmenhorster sultys obuolių 1 l,Elmenhorster,juice,1,l,4770000000168,1.7,flavor=obuolių
-P169,Rauch Happy Day sultys apelsinų 1 l,Rauch,juice,1,l,4770000000169,2.9,flavor=apelsinų
-P170,Rauch Happy Day sultys ananasų 1 l,Rauch,juice,1,l,4770000000170,2.9,flavor=ananasų
-P171,Barilla makaronai spagečiai 500 g,Barilla,pasta_grains,500,g,4770000000171,1.6,type=spagečiai
-P172,Barilla makaronai penne 500 g,Barilla,pasta_grains,500,g,4770000000172,1.6,type=penne
-P173,Barilla makaronai fusilli 500 g,Barilla,pasta_grains,500,g,4770000000173,1.6,type=fusilli
-P174,Barilla makaronai farfalle 500 g,Barilla,pasta_grains,500,g,4770000000174,1.6,type=farfalle
-P175,Barilla makaronai spagečiai 1000 g,Barilla,pasta_grains,1000,g,4770000000175,3.04,type=spagečiai
-P176,Barilla makaronai penne 1000 g,Barilla,pasta_grains,1000,g,4770000000176,3.04,type=penne
-P177,Barilla makaronai fusilli 1000 g,Barilla,pasta_grains,1000,g,4770000000177,3.04,type=fusilli
-P178,Barilla makaronai farfalle 1000 g,Barilla,pasta_grains,1000,g,4770000000178,3.04,type=farfalle
-P179,Panzani makaronai spagečiai 500 g,Panzani,pasta_grains,500,g,4770000000179,1.3,type=spagečiai
-P180,Panzani makaronai penne 500 g,Panzani,pasta_grains,500,g,4770000000180,1.3,type=penne
-P181,Panzani makaronai spagečiai 1000 g,Panzani,pasta_grains,1000,g,4770000000181,2.47,type=spagečiai
-P182,Panzani makaronai penne 1000 g,Panzani,pasta_grains,1000,g,4770000000182,2.47,type=penne
-P183,Malsena makaronai spagečiai 500 g,Malsena,pasta_grains,500,g,4770000000183,0.9,type=spagečiai
-P184,Malsena makaronai kriauklytės 500 g,Malsena,pasta_grains,500,g,4770000000184,0.9,type=kriauklytės
-P185,Malsena grikiai 400 g,Malsena,pasta_grains,400,g,4770000000185,1.0,
-P186,Malsena grikiai 800 g,Malsena,pasta_grains,800,g,4770000000186,1.9,
-P187,Ūkio ryžiai ilgagrūdžiai 500 g,Ūkio,pasta_grains,500,g,4770000000187,1.4,type=ilgagrūdžiai
-P188,Ūkio ryžiai basmati 500 g,Ūkio,pasta_grains,500,g,4770000000188,1.4,type=basmati
-P189,Ūkio ryžiai ilgagrūdžiai 1000 g,Ūkio,pasta_grains,1000,g,4770000000189,2.66,type=ilgagrūdžiai
-P190,Ūkio ryžiai basmati 1000 g,Ūkio,pasta_grains,1000,g,4770000000190,2.66,type=basmati
-P191,Malsena avižiniai dribsniai 500 g,Malsena,pasta_grains,500,g,4770000000191,0.8,
-P192,Malsena avižiniai dribsniai 1000 g,Malsena,pasta_grains,1000,g,4770000000192,1.52,
-P193,Chiquita bananai 1 kg,Chiquita,fruit,1,kg,4770000000193,1.49,
-P194,Jaffa apelsinai 1 kg,Jaffa,fruit,1,kg,4770000000194,1.79,
-P195,Jaffa apelsinai 2 kg,Jaffa,fruit,2,kg,4770000000195,3.4,
-P196,Ligol obuoliai Gala 1 kg,Ligol,fruit,1,kg,4770000000196,1.6,variety=Gala
-P197,Ligol obuoliai Golden 1 kg,Ligol,fruit,1,kg,4770000000197,1.6,variety=Golden
-P198,Zespri kiviai žalieji 0.5 kg,Zespri,fruit,0.5,kg,4770000000198,3.0,color=žalieji
-P199,Zespri kiviai geltonieji 0.5 kg,Zespri,fruit,0.5,kg,4770000000199,3.0,color=geltonieji
-P200,Ūkio bulvės 2 kg,Ūkio,vegetables,2,kg,4770000000200,1.8,
-P201,Ūkio bulvės 5 kg,Ūkio,vegetables,5,kg,4770000000201,4.27,
-P202,Ūkio morkos 1 kg,Ūkio,vegetables,1,kg,4770000000202,1.1,
-P203,Ūkio svogūnai 1 kg,Ūkio,vegetables,1,kg,4770000000203,1.0,
-P204,Bonduelle konservuoti kukurūzai 340 g,Bonduelle,vegetables,340,g,4770000000204,2.04,
-P205,Bonduelle konservuoti žirneliai 400 g,Bonduelle,vegetables,400,g,4770000000205,1.8,
-P206,Mr.Check spraginti kukurūzai su druska 150 g,Mr.Check,snacks,150,g,4770000000206,1.49,flavor=su druska
-P207,Mr.Check spraginti kukurūzai karamelizuoti 200 g,Mr.Check,snacks,200,g,4770000000207,1.65,flavor=karamelizuoti
-P208,Samlip jūrų dumblių užkandis vasabio skonio 12 g,Samlip,snacks,12,g,4770000000208,2.09,flavor=vasabio skonio
-P209,Samlip jūrų dumblių užkandis su druska 12 g,Samlip,snacks,12,g,4770000000209,2.09,flavor=su druska
+product_id,name,brand,category,kind,quantity,unit,ean,price,attributes
+P001,Dvaro pienas 2.5% 1 l,Dvaro,milk,pienas,1,l,4770000000001,1.2,fat_pct=2.5
+P002,Dvaro pienas 3.2% 1 l,Dvaro,milk,pienas,1,l,4770000000002,1.2,fat_pct=3.2
+P003,Dvaro pienas 2.5% 2 l,Dvaro,milk,pienas,2,l,4770000000003,2.28,fat_pct=2.5
+P004,Dvaro pienas 3.2% 2 l,Dvaro,milk,pienas,2,l,4770000000004,2.28,fat_pct=3.2
+P005,Rokiškio naminis pienas 2.5% 1 l,Rokiškio,milk,pienas,1,l,4770000000005,1.15,fat_pct=2.5
+P006,Rokiškio naminis pienas 3.5% 1 l,Rokiškio,milk,pienas,1,l,4770000000006,1.15,fat_pct=3.5
+P007,Rokiškio naminis pienas 2.5% 2 l,Rokiškio,milk,pienas,2,l,4770000000007,2.18,fat_pct=2.5
+P008,Rokiškio naminis pienas 3.5% 2 l,Rokiškio,milk,pienas,2,l,4770000000008,2.18,fat_pct=3.5
+P009,Pieno žvaigždės pienas 1.5% 1 l,Pieno žvaigždės,milk,pienas,1,l,4770000000009,1.1,fat_pct=1.5
+P010,Pieno žvaigždės pienas 2.5% 1 l,Pieno žvaigždės,milk,pienas,1,l,4770000000010,1.1,fat_pct=2.5
+P011,Pieno žvaigždės pienas 3.5% 1 l,Pieno žvaigždės,milk,pienas,1,l,4770000000011,1.1,fat_pct=3.5
+P012,Pieno žvaigždės pienas 1.5% 2 l,Pieno žvaigždės,milk,pienas,2,l,4770000000012,2.09,fat_pct=1.5
+P013,Pieno žvaigždės pienas 2.5% 2 l,Pieno žvaigždės,milk,pienas,2,l,4770000000013,2.09,fat_pct=2.5
+P014,Pieno žvaigždės pienas 3.5% 2 l,Pieno žvaigždės,milk,pienas,2,l,4770000000014,2.09,fat_pct=3.5
+P015,Žemaitijos pienas 2.5% 1 l,Žemaitijos,milk,pienas,1,l,4770000000015,1.25,fat_pct=2.5
+P016,Žemaitijos pienas 3.5% 1 l,Žemaitijos,milk,pienas,1,l,4770000000016,1.25,fat_pct=3.5
+P017,Žemaitijos pienas 2.5% 2 l,Žemaitijos,milk,pienas,2,l,4770000000017,2.38,fat_pct=2.5
+P018,Žemaitijos pienas 3.5% 2 l,Žemaitijos,milk,pienas,2,l,4770000000018,2.38,fat_pct=3.5
+P019,Activia jogurtas natūralus 140 g,Activia,yogurt,jogurtas,140,g,4770000000019,0.9,flavor=natūralus
+P020,Activia jogurtas braškių 140 g,Activia,yogurt,jogurtas,140,g,4770000000020,0.9,flavor=braškių
+P021,Activia jogurtas mėlynių 140 g,Activia,yogurt,jogurtas,140,g,4770000000021,0.9,flavor=mėlynių
+P022,Activia jogurtas persikų 140 g,Activia,yogurt,jogurtas,140,g,4770000000022,0.9,flavor=persikų
+P023,Rokiškio jogurtas natūralus 400 g,Rokiškio,yogurt,jogurtas,400,g,4770000000023,1.8,flavor=natūralus
+P024,Rokiškio jogurtas vyšnių 400 g,Rokiškio,yogurt,jogurtas,400,g,4770000000024,1.8,flavor=vyšnių
+P025,Svalya graikiškas jogurtas natūralus 400 g,Svalya,yogurt,jogurtas,400,g,4770000000025,2.08,flavor=natūralus
+P026,Svalya graikiškas jogurtas braškių 400 g,Svalya,yogurt,jogurtas,400,g,4770000000026,2.08,flavor=braškių
+P027,Svalya graikiškas jogurtas vanilės 400 g,Svalya,yogurt,jogurtas,400,g,4770000000027,2.08,flavor=vanilės
+P028,Dvaro kefyras 2.5% 0.5 l,Dvaro,yogurt,kefyras,0.5,l,4770000000028,0.8,fat_pct=2.5
+P029,Dvaro kefyras 3.2% 0.5 l,Dvaro,yogurt,kefyras,0.5,l,4770000000029,0.8,fat_pct=3.2
+P030,Dvaro kefyras 2.5% 1 l,Dvaro,yogurt,kefyras,1,l,4770000000030,1.52,fat_pct=2.5
+P031,Dvaro kefyras 3.2% 1 l,Dvaro,yogurt,kefyras,1,l,4770000000031,1.52,fat_pct=3.2
+P032,Rokiškio kefyras 1.0% 1 l,Rokiškio,yogurt,kefyras,1,l,4770000000032,1.5,fat_pct=1.0
+P033,Rokiškio kefyras 2.5% 1 l,Rokiškio,yogurt,kefyras,1,l,4770000000033,1.5,fat_pct=2.5
+P034,Saulės pievos sviestas 82% 200 g,Saulės pievos,butter,sviestas,200,g,4770000000034,1.19,fat_pct=82
+P035,Rokiškio sviestas 82% 200 g,Rokiškio,butter,sviestas,200,g,4770000000035,1.59,fat_pct=82
+P036,Dvaro sviestas 72.5% 200 g,Dvaro,butter,sviestas,200,g,4770000000036,1.3,fat_pct=72.5
+P037,Dvaro sviestas 82% 200 g,Dvaro,butter,sviestas,200,g,4770000000037,1.3,fat_pct=82
+P038,Valio sviestas 82% 200 g,Valio,butter,sviestas,200,g,4770000000038,1.7,fat_pct=82
+P039,Valio sviestas 82% 500 g,Valio,butter,sviestas,500,g,4770000000039,4.04,fat_pct=82
+P040,Džiugas kietasis sūris 12 mėn. 180 g,Džiugas,cheese,kietasis sūris,180,g,4770000000040,4.5,aging=12 mėn.
+P041,Džiugas kietasis sūris 24 mėn. 180 g,Džiugas,cheese,kietasis sūris,180,g,4770000000041,4.5,aging=24 mėn.
+P042,Džiugas kietasis sūris 36 mėn. 180 g,Džiugas,cheese,kietasis sūris,180,g,4770000000042,4.5,aging=36 mėn.
+P043,Džiugas kietasis sūris 12 mėn. 300 g,Džiugas,cheese,kietasis sūris,300,g,4770000000043,7.12,aging=12 mėn.
+P044,Džiugas kietasis sūris 24 mėn. 300 g,Džiugas,cheese,kietasis sūris,300,g,4770000000044,7.12,aging=24 mėn.
+P045,Džiugas kietasis sūris 36 mėn. 300 g,Džiugas,cheese,kietasis sūris,300,g,4770000000045,7.12,aging=36 mėn.
+P046,Rokiškio fermentinis sūris gouda 250 g,Rokiškio,cheese,fermentinis sūris,250,g,4770000000046,2.38,type=gouda
+P047,Rokiškio fermentinis sūris edam 250 g,Rokiškio,cheese,fermentinis sūris,250,g,4770000000047,2.38,type=edam
+P048,Rokiškio fermentinis sūris gouda 500 g,Rokiškio,cheese,fermentinis sūris,500,g,4770000000048,4.51,type=gouda
+P049,Rokiškio fermentinis sūris edam 500 g,Rokiškio,cheese,fermentinis sūris,500,g,4770000000049,4.51,type=edam
+P050,Galbani mozzarella sūris 125 g,Galbani,cheese,mozzarella sūris,125,g,4770000000050,1.75,
+P051,Dvaro varškė 0.5% 200 g,Dvaro,cheese,varškė,200,g,4770000000051,1.0,fat_pct=0.5
+P052,Dvaro varškė 9% 200 g,Dvaro,cheese,varškė,200,g,4770000000052,1.0,fat_pct=9
+P053,Dvaro varškė 0.5% 400 g,Dvaro,cheese,varškė,400,g,4770000000053,1.9,fat_pct=0.5
+P054,Dvaro varškė 9% 400 g,Dvaro,cheese,varškė,400,g,4770000000054,1.9,fat_pct=9
+P055,Rokiškio varškė 5% 200 g,Rokiškio,cheese,varškė,200,g,4770000000055,1.08,fat_pct=5
+P056,Vilniaus paukštynas kiaušiniai M 10 vnt,Vilniaus paukštynas,eggs,kiaušiniai,10,vnt,4770000000056,2.5,egg_size=M
+P057,Vilniaus paukštynas kiaušiniai L 10 vnt,Vilniaus paukštynas,eggs,kiaušiniai,10,vnt,4770000000057,2.5,egg_size=L
+P058,Vilniaus paukštynas kiaušiniai M 30 vnt,Vilniaus paukštynas,eggs,kiaušiniai,30,vnt,4770000000058,7.12,egg_size=M
+P059,Vilniaus paukštynas kiaušiniai L 30 vnt,Vilniaus paukštynas,eggs,kiaušiniai,30,vnt,4770000000059,7.12,egg_size=L
+P060,Ūkio laisvai laikomų vištų kiaušiniai L 10 vnt,Ūkio,eggs,kiaušiniai,10,vnt,4770000000060,3.5,egg_size=L
+P061,Vilniaus Bočių duona pjaustyta 400 g,Vilniaus,bread,duona,400,g,4770000000061,0.72,sliced=pjaustyta
+P062,Vilniaus Bočių duona nepjaustyta 400 g,Vilniaus,bread,duona,400,g,4770000000062,0.72,sliced=nepjaustyta
+P063,Vilniaus Bočių duona pjaustyta 800 g,Vilniaus,bread,duona,800,g,4770000000063,1.37,sliced=pjaustyta
+P064,Vilniaus Bočių duona nepjaustyta 800 g,Vilniaus,bread,duona,800,g,4770000000064,1.37,sliced=nepjaustyta
+P065,Morta duona su medumi nepjaustyta 500 g,Morta,bread,duona,500,g,4770000000065,0.75,sliced=nepjaustyta
+P066,Gardėsis baltas batonas pjaustytas 400 g,Gardėsis,bread,batonas,400,g,4770000000066,1.2,sliced=pjaustytas
+P067,Gardėsis baltas batonas nepjaustytas 400 g,Gardėsis,bread,batonas,400,g,4770000000067,1.2,sliced=nepjaustytas
+P068,Biržų duona su saulėgrąžomis pjaustyta 400 g,Biržų,bread,duona,400,g,4770000000068,1.28,sliced=pjaustyta
+P069,Biržų duona su saulėgrąžomis pjaustyta 800 g,Biržų,bread,duona,800,g,4770000000069,2.43,sliced=pjaustyta
+P070,Fazer skrudinimo duona balta 500 g,Fazer,bread,skrudinimo duona,500,g,4770000000070,2.0,type=balta
+P071,Fazer skrudinimo duona pilno grūdo 500 g,Fazer,bread,skrudinimo duona,500,g,4770000000071,2.0,type=pilno grūdo
+P072,Illy Espresso Classico kava malta 250 g,Illy,coffee,kava,250,g,4770000000072,8.75,type=malta
+P073,Illy Espresso Classico kava pupelės 250 g,Illy,coffee,kava,250,g,4770000000073,8.75,type=pupelės
+P074,Illy Espresso Classico kava malta 500 g,Illy,coffee,kava,500,g,4770000000074,16.62,type=malta
+P075,Illy Espresso Classico kava pupelės 500 g,Illy,coffee,kava,500,g,4770000000075,16.62,type=pupelės
+P076,Lavazza Qualita Oro kava malta 250 g,Lavazza,coffee,kava,250,g,4770000000076,5.59,type=malta
+P077,Lavazza Qualita Oro kava pupelės 250 g,Lavazza,coffee,kava,250,g,4770000000077,5.59,type=pupelės
+P078,Lavazza Qualita Oro kava malta 500 g,Lavazza,coffee,kava,500,g,4770000000078,10.62,type=malta
+P079,Lavazza Qualita Oro kava pupelės 500 g,Lavazza,coffee,kava,500,g,4770000000079,10.62,type=pupelės
+P080,Jacobs Krönung kava malta 250 g,Jacobs,coffee,kava,250,g,4770000000080,5.0,type=malta
+P081,Jacobs Krönung kava pupelės 250 g,Jacobs,coffee,kava,250,g,4770000000081,5.0,type=pupelės
+P082,Jacobs Krönung kava malta 500 g,Jacobs,coffee,kava,500,g,4770000000082,9.5,type=malta
+P083,Jacobs Krönung kava pupelės 500 g,Jacobs,coffee,kava,500,g,4770000000083,9.5,type=pupelės
+P084,Paulig Presidentti kava malta 500 g,Paulig,coffee,kava,500,g,4770000000084,9.0,type=malta
+P085,Paulig Presidentti kava pupelės 500 g,Paulig,coffee,kava,500,g,4770000000085,9.0,type=pupelės
+P086,Nescafé Gold tirpioji kava 100 g,Nescafé,coffee,tirpioji kava,100,g,4770000000086,5.5,
+P087,Nescafé Gold tirpioji kava 200 g,Nescafé,coffee,tirpioji kava,200,g,4770000000087,10.45,
+P088,Lipton arbata juodoji 20 vnt,Lipton,tea,arbata,20,vnt,4770000000088,1.8,type=juodoji
+P089,Lipton arbata žalioji 20 vnt,Lipton,tea,arbata,20,vnt,4770000000089,1.8,type=žalioji
+P090,Lipton arbata citrininė 20 vnt,Lipton,tea,arbata,20,vnt,4770000000090,1.8,type=citrininė
+P091,Lipton arbata juodoji 50 vnt,Lipton,tea,arbata,50,vnt,4770000000091,4.27,type=juodoji
+P092,Lipton arbata žalioji 50 vnt,Lipton,tea,arbata,50,vnt,4770000000092,4.27,type=žalioji
+P093,Lipton arbata citrininė 50 vnt,Lipton,tea,arbata,50,vnt,4770000000093,4.27,type=citrininė
+P094,Ahmad Tea arbata Earl Grey 25 vnt,Ahmad Tea,tea,arbata,25,vnt,4770000000094,3.0,type=Earl Grey
+P095,Ahmad Tea arbata English Breakfast 25 vnt,Ahmad Tea,tea,arbata,25,vnt,4770000000095,3.0,type=English Breakfast
+P096,Greenfield žalioji arbata 25 vnt,Greenfield,tea,arbata,25,vnt,4770000000096,2.75,
+P097,Milka pieninis šokoladas su lazdynų riešutais 95 g,Milka,sweets,pieninis šokoladas,95,g,4770000000097,2.19,flavor=su lazdynų riešutais
+P098,Milka pieninis šokoladas alpių pieno 95 g,Milka,sweets,pieninis šokoladas,95,g,4770000000098,2.19,flavor=alpių pieno
+P099,Milka pieninis šokoladas su braškėmis 95 g,Milka,sweets,pieninis šokoladas,95,g,4770000000099,2.19,flavor=su braškėmis
+P100,Milka pieninis šokoladas su ryžių traškučiais 95 g,Milka,sweets,pieninis šokoladas,95,g,4770000000100,2.19,flavor=su ryžių traškučiais
+P101,Lindt Excellence juodasis šokoladas 70% 100 g,Lindt,sweets,juodasis šokoladas,100,g,4770000000101,4.59,cocoa=70%
+P102,Lindt Excellence juodasis šokoladas 85% 100 g,Lindt,sweets,juodasis šokoladas,100,g,4770000000102,4.59,cocoa=85%
+P103,Rūta pieninis šokoladas klasikinis 100 g,Rūta,sweets,pieninis šokoladas,100,g,4770000000103,1.69,flavor=klasikinis
+P104,Rūta pieninis šokoladas su riešutais 100 g,Rūta,sweets,pieninis šokoladas,100,g,4770000000104,1.69,flavor=su riešutais
+P105,Rūta pieninis šokoladas su razinomis 100 g,Rūta,sweets,pieninis šokoladas,100,g,4770000000105,1.69,flavor=su razinomis
+P106,Rūta pieninis šokoladas klasikinis 200 g,Rūta,sweets,pieninis šokoladas,200,g,4770000000106,3.21,flavor=klasikinis
+P107,Rūta pieninis šokoladas su riešutais 200 g,Rūta,sweets,pieninis šokoladas,200,g,4770000000107,3.21,flavor=su riešutais
+P108,Rūta pieninis šokoladas su razinomis 200 g,Rūta,sweets,pieninis šokoladas,200,g,4770000000108,3.21,flavor=su razinomis
+P109,Ritter Sport šokoladas su lazdynų riešutais 100 g,Ritter Sport,sweets,pieninis šokoladas,100,g,4770000000109,2.19,flavor=su lazdynų riešutais
+P110,Ritter Sport šokoladas jogurtinis 100 g,Ritter Sport,sweets,pieninis šokoladas,100,g,4770000000110,2.19,flavor=jogurtinis
+P111,Karūna juodasis šokoladas 50% 100 g,Karūna,sweets,juodasis šokoladas,100,g,4770000000111,1.59,cocoa=50%
+P112,Karūna juodasis šokoladas 70% 100 g,Karūna,sweets,juodasis šokoladas,100,g,4770000000112,1.59,cocoa=70%
+P113,Sour Patch Kids guminukai 99 g,Sour Patch,sweets,guminukai,99,g,4770000000113,2.79,
+P114,Haribo guminukai Goldbären 100 g,Haribo,sweets,guminukai,100,g,4770000000114,1.59,type=Goldbären
+P115,Haribo guminukai Happy Cola 100 g,Haribo,sweets,guminukai,100,g,4770000000115,1.59,type=Happy Cola
+P116,Haribo guminukai Goldbären 200 g,Haribo,sweets,guminukai,200,g,4770000000116,3.02,type=Goldbären
+P117,Haribo guminukai Happy Cola 200 g,Haribo,sweets,guminukai,200,g,4770000000117,3.02,type=Happy Cola
+P118,Rūta Karvutė saldainiai 150 g,Rūta,sweets,saldainiai,150,g,4770000000118,2.1,
+P119,Rūta Karvutė saldainiai 300 g,Rūta,sweets,saldainiai,300,g,4770000000119,3.99,
+P120,Coca-Cola gazuotas gėrimas original 0.5 l,Coca-Cola,soft_drinks,kola,0.5,l,4770000000120,0.95,type=original
+P121,Coca-Cola gazuotas gėrimas zero 0.5 l,Coca-Cola,soft_drinks,kola,0.5,l,4770000000121,0.95,type=zero
+P122,Coca-Cola gazuotas gėrimas original 1.5 l,Coca-Cola,soft_drinks,kola,1.5,l,4770000000122,2.71,type=original
+P123,Coca-Cola gazuotas gėrimas zero 1.5 l,Coca-Cola,soft_drinks,kola,1.5,l,4770000000123,2.71,type=zero
+P124,Sprite gaivusis gėrimas 330 ml,Sprite,soft_drinks,gazuotas gėrimas,330,ml,4770000000124,0.66,
+P125,Sprite gaivusis gėrimas 500 ml,Sprite,soft_drinks,gazuotas gėrimas,500,ml,4770000000125,0.95,
+P126,Sprite gaivusis gėrimas 850 ml,Sprite,soft_drinks,gazuotas gėrimas,850,ml,4770000000126,1.61,
+P127,Fanta gazuotas gėrimas apelsinų 0.5 l,Fanta,soft_drinks,gazuotas gėrimas,0.5,l,4770000000127,0.9,flavor=apelsinų
+P128,Fanta gazuotas gėrimas exotic 0.5 l,Fanta,soft_drinks,gazuotas gėrimas,0.5,l,4770000000128,0.9,flavor=exotic
+P129,Fanta gazuotas gėrimas apelsinų 1.5 l,Fanta,soft_drinks,gazuotas gėrimas,1.5,l,4770000000129,2.56,flavor=apelsinų
+P130,Fanta gazuotas gėrimas exotic 1.5 l,Fanta,soft_drinks,gazuotas gėrimas,1.5,l,4770000000130,2.56,flavor=exotic
+P131,Pepsi gazuotas gėrimas original 0.5 l,Pepsi,soft_drinks,kola,0.5,l,4770000000131,0.85,type=original
+P132,Pepsi gazuotas gėrimas max 0.5 l,Pepsi,soft_drinks,kola,0.5,l,4770000000132,0.85,type=max
+P133,Pepsi gazuotas gėrimas original 1.5 l,Pepsi,soft_drinks,kola,1.5,l,4770000000133,2.42,type=original
+P134,Pepsi gazuotas gėrimas max 1.5 l,Pepsi,soft_drinks,kola,1.5,l,4770000000134,2.42,type=max
+P135,Volfas Engelman gira klasikinė 0.5 l,Volfas Engelman,soft_drinks,gira,0.5,l,4770000000135,0.8,type=klasikinė
+P136,Volfas Engelman gira šviesi 0.5 l,Volfas Engelman,soft_drinks,gira,0.5,l,4770000000136,0.8,type=šviesi
+P137,Volfas Engelman gira klasikinė 1.5 l,Volfas Engelman,soft_drinks,gira,1.5,l,4770000000137,2.28,type=klasikinė
+P138,Volfas Engelman gira šviesi 1.5 l,Volfas Engelman,soft_drinks,gira,1.5,l,4770000000138,2.28,type=šviesi
+P139,Red Bull energinis gėrimas original 250 ml,Red Bull,soft_drinks,energinis gėrimas,250,ml,4770000000139,1.69,type=original
+P140,Red Bull energinis gėrimas sugarfree 250 ml,Red Bull,soft_drinks,energinis gėrimas,250,ml,4770000000140,1.69,type=sugarfree
+P141,Red Bull energinis gėrimas tropical 250 ml,Red Bull,soft_drinks,energinis gėrimas,250,ml,4770000000141,1.69,type=tropical
+P142,Red Bull energinis gėrimas original 355 ml,Red Bull,soft_drinks,energinis gėrimas,355,ml,4770000000142,2.28,type=original
+P143,Red Bull energinis gėrimas sugarfree 355 ml,Red Bull,soft_drinks,energinis gėrimas,355,ml,4770000000143,2.28,type=sugarfree
+P144,Red Bull energinis gėrimas tropical 355 ml,Red Bull,soft_drinks,energinis gėrimas,355,ml,4770000000144,2.28,type=tropical
+P145,Brite natūralus energinis gėrimas citrina ir laimas 330 ml,Brite,soft_drinks,energinis gėrimas,330,ml,4770000000145,1.99,flavor=citrina ir laimas
+P146,Brite natūralus energinis gėrimas uogos 330 ml,Brite,soft_drinks,energinis gėrimas,330,ml,4770000000146,1.99,flavor=uogos
+P147,Monster Energy energinis gėrimas original 500 ml,Monster,soft_drinks,energinis gėrimas,500,ml,4770000000147,2.1,type=original
+P148,Monster Energy energinis gėrimas ultra 500 ml,Monster,soft_drinks,energinis gėrimas,500,ml,4770000000148,2.1,type=ultra
+P149,Neptūnas mineralinis vanduo gazuotas 0.5 l,Neptūnas,water,mineralinis vanduo,0.5,l,4770000000149,0.3,type=gazuotas
+P150,Neptūnas mineralinis vanduo negazuotas 0.5 l,Neptūnas,water,mineralinis vanduo,0.5,l,4770000000150,0.3,type=negazuotas
+P151,Neptūnas mineralinis vanduo gazuotas 1 l,Neptūnas,water,mineralinis vanduo,1,l,4770000000151,0.57,type=gazuotas
+P152,Neptūnas mineralinis vanduo negazuotas 1 l,Neptūnas,water,mineralinis vanduo,1,l,4770000000152,0.57,type=negazuotas
+P153,Neptūnas mineralinis vanduo gazuotas 1.5 l,Neptūnas,water,mineralinis vanduo,1.5,l,4770000000153,0.85,type=gazuotas
+P154,Neptūnas mineralinis vanduo negazuotas 1.5 l,Neptūnas,water,mineralinis vanduo,1.5,l,4770000000154,0.85,type=negazuotas
+P155,Akvilė natūralus mineralinis vanduo gazuotas 0.5 l,Akvilė,water,mineralinis vanduo,0.5,l,4770000000155,0.28,type=gazuotas
+P156,Akvilė natūralus mineralinis vanduo negazuotas 0.5 l,Akvilė,water,mineralinis vanduo,0.5,l,4770000000156,0.28,type=negazuotas
+P157,Akvilė natūralus mineralinis vanduo gazuotas 1 l,Akvilė,water,mineralinis vanduo,1,l,4770000000157,0.52,type=gazuotas
+P158,Akvilė natūralus mineralinis vanduo negazuotas 1 l,Akvilė,water,mineralinis vanduo,1,l,4770000000158,0.52,type=negazuotas
+P159,Akvilė natūralus mineralinis vanduo gazuotas 1.5 l,Akvilė,water,mineralinis vanduo,1.5,l,4770000000159,0.78,type=gazuotas
+P160,Akvilė natūralus mineralinis vanduo negazuotas 1.5 l,Akvilė,water,mineralinis vanduo,1.5,l,4770000000160,0.78,type=negazuotas
+P161,Vytautas mineralinis vanduo 0.5 l,Vytautas,water,mineralinis vanduo,0.5,l,4770000000161,0.4,
+P162,Vytautas mineralinis vanduo 1 l,Vytautas,water,mineralinis vanduo,1,l,4770000000162,0.76,
+P163,Vytautas mineralinis vanduo 1.5 l,Vytautas,water,mineralinis vanduo,1.5,l,4770000000163,1.14,
+P164,Cido sultys apelsinų 1 l,Cido,juice,sultys,1,l,4770000000164,1.9,flavor=apelsinų
+P165,Cido sultys obuolių 1 l,Cido,juice,sultys,1,l,4770000000165,1.9,flavor=obuolių
+P166,Cido sultys multivitaminų 1 l,Cido,juice,sultys,1,l,4770000000166,1.9,flavor=multivitaminų
+P167,Elmenhorster sultys apelsinų 1 l,Elmenhorster,juice,sultys,1,l,4770000000167,1.7,flavor=apelsinų
+P168,Elmenhorster sultys obuolių 1 l,Elmenhorster,juice,sultys,1,l,4770000000168,1.7,flavor=obuolių
+P169,Rauch Happy Day sultys apelsinų 1 l,Rauch,juice,sultys,1,l,4770000000169,2.9,flavor=apelsinų
+P170,Rauch Happy Day sultys ananasų 1 l,Rauch,juice,sultys,1,l,4770000000170,2.9,flavor=ananasų
+P171,Barilla makaronai spagečiai 500 g,Barilla,pasta_grains,makaronai,500,g,4770000000171,1.6,type=spagečiai
+P172,Barilla makaronai penne 500 g,Barilla,pasta_grains,makaronai,500,g,4770000000172,1.6,type=penne
+P173,Barilla makaronai fusilli 500 g,Barilla,pasta_grains,makaronai,500,g,4770000000173,1.6,type=fusilli
+P174,Barilla makaronai farfalle 500 g,Barilla,pasta_grains,makaronai,500,g,4770000000174,1.6,type=farfalle
+P175,Barilla makaronai spagečiai 1000 g,Barilla,pasta_grains,makaronai,1000,g,4770000000175,3.04,type=spagečiai
+P176,Barilla makaronai penne 1000 g,Barilla,pasta_grains,makaronai,1000,g,4770000000176,3.04,type=penne
+P177,Barilla makaronai fusilli 1000 g,Barilla,pasta_grains,makaronai,1000,g,4770000000177,3.04,type=fusilli
+P178,Barilla makaronai farfalle 1000 g,Barilla,pasta_grains,makaronai,1000,g,4770000000178,3.04,type=farfalle
+P179,Panzani makaronai spagečiai 500 g,Panzani,pasta_grains,makaronai,500,g,4770000000179,1.3,type=spagečiai
+P180,Panzani makaronai penne 500 g,Panzani,pasta_grains,makaronai,500,g,4770000000180,1.3,type=penne
+P181,Panzani makaronai spagečiai 1000 g,Panzani,pasta_grains,makaronai,1000,g,4770000000181,2.47,type=spagečiai
+P182,Panzani makaronai penne 1000 g,Panzani,pasta_grains,makaronai,1000,g,4770000000182,2.47,type=penne
+P183,Malsena makaronai spagečiai 500 g,Malsena,pasta_grains,makaronai,500,g,4770000000183,0.9,type=spagečiai
+P184,Malsena makaronai kriauklytės 500 g,Malsena,pasta_grains,makaronai,500,g,4770000000184,0.9,type=kriauklytės
+P185,Malsena grikiai 400 g,Malsena,pasta_grains,grikiai,400,g,4770000000185,1.0,
+P186,Malsena grikiai 800 g,Malsena,pasta_grains,grikiai,800,g,4770000000186,1.9,
+P187,Ūkio ryžiai ilgagrūdžiai 500 g,Ūkio,pasta_grains,ryžiai,500,g,4770000000187,1.4,type=ilgagrūdžiai
+P188,Ūkio ryžiai basmati 500 g,Ūkio,pasta_grains,ryžiai,500,g,4770000000188,1.4,type=basmati
+P189,Ūkio ryžiai ilgagrūdžiai 1000 g,Ūkio,pasta_grains,ryžiai,1000,g,4770000000189,2.66,type=ilgagrūdžiai
+P190,Ūkio ryžiai basmati 1000 g,Ūkio,pasta_grains,ryžiai,1000,g,4770000000190,2.66,type=basmati
+P191,Malsena avižiniai dribsniai 500 g,Malsena,pasta_grains,avižiniai dribsniai,500,g,4770000000191,0.8,
+P192,Malsena avižiniai dribsniai 1000 g,Malsena,pasta_grains,avižiniai dribsniai,1000,g,4770000000192,1.52,
+P193,Chiquita bananai 1 kg,Chiquita,fruit,bananai,1,kg,4770000000193,1.49,
+P194,Jaffa apelsinai 1 kg,Jaffa,fruit,apelsinai,1,kg,4770000000194,1.79,
+P195,Jaffa apelsinai 2 kg,Jaffa,fruit,apelsinai,2,kg,4770000000195,3.4,
+P196,Ligol obuoliai Gala 1 kg,Ligol,fruit,obuoliai,1,kg,4770000000196,1.6,variety=Gala
+P197,Ligol obuoliai Golden 1 kg,Ligol,fruit,obuoliai,1,kg,4770000000197,1.6,variety=Golden
+P198,Zespri kiviai žalieji 0.5 kg,Zespri,fruit,kiviai,0.5,kg,4770000000198,3.0,color=žalieji
+P199,Zespri kiviai geltonieji 0.5 kg,Zespri,fruit,kiviai,0.5,kg,4770000000199,3.0,color=geltonieji
+P200,Ūkio bulvės 2 kg,Ūkio,vegetables,bulvės,2,kg,4770000000200,1.8,
+P201,Ūkio bulvės 5 kg,Ūkio,vegetables,bulvės,5,kg,4770000000201,4.27,
+P202,Ūkio morkos 1 kg,Ūkio,vegetables,morkos,1,kg,4770000000202,1.1,
+P203,Ūkio svogūnai 1 kg,Ūkio,vegetables,svogūnai,1,kg,4770000000203,1.0,
+P204,Bonduelle konservuoti kukurūzai 340 g,Bonduelle,vegetables,konservuoti kukurūzai,340,g,4770000000204,2.04,
+P205,Bonduelle konservuoti žirneliai 400 g,Bonduelle,vegetables,konservuoti žirneliai,400,g,4770000000205,1.8,
+P206,Mr.Check spraginti kukurūzai su druska 150 g,Mr.Check,snacks,spraginti kukurūzai,150,g,4770000000206,1.49,flavor=su druska
+P207,Mr.Check spraginti kukurūzai karamelizuoti 200 g,Mr.Check,snacks,spraginti kukurūzai,200,g,4770000000207,1.65,flavor=karamelizuoti
+P208,Samlip jūrų dumblių užkandis vasabio skonio 12 g,Samlip,snacks,jūrų dumblių užkandis,12,g,4770000000208,2.09,flavor=vasabio skonio
+P209,Samlip jūrų dumblių užkandis su druska 12 g,Samlip,snacks,jūrų dumblių užkandis,12,g,4770000000209,2.09,flavor=su druska

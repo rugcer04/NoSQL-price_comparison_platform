@@ -137,6 +137,7 @@ function renderDetails(list) {
                 `<option value="${escapeHtml(c.code)}">${escapeHtml(c.name)}</option>`).join("")}
             </select>
           </label>
+          <div id="generic-kind"></div>
           <div id="generic-filters"></div>
           <button class="btn primary" type="submit">Pridėti</button>
         </form>
@@ -152,7 +153,7 @@ function renderDetails(list) {
 function bindAddForms() {
   document.getElementById("search-form").addEventListener("submit", searchProducts);
   const genericForm = document.getElementById("generic-form");
-  genericForm.category.addEventListener("change", () => loadFilters(genericForm.category.value));
+  genericForm.category.addEventListener("change", () => loadKinds(genericForm.category.value));
   genericForm.addEventListener("submit", addGeneric);
 }
 
@@ -180,14 +181,54 @@ async function addSpecific(productId) {
   await addItem({ type: "specific", product_id: productId, qty: 1 });
 }
 
-async function loadFilters(categoryId) {
-  const box = document.getElementById("generic-filters");
+// "bulvės" -> "Bulvės"
+function capitalize(text) {
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+// 1 žingsnis: pasirinkus kategoriją – kokios prekės joje yra (bulvės, morkos...)
+async function loadKinds(categoryId) {
+  const kindBox = document.getElementById("generic-kind");
+  document.getElementById("generic-filters").innerHTML = "";   // seni filtrai nebetinka
   if (!categoryId) {
-    box.innerHTML = "";
+    kindBox.innerHTML = "";
     return;
   }
   try {
     const options = await api("GET", `/api/lists/filter-options/${categoryId}`);
+
+    kindBox.innerHTML = `
+      <label>Prekė
+        <select name="kind" required>
+          <option value="">Pasirinkite...</option>
+          ${options.kinds.map(k =>
+            `<option value="${escapeHtml(k)}">${escapeHtml(capitalize(k))}</option>`).join("")}
+        </select>
+      </label>`;
+
+    const kindSelect = document.getElementById("generic-form").kind;
+    kindSelect.addEventListener("change", () => loadFilters(categoryId, kindSelect.value));
+
+    // Jei kategorijoje tik viena prekė (pvz. „Pienas“) – parenkam ją iš karto
+    if (options.kinds.length === 1) {
+      kindSelect.value = options.kinds[0];
+      loadFilters(categoryId, kindSelect.value);
+    }
+  } catch (e) {
+    showMessage(e.message, "error");
+  }
+}
+
+// 2 žingsnis: pasirinktos prekės savybės ir dydžiai
+async function loadFilters(categoryId, kind) {
+  const box = document.getElementById("generic-filters");
+  if (!kind) {
+    box.innerHTML = "";
+    return;
+  }
+  try {
+    const options = await api("GET",
+      `/api/lists/filter-options/${categoryId}?kind=${encodeURIComponent(kind)}`);
 
     const attributeSelects = Object.entries(options.attributes).map(([key, values]) => `
       <label>${escapeHtml(ATTRIBUTE_LABELS[key] || key)}
@@ -215,7 +256,7 @@ async function loadFilters(categoryId) {
 async function addGeneric(event) {
   event.preventDefault();
   const form = event.target;
-  const filters = {};
+  const filters = { kind: form.kind.value };   // prekė privaloma, pvz. "bulvės"
 
   for (const select of form.querySelectorAll("#generic-filters select")) {
     if (!select.value) continue;   // „Bet koks“: filtro nededam

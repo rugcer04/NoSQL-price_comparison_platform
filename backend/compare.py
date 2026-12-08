@@ -75,21 +75,23 @@ def build_comparison(shopping_list, user):
     specific_ids = [i["product_id"] for i in items if i["type"] == "specific"]
     specific_products = {p["_id"]: p for p in mongo_db.products.find({"_id": {"$in": specific_ids}})}
 
-    needs = []   # [(sąrašo prekė, tinkančių prekių ID, kategorija)]
+    needs = []   # [(sąrašo prekė, tinkančių prekių ID, kategorija, prekė)]
     for item in items:
         if item["type"] == "specific":
             product = specific_products.get(item["product_id"])
             candidates = [item["product_id"]] if product else []
             category = product["category_id"] if product else None
+            kind = product.get("kind") if product else None
         else:
             # 5.2: bendrai prekei tinka visos prekės pagal kategoriją ir filtrus
             query = generic_query(item["category_id"], item.get("filters", {}))
             candidates = [p["_id"] for p in mongo_db.products.find(query, {"_id": 1})]
             category = item["category_id"]
-        needs.append((item, candidates, category))
+            kind = item.get("filters", {}).get("kind")
+        needs.append((item, candidates, category, kind))
 
     # 2. Visos susijusių kategorijų prekės ir jų pasiūlymai tinkluose – DVI užklausos
-    categories = {category for _, _, category in needs if category}
+    categories = {category for _, _, category, _ in needs if category}
     products = {p["_id"]: p for p in mongo_db.products.find({"category_id": {"$in": list(categories)}})}
     offers = list(mongo_db.chain_products.find({
         "product_id": {"$in": list(products)},
@@ -105,7 +107,7 @@ def build_comparison(shopping_list, user):
         chain_id = chain["_id"]
         chain_items, missing, total = [], [], 0.0
 
-        for item, candidates, category in needs:
+        for item, candidates, category, kind in needs:
             item_id = str(item["item_id"])
             title = titles.get(item_id, "")
 
@@ -114,11 +116,13 @@ def build_comparison(shopping_list, user):
                         for pid in candidates if (chain_id, pid) in offer_by_chain_product]
             is_substitute = False
 
-            # b) Jei nėra – pakaitalas iš tos pačios kategorijos (FR6)
+            # b) Jei nėra – pakaitalas: ta pati prekė (pvz. kitos firmos bulvės),
+            #    o ne bet kas iš kategorijos (ne svogūnai vietoj bulvių) (FR6)
             if not matching and category:
                 matching = [o for o in offers
                             if o["chain_id"] == chain_id
-                            and products[o["product_id"]]["category_id"] == category]
+                            and products[o["product_id"]]["category_id"] == category
+                            and (kind is None or products[o["product_id"]].get("kind") == kind)]
                 is_substitute = True
 
             chosen = cheapest_offer(matching, products, user_cards)
@@ -168,7 +172,7 @@ def build_comparison(shopping_list, user):
     description="Kiekvienam tinklui suskaičiuoja visos sąrašo kainą. Bendrai prekei "
                 "parenkamas pigiausias variantas pagal vieneto kainą, kortelės kaina "
                 "taikoma tik jei vartotojas turi tą kortelę, trūkstamoms prekėms "
-                "siūlomas pakaitalas iš tos pačios kategorijos. Rezultatas laikomas "
+                "siūlomas pakaitalas - ta pati prekė kito gamintojo. Rezultatas laikomas"
                 "Redis cache 1 val.",
 )
 def compare_list(list_id: str, user: dict = Depends(get_current_user)):

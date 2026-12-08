@@ -16,7 +16,7 @@ random.seed(42)
 DATA_DIR = Path(__file__).parent.parent / "data"
 
 # Stulpeliai, kurie rašomi į failus
-CANONICAL_COLUMNS = ["product_id", "name", "brand", "category", "quantity",
+CANONICAL_COLUMNS = ["product_id", "name", "brand", "category", "kind", "quantity",
                      "unit", "ean", "price", "attributes"]
 
 CHAIN_COLUMNS = ["chain", "price_date", "chain_product_code", "name", "brand", "ean",
@@ -82,6 +82,7 @@ def build_products():
                     "name": " ".join([item["name"]] + attribute_words + [size_text(size, item["unit"])]),
                     "brand": item["brand"],
                     "category": item["category"],
+                    "kind": item["kind"],
                     "quantity": size,
                     "unit": item["unit"],
                     "ean": make_ean(counter),

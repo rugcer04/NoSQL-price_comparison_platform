@@ -30,7 +30,7 @@ class ItemAdd(BaseModel):
     type: Literal["specific", "generic"]
     product_id: str | None = None                  # konkrečiai prekei
     category_id: str | None = None                 # bendrai prekei
-    filters: dict[str, float | str] = {}           # bendrai prekei, pvz. {"fat_pct": 2.5, "quantity": 1}
+    filters: dict[str, float | str] = {}           # bendrai prekei, pvz. {"kind": "pienas", "fat_pct": 2.5, "quantity": 1}
     qty: int = Field(default=1, ge=1, le=99)
 
 
@@ -69,14 +69,16 @@ def list_summary(doc: dict) -> dict:
         "version": doc["version"],
     }
 
-SIZE_KEYS = {"quantity", "unit"}   # šie filtrai yra prekės laukai, ne atributai
+# Šie filtrai yra prekės laukai, ne atributai:
+#   kind – kas tai per prekė („bulvės“, „pienas“), quantity ir unit – pakuotės dydis
+PRODUCT_FIELDS = {"kind", "quantity", "unit"}
 
 
 def generic_query(category_id: str, filters: dict) -> dict:
     """Bendros prekės filtrai -> MongoDB užklausa products kolekcijai."""
     query = {"category_id": category_id}
     for key, value in filters.items():
-        field = key if key in SIZE_KEYS else f"attributes.{key}"
+        field = key if key in PRODUCT_FIELDS else f"attributes.{key}"
         query[field] = value
     return query
 
@@ -88,10 +90,14 @@ def format_number(value) -> str:
 
 
 def generic_title(category_name: str, filters: dict) -> str:
-    """'Sviestas' + {'fat_pct': 72.5, 'quantity': 200.0, 'unit': 'g'} -> 'Sviestas 72.5%, 200 g'"""
+    """{'kind': 'sviestas', 'fat_pct': 72.5, 'quantity': 200.0, 'unit': 'g'} -> 'Sviestas 72.5%, 200 g'"""
+    # Pavadinimas – prekė („Bulvės“), o senoms prekėms be kind – kategorija
+    kind = filters.get("kind")
+    name = kind[0].upper() + kind[1:] if kind else category_name
+
     parts = []
     for key, value in filters.items():
-        if key in SIZE_KEYS:
+        if key in PRODUCT_FIELDS:
             continue
         text = format_number(value) if isinstance(value, (int, float)) else str(value)
         if key == "fat_pct":
@@ -101,7 +107,7 @@ def generic_title(category_name: str, filters: dict) -> str:
     if "quantity" in filters:
         parts.append(f"{format_number(filters['quantity'])} {filters.get('unit', '')}".strip())
 
-    return f"{category_name} {', '.join(parts)}" if parts else category_name
+    return f"{name} {', '.join(parts)}" if parts else name
 
 
 def full_list(doc: dict) -> dict:
@@ -193,26 +199,36 @@ def get_list(list_id: str, user: dict = Depends(get_current_user)):
     return full_list(get_own_list(list_id, user))
 
 @router.get("/filter-options/{category_id}", summary="Bendros prekės filtrų reikšmės")
-def filter_options(category_id: str, user: dict = Depends(get_current_user)):
+def filter_options(category_id: str, kind: str | None = None, user: dict = Depends(get_current_user)):
+    """Be kind – grąžina, kokios prekės yra kategorijoje (bulvės, morkos...).
+    Su kind – tos prekės atributus ir pakuočių dydžius."""
     category = mongo_db.categories.find_one({"_id": category_id})
     if not category:
         raise HTTPException(status_code=404, detail="Kategorija nerasta")
 
-    # Kiekvienam atributui: visos skirtingos reikšmės tos kategorijos prekėse
+    # Kokios prekės yra šioje kategorijoje, pvz. ["bulvės", "morkos", "svogūnai"]
+    kinds = sorted(mongo_db.products.distinct("kind", {"category_id": category_id}))
+
+    match = {"category_id": category_id}
+    if kind:
+        match["kind"] = kind   # atributai ir dydžiai – tik pasirinktos prekės
+
+    # Kiekvienam atributui: visos skirtingos reikšmės. Atributai be reikšmių nerodomi
     keys = [a["key"] if isinstance(a, dict) else a for a in category.get("attributes", [])]
-    attributes = {
-        key: sorted(mongo_db.products.distinct(f"attributes.{key}", {"category_id": category_id}), key=str)
-        for key in keys
-    }
+    attributes = {}
+    for key in keys:
+        values = sorted(mongo_db.products.distinct(f"attributes.{key}", match), key=str)
+        if values:
+            attributes[key] = values
 
     # Visi skirtingi pakuočių dydžiai (kiekis + vienetas)
     sizes = mongo_db.products.aggregate([
-        {"$match": {"category_id": category_id}},
+        {"$match": match},
         {"$group": {"_id": {"quantity": "$quantity", "unit": "$unit"}}},
         {"$sort": {"_id.unit": 1, "_id.quantity": 1}},
     ])
 
-    return {"attributes": attributes, "sizes": [s["_id"] for s in sizes]}
+    return {"kinds": kinds, "attributes": attributes, "sizes": [s["_id"] for s in sizes]}
 
 @router.post("/{list_id}/items", status_code=201, summary="Pridėti prekę į sąrašą")
 def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)):
@@ -234,9 +250,13 @@ def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)
         if not category:
             raise HTTPException(status_code=404, detail="Kategorija nerasta")
 
-        # Leidžiami filtrai: kategorijos atributai + kiekis ir vienetas
+        # Prekė privaloma: žmogus perka bulves ar morkas, o ne „bet kokias daržoves“
+        if not data.filters.get("kind"):
+            raise HTTPException(status_code=400, detail="Pasirinkite prekę, pvz. „bulvės“")
+
+        # Leidžiami filtrai: kategorijos atributai + prekė, kiekis ir vienetas
         allowed = {a["key"] if isinstance(a, dict) else a for a in category.get("attributes", [])}
-        unknown = set(data.filters) - allowed - SIZE_KEYS
+        unknown = set(data.filters) - allowed - PRODUCT_FIELDS
         if unknown:
             raise HTTPException(status_code=400, detail=f"Nežinomi filtrai: {', '.join(sorted(unknown))}")
 
@@ -247,7 +267,7 @@ def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)
         item["category_id"] = data.category_id
         item["filters"] = data.filters
 
-        # Jei tokia pati prekė jau yra sąraše, tik padidinam jos kiekį
+    # Jei tokia pati prekė jau yra sąraše, tik padidinam jos kiekį
     if data.type == "specific":
         same = {"type": "specific", "product_id": item["product_id"]}
     else:
