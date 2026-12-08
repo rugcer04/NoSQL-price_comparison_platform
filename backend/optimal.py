@@ -11,6 +11,7 @@ from auth import get_current_user
 from compare import build_comparison
 from db import redis_client
 from lists import get_own_list
+from events import log_event
 
 router = APIRouter(prefix="/api/lists", tags=["Palyginimas"])
 
@@ -115,8 +116,10 @@ def optimal(
 
     cached = redis_client.get(cache_key)
     if cached:
-        return json.loads(cached)
+        result = json.loads(cached)
+    else:
+        result = best_split(build_comparison(shopping_list, user), k)
+        redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
 
-    result = best_split(build_comparison(shopping_list, user), k)
-    redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
+    log_event("optimize", user_id=user["_id"], list_id=list_id, savings=result["savings"])
     return result

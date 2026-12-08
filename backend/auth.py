@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 from pymongo.errors import DuplicateKeyError
 
 from db import mongo_db, redis_client
+from events import log_event
 
 router = APIRouter(prefix="/api/auth", tags=["Auth"])
 
@@ -68,6 +69,13 @@ def get_current_user(token: str = Depends(get_token)) -> dict:
         raise HTTPException(status_code=401, detail="Vartotojas nerastas")
     return user
 
+def get_optional_user(credentials: HTTPAuthorizationCredentials = Depends(bearer)) -> dict | None:
+    """Prisijungęs vartotojas arba None (klaidos nemeta)."""
+    if not credentials:
+        return None
+    user_id = redis_client.get(f"session:{credentials.credentials}")
+    return mongo_db.users.find_one({"_id": ObjectId(user_id)}) if user_id else None
+
 def require_admin(user: dict = Depends(get_current_user)) -> dict:
     """Leidžia tęsti tik administratoriui."""
     if user["role"] != "admin":
@@ -107,6 +115,7 @@ def login(data: LoginRequest):
 
     token = secrets.token_urlsafe(32)
     redis_client.set(f"session:{token}", str(user["_id"]), ex=SESSION_TTL)
+    log_event("login", user_id=user["_id"])
     return {"token": token, "user": public_user(user)}
 
 

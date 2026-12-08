@@ -4,9 +4,11 @@
 import json
 
 from bson import ObjectId
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query
 
 from db import mongo_db, es, redis_client, get_clickhouse
+from auth import get_optional_user
+from events import log_event
 
 router = APIRouter(prefix="/api", tags=["Products"])
 
@@ -79,6 +81,7 @@ def search_products(
     category: str | None = Query(None, description="Kategorijos kodas, pvz. „coffee“"),
     brand: str | None = Query(None, description="Prekės ženklas, pvz. „Jacobs“"),
     limit: int = Query(20, ge=1, le=100, description="Kiek rezultatų grąžinti"),
+    user: dict | None = Depends(get_optional_user),
 ):
     # 1. Tiksli paieška (su sinonimais)
     response = es.search(
@@ -118,8 +121,14 @@ def search_products(
             "chains_count": price_info["chains_count"],  # keliuose tinkluose parduodama
         })
 
+    total = response["hits"]["total"]["value"]
+
+    if q:
+        log_event("search", user_id=user["_id"] if user else None,
+                  query=q, results_count=total)
+
     return {
-        "total": response["hits"]["total"]["value"],
+        "total": total,
         "fuzzy_used": fuzzy_used,   # True – rezultatai rasti taisant klaidas
         "results": results,
     }
@@ -131,7 +140,7 @@ def search_products(
     description="Grąžina prekę ir jos kainas kiekviename tinkle (įprasta, akcijos, "
                 "su kortele, vieneto kaina). Pigiausias tinklas – pirmas.",
 )
-def get_product(product_id: str):
+def get_product(product_id: str, user: dict | None = Depends(get_optional_user)):
     if not ObjectId.is_valid(product_id):
         raise HTTPException(status_code=404, detail="Prekė nerasta")
 
@@ -141,6 +150,7 @@ def get_product(product_id: str):
 
     # 6.4: +1 peržiūra šiai prekei (populiariausių prekių sąrašui)
     redis_client.zincrby(TOP_PRODUCTS_KEY, 1, product_id)
+    log_event("product_view", user_id=user["_id"] if user else None, product_id=product_id)
 
     chain_names = {c["_id"]: c["name"] for c in mongo_db.chains.find()}
     category = mongo_db.categories.find_one({"_id": product.get("category_id")}) or {}

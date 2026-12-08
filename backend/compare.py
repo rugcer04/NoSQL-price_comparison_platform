@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends
 from auth import get_current_user
 from db import mongo_db, redis_client
 from lists import generic_query, get_own_list, full_list
+from events import log_event
 
 router = APIRouter(prefix="/api/lists", tags=["Palyginimas"])
 
@@ -166,6 +167,14 @@ def build_comparison(shopping_list, user):
 # ENDPOINTAS SU REDIS CACHE
 # ---------------------------------------------------------------
 
+def comparison_savings(result: dict) -> float | None:
+    """Kiek sutaupoma, renkantis pigiausią tinklą vietoj brangiausio
+    (tik tinklai, kuriuose yra visos prekės)."""
+    complete = [c["total"] for c in result["chains"] if not c["missing"]]
+    if len(complete) < 2:
+        return None
+    return round(max(complete) - min(complete), 2)
+
 @router.get(
     "/{list_id}/compare",
     summary="Krepšelio palyginimas",
@@ -186,8 +195,11 @@ def compare_list(list_id: str, user: dict = Depends(get_current_user)):
 
     cached = redis_client.get(cache_key)
     if cached:
-        return json.loads(cached)
+        result = json.loads(cached)
+    else:
+        result = build_comparison(shopping_list, user)
+        redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
 
-    result = build_comparison(shopping_list, user)
-    redis_client.setex(cache_key, CACHE_SECONDS, json.dumps(result))
+    log_event("list_compare", user_id=user["_id"], list_id=list_id,
+              savings=comparison_savings(result))
     return result
