@@ -80,6 +80,29 @@ def generic_query(category_id: str, filters: dict) -> dict:
         query[field] = value
     return query
 
+def format_number(value) -> str:
+    """10.0 -> '10',  2.5 -> '2.5'"""
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    return str(value)
+
+
+def generic_title(category_name: str, filters: dict) -> str:
+    """'Sviestas' + {'fat_pct': 72.5, 'quantity': 200.0, 'unit': 'g'} -> 'Sviestas 72.5%, 200 g'"""
+    parts = []
+    for key, value in filters.items():
+        if key in SIZE_KEYS:
+            continue
+        text = format_number(value) if isinstance(value, (int, float)) else str(value)
+        if key == "fat_pct":
+            text += "%"
+        parts.append(text)
+
+    if "quantity" in filters:
+        parts.append(f"{format_number(filters['quantity'])} {filters.get('unit', '')}".strip())
+
+    return f"{category_name} {', '.join(parts)}" if parts else category_name
+
 
 def full_list(doc: dict) -> dict:
     """Sąrašas su prekėmis ir jų pavadinimais."""
@@ -96,8 +119,7 @@ def full_list(doc: dict) -> dict:
             title = products.get(i["product_id"], {}).get("name", "Prekė nerasta")
         else:
             category = categories.get(i["category_id"], {})
-            filters = ", ".join(f"{k}: {v}" for k, v in i.get("filters", {}).items())
-            title = category.get("name", i["category_id"]) + (f" ({filters})" if filters else "")
+            title = generic_title(category.get("name", i["category_id"]), i.get("filters", {}))
 
         result.append({
             "item_id": str(i["item_id"]),
@@ -225,6 +247,20 @@ def add_item(list_id: str, data: ItemAdd, user: dict = Depends(get_current_user)
         item["category_id"] = data.category_id
         item["filters"] = data.filters
 
+        # Jei tokia pati prekė jau yra sąraše, tik padidinam jos kiekį
+    if data.type == "specific":
+        same = {"type": "specific", "product_id": item["product_id"]}
+    else:
+        same = {"type": "generic", "category_id": item["category_id"], "filters": item["filters"]}
+
+    merged = mongo_db.shopping_lists.find_one_and_update(
+        {"_id": doc["_id"], "items": {"$elemMatch": same}},
+        {"$inc": {"items.$.qty": data.qty, "version": 1}},
+        return_document=ReturnDocument.AFTER,
+    )
+    if merged:
+        return full_list(merged)
+    
     updated = mongo_db.shopping_lists.find_one_and_update(
         {"_id": doc["_id"]},
         {"$push": {"items": item}, "$inc": {"version": 1}},
