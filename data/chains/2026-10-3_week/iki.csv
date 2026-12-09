@@ -1,0 +1,183 @@
+chain,price_date,chain_product_code,name,brand,ean,category,quantity,unit,price,promo_price,promo_from,promo_until,card_price,in_stock
+iki,2026-10-20,IKI-80328,dvaro pienas 2.5% 1 l,Dvaro,4770000000001,milk,1,l,1.25,,,,,true
+iki,2026-10-20,IKI-80471,dvaro pienas 3.2% 1 l,Dvaro,4770000000002,milk,1,l,1.27,0.89,2026-10-20,2026-10-26,1.14,true
+iki,2026-10-20,IKI-90746,dvaro pienas 2.5% 2 l,Dvaro,4770000000003,milk,2,l,2.33,,,,,true
+iki,2026-10-20,IKI-30012,dvaro pienas 3.2% 2 l,Dvaro,,milk,2,l,2.43,,,,,true
+iki,2026-10-20,IKI-46368,rokiškio naminis pienas 2.5% 1 l,Rokiškio,4770000000005,milk,1,l,1.21,,,,,true
+iki,2026-10-20,IKI-20957,rokiškio naminis pienas 3.5% 1 l,Rokiškio,,milk,1,l,1.17,,,,,true
+iki,2026-10-20,IKI-20357,rokiškio naminis pienas 3.5% 2 l,Rokiškio,4770000000008,milk,2,l,2.3,,,,,true
+iki,2026-10-20,IKI-77017,pieno žvaigždės pienas 1.5% 1 l,Pieno žvaigždės,4770000000009,milk,1,l,1.15,,,,,true
+iki,2026-10-20,IKI-36633,pieno žvaigždės pienas 2.5% 1 l,Pieno žvaigždės,4770000000010,milk,1,l,1.11,,,,,true
+iki,2026-10-20,IKI-30365,pieno žvaigždės pienas 3.5% 1 l,Pieno žvaigždės,4770000000011,milk,1,l,1.16,,,,,true
+iki,2026-10-20,IKI-80305,pieno žvaigždės pienas 1.5% 2 l,Pieno žvaigždės,,milk,2,l,2.16,,,,,true
+iki,2026-10-20,IKI-52827,pieno žvaigždės pienas 2.5% 2 l,Pieno žvaigždės,,milk,2,l,2.15,,,,,true
+iki,2026-10-20,IKI-61213,pieno žvaigždės pienas 3.5% 2 l,Pieno žvaigždės,,milk,2,l,2.12,,,,,true
+iki,2026-10-20,IKI-93138,žemaitijos pienas 3.5% 1 l,Žemaitijos,4770000000016,milk,1,l,1.3,,,,,true
+iki,2026-10-20,IKI-95175,žemaitijos pienas 2.5% 2 l,Žemaitijos,,milk,2,l,2.47,,,,,true
+iki,2026-10-20,IKI-99267,žemaitijos pienas 3.5% 2 l,Žemaitijos,4770000000018,milk,2,l,2.41,1.54,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-94299,activia jogurtas natūralus 140 g,Activia,4770000000019,yogurt,140,g,0.95,,,,,true
+iki,2026-10-20,IKI-18665,activia jogurtas braškių 140 g,Activia,4770000000020,yogurt,140,g,0.92,0.73,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-67342,activia jogurtas persikų 140 g,Activia,,yogurt,140,g,0.92,,,,,true
+iki,2026-10-20,IKI-41278,rokiškio jogurtas natūralus 400 g,Rokiškio,4770000000023,yogurt,400,g,1.9,,,,1.71,true
+iki,2026-10-20,IKI-42044,svalya graikiškas jogurtas natūralus 400 g,Svalya,4770000000025,yogurt,400,g,2.19,,,,,false
+iki,2026-10-20,IKI-21300,svalya graikiškas jogurtas braškių 400 g,Svalya,4770000000026,yogurt,400,g,2.17,,,,,true
+iki,2026-10-20,IKI-25202,dvaro kefyras 2.5% 0.5 l,Dvaro,4770000000028,yogurt,0.5,l,0.85,,,,,true
+iki,2026-10-20,IKI-69424,dvaro kefyras 3.2% 0.5 l,Dvaro,4770000000029,yogurt,0.5,l,0.82,,,,,true
+iki,2026-10-20,IKI-90254,dvaro kefyras 2.5% 1 l,Dvaro,4770000000030,yogurt,1,l,1.58,,,,,true
+iki,2026-10-20,IKI-17212,rokiškio kefyras 1.0% 1 l,Rokiškio,4770000000032,yogurt,1,l,1.57,,,,,true
+iki,2026-10-20,IKI-50539,rokiškio kefyras 2.5% 1 l,Rokiškio,4770000000033,yogurt,1,l,1.52,,,,,true
+iki,2026-10-20,IKI-97304,saulės pievos sviestas 82% 200 g,Saulės pievos,4770000000034,butter,200,g,1.21,,,,1.09,true
+iki,2026-10-20,IKI-96252,rokiškio sviestas 82% 200 g,Rokiškio,4770000000035,butter,200,g,1.61,,,,1.45,true
+iki,2026-10-20,IKI-25655,dvaro sviestas 82% 200 g,Dvaro,4770000000037,butter,200,g,1.32,,,,,true
+iki,2026-10-20,IKI-11660,valio sviestas 82% 200 g,Valio,,butter,200,g,1.74,,,,,true
+iki,2026-10-20,IKI-11487,džiugas kietasis sūris 12 mėn. 180 g,Džiugas,4770000000040,cheese,180,g,4.74,,,,,false
+iki,2026-10-20,IKI-31473,džiugas kietasis sūris 24 mėn. 180 g,Džiugas,4770000000041,cheese,180,g,4.79,,,,4.31,true
+iki,2026-10-20,IKI-75065,džiugas kietasis sūris 36 mėn. 180 g,Džiugas,,cheese,180,g,4.54,,,,,true
+iki,2026-10-20,IKI-55443,džiugas kietasis sūris 12 mėn. 300 g,Džiugas,4770000000043,cheese,300,g,7.55,5.76,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-77793,džiugas kietasis sūris 36 mėn. 300 g,Džiugas,4770000000045,cheese,300,g,7.54,,,,,true
+iki,2026-10-20,IKI-43980,rokiškio fermentinis sūris gouda 250 g,Rokiškio,4770000000046,cheese,250,g,2.41,,,,,true
+iki,2026-10-20,IKI-31884,rokiškio fermentinis sūris edam 250 g,Rokiškio,4770000000047,cheese,250,g,2.5,,,,,true
+iki,2026-10-20,IKI-58741,rokiškio fermentinis sūris gouda 500 g,Rokiškio,4770000000048,cheese,500,g,4.82,3.06,2026-10-20,2026-10-26,4.34,true
+iki,2026-10-20,IKI-26637,rokiškio fermentinis sūris edam 500 g,Rokiškio,4770000000049,cheese,500,g,4.78,,,,,true
+iki,2026-10-20,IKI-45227,galbani mozzarella sūris 125 g,Galbani,,cheese,125,g,1.85,,,,,true
+iki,2026-10-20,IKI-25473,dvaro varškė 0.5% 200 g,Dvaro,,cheese,200,g,1.06,,,,,true
+iki,2026-10-20,IKI-13847,dvaro varškė 9% 200 g,Dvaro,4770000000052,cheese,200,g,1.05,,,,,true
+iki,2026-10-20,IKI-53910,dvaro varškė 0.5% 400 g,Dvaro,4770000000053,cheese,400,g,1.94,,,,1.75,true
+iki,2026-10-20,IKI-66272,dvaro varškė 9% 400 g,Dvaro,,cheese,400,g,1.92,,,,,true
+iki,2026-10-20,IKI-45649,rokiškio varškė 5% 200 g,Rokiškio,4770000000055,cheese,200,g,1.15,,,,,true
+iki,2026-10-20,IKI-78662,vilniaus paukštynas kiaušiniai m 10 vnt,Vilniaus paukštynas,,eggs,10,vnt,2.59,,,,,true
+iki,2026-10-20,IKI-44465,vilniaus paukštynas kiaušiniai m 30 vnt,Vilniaus paukštynas,,eggs,30,vnt,7.45,,,,6.71,true
+iki,2026-10-20,IKI-85582,vilniaus paukštynas kiaušiniai l 30 vnt,Vilniaus paukštynas,4770000000059,eggs,30,vnt,7.29,,,,,true
+iki,2026-10-20,IKI-92251,ūkio laisvai laikomų vištų kiaušiniai l 10 vnt,Ūkio,4770000000060,eggs,10,vnt,3.55,,,,,true
+iki,2026-10-20,IKI-20101,vilniaus bočių duona pjaustyta 400 g,Vilniaus,,bread,400,g,0.76,,,,,true
+iki,2026-10-20,IKI-75031,vilniaus bočių duona nepjaustyta 400 g,Vilniaus,,bread,400,g,0.75,,,,,true
+iki,2026-10-20,IKI-69663,vilniaus bočių duona pjaustyta 800 g,Vilniaus,,bread,800,g,1.45,,,,1.3,true
+iki,2026-10-20,IKI-76949,vilniaus bočių duona nepjaustyta 800 g,Vilniaus,4770000000064,bread,800,g,1.39,,,,,true
+iki,2026-10-20,IKI-57202,morta duona su medumi nepjaustyta 500 g,Morta,4770000000065,bread,500,g,0.76,,,,,true
+iki,2026-10-20,IKI-17266,gardėsis baltas batonas pjaustytas 400 g,Gardėsis,4770000000066,bread,400,g,1.25,,,,,false
+iki,2026-10-20,IKI-75484,gardėsis baltas batonas nepjaustytas 400 g,Gardėsis,4770000000067,bread,400,g,1.23,,,,,true
+iki,2026-10-20,IKI-84302,biržų duona su saulėgrąžomis pjaustyta 400 g,Biržų,,bread,400,g,1.3,,,,,true
+iki,2026-10-20,IKI-31873,biržų duona su saulėgrąžomis pjaustyta 800 g,Biržų,4770000000069,bread,800,g,2.45,,,,,true
+iki,2026-10-20,IKI-58193,fazer skrudinimo duona balta 500 g,Fazer,4770000000070,bread,500,g,2.07,,,,1.86,false
+iki,2026-10-20,IKI-30618,fazer skrudinimo duona pilno grūdo 500 g,Fazer,4770000000071,bread,500,g,2.03,,,,,true
+iki,2026-10-20,IKI-43438,illy espresso classico kava malta 250 g,Illy,4770000000072,coffee,250,g,8.92,,,,,true
+iki,2026-10-20,IKI-23487,illy espresso classico kava pupelės 250 g,Illy,4770000000073,coffee,250,g,8.8,,,,,true
+iki,2026-10-20,IKI-85223,illy espresso classico kava malta 500 g,Illy,4770000000074,coffee,500,g,17.05,,,,,true
+iki,2026-10-20,IKI-98358,illy espresso classico kava pupelės 500 g,Illy,4770000000075,coffee,500,g,17.29,,,,,true
+iki,2026-10-20,IKI-25117,lavazza qualita oro kava malta 250 g,Lavazza,4770000000076,coffee,250,g,5.79,,,,,true
+iki,2026-10-20,IKI-76692,lavazza qualita oro kava malta 500 g,Lavazza,4770000000078,coffee,500,g,10.71,,,,,true
+iki,2026-10-20,IKI-10336,lavazza qualita oro kava pupelės 500 g,Lavazza,4770000000079,coffee,500,g,11.27,,,,,true
+iki,2026-10-20,IKI-15772,jacobs krönung kava malta 250 g,Jacobs,4770000000080,coffee,250,g,5.05,,,,,true
+iki,2026-10-20,IKI-16026,jacobs krönung kava pupelės 500 g,Jacobs,4770000000083,coffee,500,g,9.6,,,,,true
+iki,2026-10-20,IKI-71835,paulig presidentti kava malta 500 g,Paulig,4770000000084,coffee,500,g,9.6,,,,,true
+iki,2026-10-20,IKI-57707,paulig presidentti kava pupelės 500 g,Paulig,4770000000085,coffee,500,g,9.55,,,,8.6,true
+iki,2026-10-20,IKI-60197,nescafé gold tirpioji kava 100 g,Nescafé,4770000000086,coffee,100,g,5.65,,,,,true
+iki,2026-10-20,IKI-29671,nescafé gold tirpioji kava 200 g,Nescafé,4770000000087,coffee,200,g,11.02,8.12,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-33456,lipton arbata juodoji 20 vnt,Lipton,4770000000088,tea,20,vnt,1.85,,,,1.67,false
+iki,2026-10-20,IKI-14635,lipton arbata žalioji 20 vnt,Lipton,4770000000089,tea,20,vnt,1.89,,,,,true
+iki,2026-10-20,IKI-82465,lipton arbata citrininė 20 vnt,Lipton,4770000000090,tea,20,vnt,1.82,,,,,true
+iki,2026-10-20,IKI-95944,lipton arbata juodoji 50 vnt,Lipton,4770000000091,tea,50,vnt,4.39,,,,,true
+iki,2026-10-20,IKI-64967,lipton arbata žalioji 50 vnt,Lipton,4770000000092,tea,50,vnt,4.3,2.69,2026-10-20,2026-10-26,3.87,true
+iki,2026-10-20,IKI-39427,lipton arbata citrininė 50 vnt,Lipton,,tea,50,vnt,4.46,,,,,true
+iki,2026-10-20,IKI-52179,ahmad tea arbata earl grey 25 vnt,Ahmad Tea,4770000000094,tea,25,vnt,3.05,,,,,true
+iki,2026-10-20,IKI-64559,greenfield žalioji arbata 25 vnt,Greenfield,4770000000096,tea,25,vnt,2.9,,,,,false
+iki,2026-10-20,IKI-51934,milka pieninis šokoladas su lazdynų riešutais 95 g,Milka,,sweets,95,g,2.29,,,,,true
+iki,2026-10-20,IKI-45554,milka pieninis šokoladas alpių pieno 95 g,Milka,4770000000098,sweets,95,g,2.32,,,,,true
+iki,2026-10-20,IKI-20208,milka pieninis šokoladas su braškėmis 95 g,Milka,4770000000099,sweets,95,g,2.25,,,,,true
+iki,2026-10-20,IKI-84912,milka pieninis šokoladas su ryžių traškučiais 95 g,Milka,4770000000100,sweets,95,g,2.31,,,,,true
+iki,2026-10-20,IKI-25650,lindt excellence juodasis šokoladas 85% 100 g,Lindt,,sweets,100,g,4.76,,,,,true
+iki,2026-10-20,IKI-75803,rūta pieninis šokoladas klasikinis 100 g,Rūta,4770000000103,sweets,100,g,1.71,,,,,true
+iki,2026-10-20,IKI-98254,rūta pieninis šokoladas su riešutais 100 g,Rūta,4770000000104,sweets,100,g,1.72,,,,,true
+iki,2026-10-20,IKI-16903,rūta pieninis šokoladas su razinomis 100 g,Rūta,4770000000105,sweets,100,g,1.74,,,,,true
+iki,2026-10-20,IKI-33507,rūta pieninis šokoladas klasikinis 200 g,Rūta,4770000000106,sweets,200,g,3.38,,,,,true
+iki,2026-10-20,IKI-39253,rūta pieninis šokoladas su riešutais 200 g,Rūta,4770000000107,sweets,200,g,3.23,,,,,true
+iki,2026-10-20,IKI-77603,rūta pieninis šokoladas su razinomis 200 g,Rūta,4770000000108,sweets,200,g,3.39,,,,,true
+iki,2026-10-20,IKI-16019,ritter sport šokoladas su lazdynų riešutais 100 g,Ritter Sport,4770000000109,sweets,100,g,2.32,,,,,true
+iki,2026-10-20,IKI-62550,ritter sport šokoladas jogurtinis 100 g,Ritter Sport,,sweets,100,g,2.25,1.54,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-47002,sour patch kids guminukai 99 g,Sour Patch,4770000000113,sweets,99,g,2.91,,,,,true
+iki,2026-10-20,IKI-50723,haribo guminukai goldbären 100 g,Haribo,4770000000114,sweets,100,g,1.67,,,,1.5,true
+iki,2026-10-20,IKI-21322,haribo guminukai goldbären 200 g,Haribo,,sweets,200,g,3.15,,,,,true
+iki,2026-10-20,IKI-82494,haribo guminukai happy cola 200 g,Haribo,4770000000117,sweets,200,g,3.09,,,,,false
+iki,2026-10-20,IKI-69866,rūta karvutė saldainiai 150 g,Rūta,4770000000118,sweets,150,g,2.15,,,,,true
+iki,2026-10-20,IKI-11044,rūta karvutė saldainiai 300 g,Rūta,4770000000119,sweets,300,g,4.16,,,,,true
+iki,2026-10-20,IKI-58354,coca-cola gazuotas gėrimas original 0.5 l,Coca-Cola,4770000000120,soft_drinks,0.5,l,0.99,,,,,false
+iki,2026-10-20,IKI-36302,coca-cola gazuotas gėrimas zero 0.5 l,Coca-Cola,4770000000121,soft_drinks,0.5,l,0.99,,,,,true
+iki,2026-10-20,IKI-48219,coca-cola gazuotas gėrimas original 1.5 l,Coca-Cola,4770000000122,soft_drinks,1.5,l,2.73,,,,,true
+iki,2026-10-20,IKI-49834,sprite gaivusis gėrimas 330 ml,Sprite,4770000000124,soft_drinks,330,ml,0.69,,,,,true
+iki,2026-10-20,IKI-91620,sprite gaivusis gėrimas 500 ml,Sprite,4770000000125,soft_drinks,500,ml,1.0,,,,,true
+iki,2026-10-20,IKI-41795,sprite gaivusis gėrimas 850 ml,Sprite,4770000000126,soft_drinks,850,ml,1.68,,,,,true
+iki,2026-10-20,IKI-70807,fanta gazuotas gėrimas apelsinų 0.5 l,Fanta,4770000000127,soft_drinks,0.5,l,0.94,,,,,true
+iki,2026-10-20,IKI-58270,fanta gazuotas gėrimas exotic 0.5 l,Fanta,,soft_drinks,0.5,l,0.93,,,,,true
+iki,2026-10-20,IKI-87554,fanta gazuotas gėrimas apelsinų 1.5 l,Fanta,4770000000129,soft_drinks,1.5,l,2.6,,,,,true
+iki,2026-10-20,IKI-74665,fanta gazuotas gėrimas exotic 1.5 l,Fanta,4770000000130,soft_drinks,1.5,l,2.69,,,,,true
+iki,2026-10-20,IKI-35614,pepsi gazuotas gėrimas original 0.5 l,Pepsi,4770000000131,soft_drinks,0.5,l,0.9,,,,,true
+iki,2026-10-20,IKI-81638,pepsi gazuotas gėrimas max 0.5 l,Pepsi,,soft_drinks,0.5,l,0.86,,,,,true
+iki,2026-10-20,IKI-42129,pepsi gazuotas gėrimas original 1.5 l,Pepsi,,soft_drinks,1.5,l,2.55,,,,,true
+iki,2026-10-20,IKI-29735,pepsi gazuotas gėrimas max 1.5 l,Pepsi,4770000000134,soft_drinks,1.5,l,2.45,,,,,false
+iki,2026-10-20,IKI-10835,volfas engelman gira klasikinė 0.5 l,Volfas Engelman,4770000000135,soft_drinks,0.5,l,0.84,,,,,true
+iki,2026-10-20,IKI-63744,volfas engelman gira šviesi 0.5 l,Volfas Engelman,4770000000136,soft_drinks,0.5,l,0.84,0.63,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-13133,volfas engelman gira klasikinė 1.5 l,Volfas Engelman,,soft_drinks,1.5,l,2.42,,,,,true
+iki,2026-10-20,IKI-40539,volfas engelman gira šviesi 1.5 l,Volfas Engelman,4770000000138,soft_drinks,1.5,l,2.4,,,,,true
+iki,2026-10-20,IKI-80981,red bull energinis gėrimas original 250 ml,Red Bull,,soft_drinks,250,ml,1.78,,,,,true
+iki,2026-10-20,IKI-55406,red bull energinis gėrimas sugarfree 250 ml,Red Bull,4770000000140,soft_drinks,250,ml,1.76,,,,,true
+iki,2026-10-20,IKI-93354,red bull energinis gėrimas tropical 250 ml,Red Bull,4770000000141,soft_drinks,250,ml,1.77,,,,,true
+iki,2026-10-20,IKI-11257,red bull energinis gėrimas original 355 ml,Red Bull,4770000000142,soft_drinks,355,ml,2.32,,,,2.09,true
+iki,2026-10-20,IKI-53911,red bull energinis gėrimas sugarfree 355 ml,Red Bull,,soft_drinks,355,ml,2.39,,,,,true
+iki,2026-10-20,IKI-10191,red bull energinis gėrimas tropical 355 ml,Red Bull,,soft_drinks,355,ml,2.4,,,,,false
+iki,2026-10-20,IKI-96154,brite natūralus energinis gėrimas citrina ir laimas 330 ml,Brite,4770000000145,soft_drinks,330,ml,2.05,,,,,true
+iki,2026-10-20,IKI-59319,brite natūralus energinis gėrimas uogos 330 ml,Brite,4770000000146,soft_drinks,330,ml,2.02,,,,1.82,true
+iki,2026-10-20,IKI-50306,monster energy energinis gėrimas original 500 ml,Monster,,soft_drinks,500,ml,2.22,,,,,true
+iki,2026-10-20,IKI-23624,monster energy energinis gėrimas ultra 500 ml,Monster,4770000000148,soft_drinks,500,ml,2.14,,,,,true
+iki,2026-10-20,IKI-36895,neptūnas mineralinis vanduo gazuotas 0.5 l,Neptūnas,4770000000149,water,0.5,l,0.31,,,,,true
+iki,2026-10-20,IKI-79443,neptūnas mineralinis vanduo negazuotas 0.5 l,Neptūnas,4770000000150,water,0.5,l,0.31,,,,,true
+iki,2026-10-20,IKI-41217,neptūnas mineralinis vanduo gazuotas 1 l,Neptūnas,4770000000151,water,1,l,0.58,0.36,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-65026,neptūnas mineralinis vanduo negazuotas 1 l,Neptūnas,4770000000152,water,1,l,0.6,0.42,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-28661,akvilė natūralus mineralinis vanduo gazuotas 0.5 l,Akvilė,4770000000155,water,0.5,l,0.29,0.18,2026-10-20,2026-10-26,0.26,true
+iki,2026-10-20,IKI-46677,akvilė natūralus mineralinis vanduo negazuotas 0.5 l,Akvilė,,water,0.5,l,0.29,,,,,true
+iki,2026-10-20,IKI-22193,akvilė natūralus mineralinis vanduo gazuotas 1 l,Akvilė,4770000000157,water,1,l,0.52,,,,,true
+iki,2026-10-20,IKI-15754,akvilė natūralus mineralinis vanduo negazuotas 1 l,Akvilė,4770000000158,water,1,l,0.52,,,,,true
+iki,2026-10-20,IKI-40339,akvilė natūralus mineralinis vanduo gazuotas 1.5 l,Akvilė,4770000000159,water,1.5,l,0.79,,,,,true
+iki,2026-10-20,IKI-78125,akvilė natūralus mineralinis vanduo negazuotas 1.5 l,Akvilė,4770000000160,water,1.5,l,0.81,,,,,true
+iki,2026-10-20,IKI-64140,vytautas mineralinis vanduo 0.5 l,Vytautas,4770000000161,water,0.5,l,0.42,,,,,true
+iki,2026-10-20,IKI-58823,vytautas mineralinis vanduo 1 l,Vytautas,4770000000162,water,1,l,0.77,,,,0.69,true
+iki,2026-10-20,IKI-70091,vytautas mineralinis vanduo 1.5 l,Vytautas,4770000000163,water,1.5,l,1.15,,,,1.03,true
+iki,2026-10-20,IKI-21128,cido sultys apelsinų 1 l,Cido,,juice,1,l,1.92,,,,,true
+iki,2026-10-20,IKI-86122,cido sultys obuolių 1 l,Cido,4770000000165,juice,1,l,1.96,,,,,true
+iki,2026-10-20,IKI-22527,cido sultys multivitaminų 1 l,Cido,4770000000166,juice,1,l,1.91,,,,,true
+iki,2026-10-20,IKI-27499,elmenhorster sultys obuolių 1 l,Elmenhorster,4770000000168,juice,1,l,1.71,,,,,true
+iki,2026-10-20,IKI-93521,rauch happy day sultys apelsinų 1 l,Rauch,,juice,1,l,3.03,,,,2.73,false
+iki,2026-10-20,IKI-61688,rauch happy day sultys ananasų 1 l,Rauch,,juice,1,l,3.03,,,,,false
+iki,2026-10-20,IKI-19808,barilla makaronai spagečiai 500 g,Barilla,4770000000171,pasta_grains,500,g,1.7,,,,,true
+iki,2026-10-20,IKI-87580,barilla makaronai penne 500 g,Barilla,,pasta_grains,500,g,1.63,,,,,true
+iki,2026-10-20,IKI-84425,barilla makaronai fusilli 500 g,Barilla,4770000000173,pasta_grains,500,g,1.64,,,,1.48,true
+iki,2026-10-20,IKI-18163,barilla makaronai farfalle 500 g,Barilla,4770000000174,pasta_grains,500,g,1.61,,,,,true
+iki,2026-10-20,IKI-67014,barilla makaronai spagečiai 1000 g,Barilla,4770000000175,pasta_grains,1000,g,3.12,,,,,true
+iki,2026-10-20,IKI-27132,barilla makaronai fusilli 1000 g,Barilla,,pasta_grains,1000,g,3.2,,,,,true
+iki,2026-10-20,IKI-48230,panzani makaronai spagečiai 500 g,Panzani,4770000000179,pasta_grains,500,g,1.33,,,,,true
+iki,2026-10-20,IKI-44208,panzani makaronai penne 500 g,Panzani,,pasta_grains,500,g,1.37,,,,,true
+iki,2026-10-20,IKI-51288,panzani makaronai spagečiai 1000 g,Panzani,,pasta_grains,1000,g,2.62,,,,,true
+iki,2026-10-20,IKI-61505,panzani makaronai penne 1000 g,Panzani,4770000000182,pasta_grains,1000,g,2.6,2.15,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-52762,malsena makaronai spagečiai 500 g,Malsena,,pasta_grains,500,g,0.93,,,,,true
+iki,2026-10-20,IKI-51688,malsena makaronai kriauklytės 500 g,Malsena,,pasta_grains,500,g,0.96,,,,,true
+iki,2026-10-20,IKI-69343,malsena grikiai 400 g,Malsena,,pasta_grains,400,g,1.03,,,,,true
+iki,2026-10-20,IKI-45645,malsena grikiai 800 g,Malsena,4770000000186,pasta_grains,800,g,1.99,,,,,true
+iki,2026-10-20,IKI-40619,ūkio ryžiai ilgagrūdžiai 500 g,Ūkio,4770000000187,pasta_grains,500,g,1.45,,,,,true
+iki,2026-10-20,IKI-19789,ūkio ryžiai basmati 500 g,Ūkio,4770000000188,pasta_grains,500,g,1.45,,,,1.3,true
+iki,2026-10-20,IKI-36569,ūkio ryžiai ilgagrūdžiai 1000 g,Ūkio,4770000000189,pasta_grains,1000,g,2.71,2.06,2026-10-20,2026-10-26,,true
+iki,2026-10-20,IKI-27840,ūkio ryžiai basmati 1000 g,Ūkio,4770000000190,pasta_grains,1000,g,2.81,,,,,true
+iki,2026-10-20,IKI-86638,malsena avižiniai dribsniai 500 g,Malsena,,pasta_grains,500,g,0.83,,,,,true
+iki,2026-10-20,IKI-23848,jaffa apelsinai 1 kg,Jaffa,4770000000194,fruit,1,kg,1.86,,,,,true
+iki,2026-10-20,IKI-31544,jaffa apelsinai 2 kg,Jaffa,4770000000195,fruit,2,kg,3.47,,,,,true
+iki,2026-10-20,IKI-68925,ligol obuoliai gala 1 kg,Ligol,4770000000196,fruit,1,kg,1.65,,,,,true
+iki,2026-10-20,IKI-51160,zespri kiviai žalieji 0.5 kg,Zespri,4770000000198,fruit,0.5,kg,3.03,,,,,true
+iki,2026-10-20,IKI-63282,zespri kiviai geltonieji 0.5 kg,Zespri,4770000000199,fruit,0.5,kg,3.09,,,,2.78,true
+iki,2026-10-20,IKI-25825,ūkio bulvės 2 kg,Ūkio,4770000000200,vegetables,2,kg,1.88,,,,,true
+iki,2026-10-20,IKI-80244,ūkio bulvės 5 kg,Ūkio,4770000000201,vegetables,5,kg,4.35,,,,,true
+iki,2026-10-20,IKI-56961,ūkio morkos 1 kg,Ūkio,4770000000202,vegetables,1,kg,1.11,,,,,true
+iki,2026-10-20,IKI-37215,ūkio svogūnai 1 kg,Ūkio,4770000000203,vegetables,1,kg,1.04,,,,,true
+iki,2026-10-20,IKI-69233,bonduelle konservuoti kukurūzai 340 g,Bonduelle,4770000000204,vegetables,340,g,2.06,,,,,true
+iki,2026-10-20,IKI-50410,bonduelle konservuoti žirneliai 400 g,Bonduelle,4770000000205,vegetables,400,g,1.9,,,,,true
+iki,2026-10-20,IKI-70731,mr.check spraginti kukurūzai su druska 150 g,Mr.Check,,snacks,150,g,1.56,,,,,true
+iki,2026-10-20,IKI-44735,mr.check spraginti kukurūzai karamelizuoti 200 g,Mr.Check,4770000000207,snacks,200,g,1.73,,,,1.56,true
+iki,2026-10-20,IKI-25717,samlip jūrų dumblių užkandis vasabio skonio 12 g,Samlip,4770000000208,snacks,12,g,2.12,,,,,true
+iki,2026-10-20,IKI-21851,samlip jūrų dumblių užkandis su druska 12 g,Samlip,4770000000209,snacks,12,g,2.19,,,,1.97,true

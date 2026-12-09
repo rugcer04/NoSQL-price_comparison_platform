@@ -187,7 +187,7 @@ def build_chain_catalog(chain, settings, canonical):
 # ---------------------------------------------------------------
 
 FIRST_WEEK_START = date(2026, 9, 1)   # pirmos savaitės pradžia
-WEEKS = 4                             # rugsėjis: 4 savaitės
+WEEKS = 13                             # rugsėjis: 4 savaitės
 
 INFLATION_PER_WEEK = 0.002   # kaina kyla 0,2 % per savaitę
 PROMO_SHARE = 0.10           # ~10 % prekių kas savaitę turi akciją
@@ -313,7 +313,10 @@ if __name__ == "__main__":
     # Savaitiniai failai, pvz. data/chains/2026-09-1_week/rimi.csv
     for week_number in range(WEEKS):
         week_start = FIRST_WEEK_START + timedelta(weeks=week_number)
-        folder = DATA_DIR / "chains" / f"{week_start:%Y-%m}-{week_number + 1}_week"
+        # Savaitės numeris MĖNESIO viduje (1–5): 2026-10-06 -> 2026-10-1_week.
+        # Taip aplankai rikiuojasi teisinga tvarka (import_prices.py juos ima iš eilės)
+        week_of_month = (week_start.day - 1) // 7 + 1
+        folder = DATA_DIR / "chains" / f"{week_start:%Y-%m}-{week_of_month}_week"
 
         for chain in CHAINS:
             rows = build_week(chain, catalogs[chain], week_number, week_start)
