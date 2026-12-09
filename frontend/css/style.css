@@ -399,3 +399,10 @@ input.qty {
   color: #8a5a00;
   font-size: 0.9em;
 }
+
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 16px 0 24px;
+}

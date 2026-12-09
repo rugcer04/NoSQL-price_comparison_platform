@@ -27,6 +27,33 @@
         <tr><td colspan="5">Kraunama...</td></tr>
       </tbody>
     </table>
+
+    <h2>Vartotojų ataskaitos</h2>
+    <label class="inline-label">Laikotarpis:
+      <select id="report-days">
+        <option value="7">7 dienos</option>
+        <option value="30" selected>30 dienų</option>
+        <option value="90">90 dienų</option>
+      </select>
+    </label>
+
+    <div class="report-grid">
+      <section class="card">
+        <h3>Populiariausios paieškos</h3>
+        <table id="top-searches"></table>
+      </section>
+      <section class="card">
+        <h3>Ieško, bet sistemoje nėra</h3>
+        <table id="not-found"></table>
+      </section>
+    </div>
+
+    <section class="card">
+      <h3>Vartotojų sutaupymai pagal savaites</h3>
+      <p id="savings-total"></p>
+      <table id="savings"></table>
+    </section>
+
   </main>
 
   <script src="js/nav.js"></script>

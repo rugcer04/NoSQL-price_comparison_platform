@@ -107,6 +107,7 @@ function renderDetails(list) {
         <button class="btn reject" onclick="deleteList('${list.id}')">Ištrinti sąrašą</button>
       </div>
     </div>
+    <p id="inflation" class="muted"></p>
     <label class="inline-label">Kiek tinklų sutinku aplankyti:
       <select onchange="changeMaxChains(this.value)">${options}</select>
     </label>
@@ -146,6 +147,22 @@ function renderDetails(list) {
   `;
 
   bindAddForms();
+  if (list.items.length) loadInflation(list.id);
+}
+
+// Asmeninė infliacija: kiek sąrašas pabrango per 3 mėn. (7.2)
+async function loadInflation(listId) {
+  const box = document.getElementById("inflation");
+  try {
+    const data = await api("GET", `/api/lists/${listId}/inflation`);
+    if (data.change_pct === null) return;
+    const word = data.change_pct >= 0 ? "pabrango" : "atpigo";
+    const sign = data.change_pct > 0 ? "+" : "";
+    box.innerHTML = `Asmeninė infliacija: nuo ${data.from} iki ${data.to} šis sąrašas ${word} `
+      + `<strong>${sign}${data.change_pct}%</strong> (${data.old_total} € → ${data.new_total} €).`;
+  } catch (e) {
+    box.textContent = "";   // jei nepavyko, tiesiog nerodom
+  }
 }
 
 //  Prekių pridėjimas 

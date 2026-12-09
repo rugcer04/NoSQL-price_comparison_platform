@@ -42,3 +42,44 @@ async function resolve(id, action) {
 }
 
 loadSuggestions();
+
+// ---------- Vartotojų ataskaitos (7.2) ----------
+
+const money = new Intl.NumberFormat("lt-LT", { style: "currency", currency: "EUR" });
+
+// Užpildo lentelę: antraštės + eilutės
+function fillTable(id, headers, rows) {
+  const table = document.getElementById(id);
+  if (rows.length === 0) {
+    table.innerHTML = `<tr><td class="muted">Duomenų nėra.</td></tr>`;
+    return;
+  }
+  table.innerHTML = `
+    <thead><tr>${headers.map(h => `<th>${h}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(r => `<tr>${r.map(c => `<td>${escapeHtml(String(c))}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+
+async function loadUserReports() {
+  const days = document.getElementById("report-days").value;
+  try {
+    const [searches, savings] = await Promise.all([
+      api("GET", `/api/reports/searches?days=${days}`),
+      api("GET", `/api/reports/savings?period=week&days=${days}`),
+    ]);
+
+    fillTable("top-searches", ["Paieška", "Kartų"],
+      searches.top.map(s => [s.query, s.count]));
+    fillTable("not-found", ["Paieška", "Kartų"],
+      searches.not_found.map(s => [s.query, s.count]));
+    fillTable("savings", ["Savaitė nuo", "Palyginimų", "Vartotojų", "Sutaupyta"],
+      savings.rows.map(r => [r.period, r.comparisons, r.users, money.format(r.total_savings)]));
+
+    document.getElementById("savings-total").innerHTML =
+      `Iš viso per ${days} d.: <strong>${money.format(savings.total_savings)}</strong>`;
+  } catch (e) {
+    showMessage(e.message, "error");
+  }
+}
+
+document.getElementById("report-days").addEventListener("change", loadUserReports);
+loadUserReports();
