@@ -187,7 +187,7 @@ def build_chain_catalog(chain, settings, canonical):
 # ---------------------------------------------------------------
 
 FIRST_WEEK_START = date(2026, 9, 1)   # pirmos savaitės pradžia
-WEEKS = 13                             # rugsėjis: 4 savaitės
+WEEKS = 15                            # rugsėjis: 4 savaitės
 
 INFLATION_PER_WEEK = 0.002   # kaina kyla 0,2 % per savaitę
 PROMO_SHARE = 0.10           # ~10 % prekių kas savaitę turi akciją
