@@ -50,7 +50,7 @@ async function search() {
 
     table.hidden = data.results.length === 0;
     if (data.results.length === 0) {
-      info.textContent = "Nieko nerasta.";
+      info.innerHTML = "Nieko nerasta." + emptyHints();
     } else if (data.fuzzy_used) {
       info.textContent = `Tikslių atitikmenų nėra. Rodomi panašūs rezultatai (${data.total}).`;
     } else {
@@ -65,6 +65,42 @@ async function search() {
     showMessage(e.message, "error");
   }
 }
+
+// ---------- Kai nieko nerasta: greiti pasiūlymai ----------
+
+// Pvz. „pienas“ + kategorija „Kiaušiniai“ -> pasiūlom nuimti kategoriją arba tekstą
+function emptyHints() {
+  const q = form.q.value.trim();
+  const hasFilters = form.category.value || form.brand.value;
+  if (!q || !hasFilters) return "";
+
+  const hints = [
+    `<button type="button" class="link-btn" data-action="drop-filters">` +
+      `Ieškoti „${escapeHtml(q)}“ visose kategorijose</button>`,
+  ];
+  if (form.category.value) {
+    const categoryName = form.category.options[form.category.selectedIndex].text;
+    hints.push(`<button type="button" class="link-btn" data-action="drop-text">` +
+      `Rodyti visas kategorijos „${escapeHtml(categoryName)}“ prekes</button>`);
+  }
+  return `<span class="hints">${hints.join("")}</span>`;
+}
+
+document.getElementById("info").addEventListener("click", async (event) => {
+  const button = event.target.closest(".link-btn");
+  if (!button) return;
+
+  if (button.dataset.action === "drop-filters") {
+    // Paliekam tekstą, nuimam kategoriją ir prekės ženklą
+    form.category.value = "";
+    await loadBrands();
+    form.brand.value = "";
+  } else if (button.dataset.action === "drop-text") {
+    // Paliekam kategoriją, ištrinam tekstą
+    form.q.value = "";
+  }
+  search();
+});
 
 // ---------- Rikiavimas ir lentelė ----------
 
@@ -209,7 +245,10 @@ form.addEventListener("submit", (event) => {
   search();
 });
 
+// Pasirinkus kategoriją – naršom visą kategoriją, todėl senas paieškos tekstas
+// (pvz. „pienas“, kai renkamės „Arbata“) išvalomas
 form.category.addEventListener("change", async () => {
+  form.q.value = "";
   await loadBrands();
   search();
 });
