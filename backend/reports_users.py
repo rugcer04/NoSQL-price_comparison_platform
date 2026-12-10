@@ -11,7 +11,7 @@ from auth import get_current_user, require_admin
 from db import get_clickhouse, mongo_db, redis_client
 from lists import full_list, generic_query, get_own_list
 
-router = APIRouter(prefix="/api/reports", tags=["Ataskaitos"],
+router = APIRouter(prefix="/api/reports", tags=["Ataskaitos: vartotojai"],
                    dependencies=[Depends(require_admin)])
 
 CACHE_SECONDS = 600   # ataskaitos cache'e 10 min.
@@ -98,7 +98,7 @@ def savings(
 
 # ---------- 3. Asmeninė infliacija (vartotojui) ----------
 
-inflation_router = APIRouter(prefix="/api/lists", tags=["Ataskaitos"])
+inflation_router = APIRouter(prefix="/api/lists", tags=["Ataskaitos: vartotojai"])
 
 # Kiekvienai prekei: pigiausia kaina tarp tinklų nurodytą dieną.
 # argMax(kaina, ts) = kaina iš paskutinio įrašo iki tos dienos.

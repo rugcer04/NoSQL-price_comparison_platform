@@ -10,7 +10,7 @@ from pymongo.errors import DuplicateKeyError
 from db import mongo_db, redis_client
 from events import log_event
 
-router = APIRouter(prefix="/api/auth", tags=["Auth"])
+router = APIRouter(prefix="/api/auth", tags=["Autentifikacija"])
 
 SESSION_TTL = 24 * 60 * 60    # sesija galioja 24 val. (sekundėmis)
 bearer = HTTPBearer(auto_error=False)

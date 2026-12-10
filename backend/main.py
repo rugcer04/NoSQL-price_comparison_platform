@@ -21,10 +21,38 @@ async def lifespan(app: FastAPI):
         print(f"MongoDB inicializacija nepavyko: {e}")
     yield
 
+
+# 8.1 Swagger grupės: tvarka ir aprašymai.
+# Pavadinimai (name) turi tiksliai sutapti su tags=[...] kituose failuose.
+OPENAPI_TAGS = [
+    {"name": "Autentifikacija",
+     "description": "Registracija, prisijungimas ir atsijungimas. Sesijos tokenas saugomas Redis (24 val.)."},
+    {"name": "Profilis",
+     "description": "Vartotojo duomenys ir lojalumo kortelės (MongoDB `users`)."},
+    {"name": "Prekės",
+     "description": "Paieška (Elasticsearch), prekė ir jos kainos tinkluose (MongoDB), "
+                    "kainų istorija (ClickHouse), populiariausios prekės ir akcijos (Redis Sorted Set)."},
+    {"name": "Pirkinių sąrašai",
+     "description": "Vartotojo pirkinių sąrašai su konkrečiomis ir bendromis prekėmis (MongoDB `shopping_lists`)."},
+    {"name": "Palyginimas",
+     "description": "Krepšelio kaina kiekviename tinkle ir optimalus krepšelis 1–2 tinkluose. Rezultatai – Redis cache."},
+    {"name": "Administravimas: susiejimai",
+     "description": "Tinklų prekių, kurių nepavyko susieti automatiškai, peržiūra. Tik administratoriui."},
+    {"name": "Ataskaitos: kainos",
+     "description": "Kainų pokytis, pigiausias tinklas ir akcijos (ClickHouse `price_events`). Tik administratoriui."},
+    {"name": "Ataskaitos: vartotojai",
+     "description": "Paieškos, sutaupymai ir asmeninė infliacija (ClickHouse `user_events`)."},
+    {"name": "Sistema",
+     "description": "Techninė informacija."},
+]
+
 app = FastAPI(
-    title="Price Comparison API",
-    version="0.1.0",
+    title="Krepšelio kainų palyginimo API",
+    description="Palygina pirkinių krepšelio kainą Rimi, Maxima, Lidl ir Iki tinkluose. "
+                "Duomenų bazės: MongoDB, Redis, Elasticsearch, ClickHouse.",
+    version="1.0.0",
     docs_url="/api/docs",  # Swagger page
+    openapi_tags=OPENAPI_TAGS,
     lifespan=lifespan,
 )
 
@@ -47,7 +75,13 @@ app.include_router(reports_users_router)
 app.include_router(inflation_router)
 
 
-@app.get("/api/health", tags=["System"], summary="Checks if all databases are running")
+@app.get(
+    "/api/health",
+    tags=["Sistema"],
+    summary="Duomenų bazių būsena",
+    description="Patikrina, ar pasiekiamos visos keturios duomenų bazės. "
+                "Grąžina „ok“ arba klaidos tekstą kiekvienai.",
+)
 def health():
     result = {}
 

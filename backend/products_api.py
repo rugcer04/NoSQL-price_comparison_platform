@@ -9,8 +9,9 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from db import mongo_db, es, redis_client, get_clickhouse
 from auth import get_optional_user
 from events import log_event
+from api_examples import example, SEARCH_EXAMPLE, PRODUCT_EXAMPLE, HISTORY_EXAMPLE
 
-router = APIRouter(prefix="/api", tags=["Products"])
+router = APIRouter(prefix="/api", tags=["Prekės"])
 
 INDEX_NAME = "products"
 CACHE_SECONDS = 3600   # kainų istorijos cache galioja 1 val.
@@ -75,6 +76,7 @@ def prices_by_product(product_ids):
     description="Ieško prekių pagal pavadinimą ir prekės ženklą. Toleruoja rašybos "
                 "klaidas, lietuviškų raidžių nebuvimą ir sinonimus. Prie kiekvienos "
                 "prekės grąžina pigiausią tinklą ir kainą.",
+    responses=example(SEARCH_EXAMPLE),
 )
 def search_products(
     q: str | None = Query(None, description="Paieškos tekstas, pvz. „kava jakobs“"),
@@ -139,6 +141,7 @@ def search_products(
     summary="Prekės informacija ir kainos visuose tinkluose",
     description="Grąžina prekę ir jos kainas kiekviename tinkle (įprasta, akcijos, "
                 "su kortele, vieneto kaina). Pigiausias tinklas – pirmas.",
+    responses=example(PRODUCT_EXAMPLE),
 )
 def get_product(product_id: str, user: dict | None = Depends(get_optional_user)):
     if not ObjectId.is_valid(product_id):
@@ -234,6 +237,7 @@ def to_float(value):
     description="Prekės kainos kiekviename tinkle per paskutines N dienų (iš ClickHouse). "
                 "Laikotarpis skaičiuojamas nuo paskutinio importo. Rezultatas laikomas "
                 "Redis cache 1 val.",
+    responses=example(HISTORY_EXAMPLE),
 )
 def price_history(
     product_id: str,

@@ -12,10 +12,11 @@ from fastapi import APIRouter, Depends, Query
 
 from auth import require_admin
 from db import mongo_db, redis_client, get_clickhouse
+from api_examples import example, CATEGORY_CHANGE_EXAMPLE
 
 router = APIRouter(
     prefix="/api/reports/prices",
-    tags=["Kainų ataskaitos"],
+    tags=["Ataskaitos: kainos"],
     dependencies=[Depends(require_admin)],   # visi šio failo endpointai – tik administratoriui
 )
 
@@ -93,6 +94,7 @@ CATEGORY_CHANGE_SQL = """
     summary="Kainų pokytis pagal kategoriją",
     description="Kiek procentų pakito vidutinė įprasta kaina kiekvienoje kategorijoje "
                 "per laikotarpį (pirma ir paskutinė savaitė). Rezultatas Redis cache 1 val.",
+    responses=example(CATEGORY_CHANGE_EXAMPLE),
 )
 def category_change(period: Period = PERIOD_QUERY):
     def build():

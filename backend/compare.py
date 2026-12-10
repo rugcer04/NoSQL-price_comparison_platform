@@ -10,6 +10,7 @@ from auth import get_current_user
 from db import mongo_db, redis_client
 from lists import generic_query, get_own_list, full_list
 from events import log_event
+from api_examples import example, COMPARE_EXAMPLE
 
 router = APIRouter(prefix="/api/lists", tags=["Palyginimas"])
 
@@ -181,8 +182,9 @@ def comparison_savings(result: dict) -> float | None:
     description="Kiekvienam tinklui suskaičiuoja visos sąrašo kainą. Bendrai prekei "
                 "parenkamas pigiausias variantas pagal vieneto kainą, kortelės kaina "
                 "taikoma tik jei vartotojas turi tą kortelę, trūkstamoms prekėms "
-                "siūlomas pakaitalas - ta pati prekė kito gamintojo. Rezultatas laikomas"
+                "siūlomas pakaitalas - ta pati prekė kito gamintojo. Rezultatas laikomas "
                 "Redis cache 1 val.",
+    responses=example(COMPARE_EXAMPLE),
 )
 def compare_list(list_id: str, user: dict = Depends(get_current_user)):
     shopping_list = get_own_list(list_id, user)

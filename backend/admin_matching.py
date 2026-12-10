@@ -10,7 +10,7 @@ from matching import create_product_from_chain
 
 router = APIRouter(
     prefix="/api/admin/match-suggestions",
-    tags=["Admin: susiejimai"],
+    tags=["Administravimas: susiejimai"],
     dependencies=[Depends(require_admin)],
 )
 
