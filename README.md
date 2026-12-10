@@ -14,7 +14,7 @@ docker compose up -d
 ```
 Patikrinti: `docker compose ps`. Turi veikti 4 konteineriai.
 
-### 1a. ClickHouse lentelės (vieną kartą)
+### 1a. ClickHouse lentelės (vieną kartą; `reset_demo.py` tai padaro pats)
 cmd:
 ```bash
 docker compose exec -T clickhouse clickhouse-client --user admin --password admin123 --multiquery < clickhouse/init.sql
@@ -46,15 +46,35 @@ pip install -r requirements.txt
 > `backend\.venv\Scripts\python.exe`.
 
 
-**Duomenų įkėlimas (vieną kartą)**, aplanke `backend`, su `(.venv)`:
+**Duomenų įkėlimas**, aplanke `backend`, su `(.venv)`.
+
+Paprasčiausia – viskas vienu kartu (demonstracijai):
+```bash
+python reset_demo.py
+```
+Skriptas **išvalo visas keturias duomenų bazes** ir įkelia viską iš naujo:
+ClickHouse lenteles (`clickhouse/init.sql`), MongoDB kolekcijas ir indeksus, Elasticsearch indeksą,
+katalogą, 13 savaičių kainas, demo vartotojus su pirkinių sąrašu, 3 neaiškius susiejimus
+administratoriui ir 90 dienų vartotojų įvykių ataskaitoms.
+
+Prisijungimai po `reset_demo.py`:
+
+| Rolė | El. paštas | Slaptažodis |
+|---|---|---|
+| Administratorius | `admin@pvz.lt` | `admin123` |
+| Vartotoja (Rimi ir Lidl kortelės) | `ona@pvz.lt` | `slaptas123` |
+
+Arba po vieną žingsnį (be demo vartotojų ir įvykių):
 ```bash
 python seed_catalog.py
 python import_prices.py
 ```
 - `seed_catalog.py`: tinklai, kategorijos ir 209 prekės → MongoDB ir Elasticsearch.
-- `import_prices.py`: 4 savaičių kainos → MongoDB, ClickHouse ir Redis.
+- `import_prices.py`: 13 savaičių kainos → MongoDB, ClickHouse ir Redis.
 
 Patikrinti: http://localhost:9200/products/_count turi rodyti `"count": 209`.
+
+Administratorių galima paskirti ir rankiniu būdu: `python make_admin.py el@pastas.lt`.
 
 
 **Kiekvieną kartą:**

@@ -35,7 +35,7 @@ OPENAPI_TAGS = [
     {"name": "Pirkinių sąrašai",
      "description": "Vartotojo pirkinių sąrašai su konkrečiomis ir bendromis prekėmis (MongoDB `shopping_lists`)."},
     {"name": "Palyginimas",
-     "description": "Krepšelio kaina kiekviename tinkle ir optimalus krepšelis 1–2 tinkluose. Rezultatai – Redis cache."},
+     "description": "Krepšelio kaina kiekviename tinkle ir optimalus krepšelis tarp 1–N tinklų (kiek vartotojas sutinka aplankyti). Rezultatai – Redis cache."},
     {"name": "Administravimas: susiejimai",
      "description": "Tinklų prekių, kurių nepavyko susieti automatiškai, peržiūra. Tik administratoriui."},
     {"name": "Ataskaitos: kainos",

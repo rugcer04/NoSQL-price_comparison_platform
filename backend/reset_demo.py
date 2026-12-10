@@ -25,6 +25,17 @@ def step(text):
     print(f"\n=== {text} ===")
 
 
+INIT_SQL = Path(__file__).parent.parent / "clickhouse" / "init.sql"
+
+
+def create_clickhouse_tables(ch):
+    """Įvykdo clickhouse/init.sql: duomenų bazė ir lentelės (jei jų dar nėra)."""
+    sql = INIT_SQL.read_text(encoding="utf-8")
+    for statement in sql.split(";"):
+        if statement.strip():
+            ch.command(statement)
+
+
 # ---------------------------------------------------------------
 # 1. VALYMAS
 # ---------------------------------------------------------------
@@ -34,6 +45,7 @@ def clear_all():
     mongo_db.client.drop_database(mongo_db.name)        # MongoDB
     redis_client.flushdb()                              # Redis (sesijos, cache, užraktai, top)
     ch = get_clickhouse()                               # ClickHouse
+    create_clickhouse_tables(ch)                        # jei paleista nuo nulio
     ch.command("TRUNCATE TABLE IF EXISTS price_comparison.price_events")
     ch.command("TRUNCATE TABLE IF EXISTS price_comparison.user_events")
 
