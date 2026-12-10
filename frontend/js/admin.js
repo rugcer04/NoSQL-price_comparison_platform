@@ -83,3 +83,22 @@ async function loadUserReports() {
 
 document.getElementById("report-days").addEventListener("change", loadUserReports);
 loadUserReports();
+
+// ---------- Sistemos būsena ----------
+
+async function showHealth() {
+  const box = document.getElementById("health");
+  try {
+    const health = await api("GET", "/api/health");
+    box.innerHTML = Object.entries(health)
+      .map(([db, status]) =>
+        `<div class="db ${status === "ok" ? "ok" : "error"}">
+           ${escapeHtml(db)}: ${status === "ok" ? "veikia" : escapeHtml(status)}
+         </div>`)
+      .join("");
+  } catch (e) {
+    box.innerHTML = `<div class="db error">${escapeHtml(e.message)}</div>`;
+  }
+}
+
+showHealth();
