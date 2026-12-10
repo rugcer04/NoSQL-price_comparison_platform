@@ -160,7 +160,7 @@ function renderOptimal(listId, data) {
     <section class="card optimal">
       <div class="details-header">
         <h2>Optimalus krepšelis</h2>
-        <label class="inline-label">Kiek tinklų aplankyti:
+        <label class="inline-label">Daugiausia tinklų:
           <select id="optimal-chains">${options}</select>
         </label>
       </div>
@@ -188,7 +188,12 @@ function optimalSummary(data) {
     ? ` Sutaupysi <strong>${money.format(data.savings)}</strong>, palyginti su pigiausiu vienu tinklu.`
     : "";
 
-  return `Daugumą pirk <strong>${escapeHtml(main.chain_name)}</strong>, o ${rest}.${savings}`;
+  // Pasirinkta daugiau tinklų, nei apsimoka lankyti (pvz. 4, bet užtenka 2)
+  const fewer = data.stores.length < data.max_chains
+    ? ` Daugiau nei ${data.stores.length} tinklus lankyti neapsimoka.`
+    : "";
+
+  return `Daugumą pirk <strong>${escapeHtml(main.chain_name)}</strong>, o ${rest}.${savings}${fewer}`;
 }
 
 // Netikri duomenys 

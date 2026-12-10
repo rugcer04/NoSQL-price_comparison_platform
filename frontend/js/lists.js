@@ -108,7 +108,7 @@ function renderDetails(list) {
       </div>
     </div>
     <p id="inflation" class="muted"></p>
-    <label class="inline-label">Kiek tinklų sutinku aplankyti:
+    <label class="inline-label">Daugiausia tinklų:
       <select onchange="changeMaxChains(this.value)">${options}</select>
     </label>
         ${list.items.length === 0
