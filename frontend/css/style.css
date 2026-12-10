@@ -406,3 +406,33 @@ input.qty {
   gap: 24px;
   margin: 16px 0 24px;
 }
+
+/* Lojalumo kortelių langelis po registracijos */
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 24px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+dialog h2 {
+  margin-top: 0;
+}
+
+.dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn.secondary {
+  background: #eef1f5;
+  color: #222;
+  padding: 8px 16px;
+}

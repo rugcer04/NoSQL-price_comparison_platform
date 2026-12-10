@@ -28,6 +28,24 @@
         <button class="btn primary" type="submit">Registruotis</button>
       </form>
     </div>
+
+    <!-- Po registracijos: klausimas apie lojalumo korteles (vėliau keičiama profilyje) -->
+    <dialog id="cards-dialog">
+      <form id="cards-form">
+        <h2>Kokių parduotuvių korteles turite?</h2>
+        <p class="muted">Palyginime bus įskaičiuotos kainos su jūsų kortelėmis.
+          Vėliau korteles galėsite pakeisti profilyje.</p>
+        <fieldset>
+          <legend>Lojalumo kortelės</legend>
+          <div id="cards-options">Kraunama...</div>
+        </fieldset>
+        <p id="cards-error" class="error-text" hidden></p>
+        <div class="dialog-buttons">
+          <button type="button" id="cards-skip" class="btn secondary">Praleisti</button>
+          <button type="submit" class="btn primary">Išsaugoti</button>
+        </div>
+      </form>
+    </dialog>
   </main>
 
   <script src="js/nav.js"></script>
