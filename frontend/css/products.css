@@ -168,3 +168,99 @@ tr.out-of-stock td {
   font-weight: 700;
   font-size: 0.9em;
 }
+
+/* „hidden“ turi paslėpti net elementus, kuriems nurodytas display */
+[hidden] {
+  display: none !important;
+}
+
+/* Virš rezultatų: informacija kairėje, rikiavimas dešinėje */
+.results-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sort-label {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.sort-label select {
+  display: inline-block;
+  width: auto;
+  margin: 0 0 0 8px;
+}
+
+/* Mažas mygtukas lentelėje */
+.btn.small {
+  padding: 4px 10px;
+  font-size: 0.9em;
+  background: #eef1f5;
+  color: #1f3a5f;
+  white-space: nowrap;
+}
+
+.btn.small:disabled {
+  background: #d9f2e0;
+  color: #17633a;
+  cursor: default;
+}
+
+/* „Į sąrašą“ meniu */
+.list-menu-popup {
+  position: absolute;
+  z-index: 100;
+  width: 280px;
+  background: #fff;
+  border: 1px solid #ccd2d9;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  padding: 8px;
+}
+
+.menu-title {
+  font-weight: 600;
+  padding: 4px 6px 8px;
+}
+
+.menu-empty {
+  margin: 0;
+  padding: 4px 6px;
+  color: #888;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 8px 6px;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background: #eef1f5;
+}
+
+.menu-new {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #e3e6ea;
+}
+
+.menu-new input {
+  margin: 0;
+}
+
+.menu-new .btn {
+  padding: 6px 10px;
+}

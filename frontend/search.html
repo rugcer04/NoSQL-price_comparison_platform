@@ -25,7 +25,16 @@
       <button class="btn primary" type="submit">Ieškoti</button>
     </form>
 
-    <p id="info" class="note">Įveskite prekės pavadinimą arba pasirinkite kategoriją.</p>
+    <div class="results-toolbar">
+      <p id="info" class="note">Įveskite prekės pavadinimą arba pasirinkite kategoriją.</p>
+      <label id="sort-label" class="sort-label" hidden>Rikiuoti:
+        <select id="sort">
+          <option value="relevance">Pagal atitikimą</option>
+          <option value="price-asc">Kaina: nuo mažiausios</option>
+          <option value="price-desc">Kaina: nuo didžiausios</option>
+        </select>
+      </label>
+    </div>
 
     <table id="results" hidden>
       <thead>
@@ -36,6 +45,7 @@
           <th>Pigiausia kaina</th>
           <th>Kur pigiausia</th>
           <th>Tinklų</th>
+          <th></th>
         </tr>
       </thead>
       <tbody></tbody>
