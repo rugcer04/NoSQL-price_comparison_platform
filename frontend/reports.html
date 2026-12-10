@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <title>Kainų ataskaitos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+  <main>
+    <h1>Kainų ataskaitos</h1>
+    <p id="message" hidden></p>
+
+    <label class="inline-label">Laikotarpis:
+      <select id="period">
+        <option value="week">Savaitė</option>
+        <option value="month" selected>Mėnuo</option>
+        <option value="quarter">3 mėnesiai</option>
+      </select>
+    </label>
+
+    <section class="card">
+      <h3>Kainų pokytis pagal kategoriją</h3>
+      <p id="change-dates" class="note"></p>
+      <table id="category-change"></table>
+    </section>
+
+    <section class="card">
+      <h3>Pigiausias tinklas pagal kategoriją</h3>
+      <p class="note">Kiek procentų atvejų (prekė × savaitė) tinklas buvo pigiausias.</p>
+      <table id="cheapest-chain"></table>
+    </section>
+
+    <section class="card">
+      <h3>Akcijos pagal tinklą</h3>
+      <label class="inline-label">Kategorija:
+        <select id="promo-category">
+          <option value="">Visos</option>
+        </select>
+      </label>
+      <table id="promotions"></table>
+    </section>
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

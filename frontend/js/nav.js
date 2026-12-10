@@ -13,6 +13,7 @@ if (currentUser) {
 }
 if (currentUser && currentUser.role === "admin") {
   PAGES.push(["admin.html", "Administravimas"]);
+  PAGES.push(["reports.html", "Kainų ataskaitos"]);
 }
 if (!currentUser) {
   PAGES.push(["login.html", "Prisijungimas"]);
